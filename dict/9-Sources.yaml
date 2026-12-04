@@ -1,0 +1,400 @@
+# Vipassana: Pāli → English + Russian::9 Sources: 19 cards. Source of the Anki deck; build.py reads this file.
+# Russian title: Источники
+#
+# One file per subdeck, one entry per card. The en: block is the English text, the ru: block the Russian text.
+# term, parents, children, see_also, opposites and the ids are shared by both languages and written once.
+# reading: the Pāli reading, stressed on the same vowel in en: and ru: (Latin in en:, Cyrillic in ru:).
+# translation, explanation: the text of the card; build.py makes the HTML. They stay '' in en: until they are written.
+# parents: a headword, or {section: <subdeck title>} = the root of that section; the order is the order of the tree paths.
+# opposites: a headword, or {term: ...} for an opposite that has no card (a free opposite); its text is in glosses:.
+# glosses: in en: and in ru:, only when the entry has free opposites: {free opposite term: text of the opposite}.
+# nid, cid, guid: the ids of the note and the card; keep them, Anki matches notes by them.
+# Tags are not stored: build.py derives them from the tree (subdeck, ancestors, headword).
+# Order of the entries = study order of this subdeck: a card stands after its parents, a child after its parent
+# in the order of "Includes". build.py stops if two cards have the same headword, a reference is unknown,
+# or a relation is one-sided (parents <-> children, see_also <-> see_also, opposites <-> opposites).
+# build.py numbers `due` in this order (study_order), subdecks in the order 1..9.
+
+- term: Tipiṭaka
+  en:
+    reading: Tipíṭaka
+    translation: "Pāli canon (lit. “three baskets”)"
+    explanation: "It is the Theravāda canon: discipline (Vinaya), discourses (Sutta) and a systematic account of the teaching (Abhidhamma). Tradition holds that it was written down in Sri Lanka in the first century BCE."
+  ru:
+    reading: Типи́така
+    translation: Три корзины, палийский канон
+    explanation: 'Канон тхерава́ды: дисциплина (Vinaya), наставления (Sutta) и систематизация учения (Abhidhamma). По традиции записан на Шри-Ланке в I веке до н. э.'
+  parents:
+  - section: Sources
+  children:
+  - Vinaya-piṭaka
+  - Sutta-piṭaka
+  - Abhidhamma-piṭaka
+  see_also:
+  - aṭṭhakathā
+  - sutta
+  - Pāḷi
+  - Theravāda
+  opposites: []
+  nid: 1795830964698
+  cid: 1795830964699
+  guid: 'o7(/BY~2HB'
+- term: Vinaya-piṭaka
+  en:
+    reading: Vínaya-píṭaka
+    translation: "Collection of Monastic Discipline (lit. “basket of discipline”)"
+    explanation: "It holds the rules of monastic life and the stories of how they came about."
+  ru:
+    reading: Ви́ная-пи́така
+    translation: корзина дисциплины
+    explanation: Правила монашеской жизни и истории их появления.
+  parents:
+  - Tipiṭaka
+  children: []
+  see_also:
+  - sīla
+  - sikkhāpada
+  - bhikkhu
+  - bhikkhunī
+  opposites: []
+  nid: 1795830964700
+  cid: 1795830964701
+  guid: 'QGv0Pi7C<+'
+- term: Sutta-piṭaka
+  en:
+    reading: Sútta-píṭaka
+    translation: "Collection of Discourses (lit. “basket of discourses”)"
+    explanation: "It holds the discourses of the Buddha and of his disciples in five collections (nikāya). In this deck, a reference is the abbreviation of the collection and a number; the Dhammapada and the Sutta-nipāta, two short texts, are cited the same way."
+  ru:
+    reading: Су́тта-пи́така
+    translation: корзина наставлений
+    explanation: 'Беседы Бу́дды и учеников в пяти собраниях (nikāya). В колоде ссылка — сокращение собрания и номер: DN, MN, SN, AN, а из малых текстов — Dhp и Snp.'
+  parents:
+  - Tipiṭaka
+  children:
+  - Dīgha-nikāya
+  - Majjhima-nikāya
+  - Saṃyutta-nikāya
+  - Aṅguttara-nikāya
+  - Khuddaka-nikāya
+  see_also:
+  - sutta
+  opposites: []
+  nid: 1795830964702
+  cid: 1795830964703
+  guid: 'r]PS1N5HiL'
+- term: Dīgha-nikāya
+  en:
+    reading: Dī́gha-nikā́ya
+    translation: "Collection of Long Discourses"
+    explanation: "It holds 34 long suttas; a reference gives the sutta number. DN 16 is the Mahāparinibbāna Sutta, DN 22 the Mahāsatipaṭṭhāna Sutta and DN 33 the Saṅgīti Sutta (a teaching arranged by numbers from one to ten)."
+  ru:
+    reading: Ди́гха-ника́я
+    translation: Собрание длинных наставлений, DN
+    explanation: 34 длинные су́тты; ссылка — номер су́тты. DN 16 — Mahāparinibbāna Sutta, DN 22 — Mahāsatipaṭṭhāna Sutta, DN 33 — Saṅgīti Sutta (учение по числам, от одного до десяти).
+  parents:
+  - Sutta-piṭaka
+  children:
+  - Mahāsatipaṭṭhāna Sutta
+  see_also: []
+  opposites: []
+  nid: 1795830964704
+  cid: 1795830964705
+  guid: 'KUEP;V|?w4'
+- term: Mahāsatipaṭṭhāna Sutta
+  en:
+    reading: Mahāsatipaṭṭhā́na Sútta
+    translation: "Great Discourse on Establishing Awareness"
+    explanation: "DN 22 is the longer parallel of MN 10 (Satipaṭṭhāna Sutta). The text is the same, except that DN 22 sets out the section on the four truths (Saccapabba) in detail. It is the main text on satipaṭṭhāna: the body, the sensations, the mind and the mental contents (dhammā), each observed ardently, with clear comprehension and awareness."
+  ru:
+    reading: Махасатипаттха́на Су́тта
+    translation: Большая беседа об основах осознанности
+    explanation: 'DN 22 — более длинная параллель MN 10 (Satipaṭṭhāna Sutta). Текст тот же, только раздел о четырёх истинах (Saccapabba) в DN 22 разобран подробно. Основной текст о satipaṭṭhāna: тело, ощущения, ум и дха́ммы; каждая из этих четырёх областей наблюдается усердно, с ясным пониманием и осознанностью.'
+  parents:
+  - Dīgha-nikāya
+  children: []
+  see_also:
+  - kāyānupassanā
+  - dhammānupassanā
+  - Majjhima-nikāya
+  - satipaṭṭhāna
+  - ekāyano maggo
+  - vedanānupassanā
+  - cittānupassanā
+  opposites: []
+  nid: 1795830964706
+  cid: 1795830964707
+  guid: 'H,o<$5{o}v'
+- term: Majjhima-nikāya
+  en:
+    reading: Májjhima-nikā́ya
+    translation: "Collection of Medium Length Discourses (lit. “middle collection”)"
+    explanation: "It holds 152 suttas of middle length; a reference gives the sutta number. MN 10 is the Satipaṭṭhāna Sutta, MN 26 the Ariyapariyesanā Sutta and MN 44 the Cūḷavedalla Sutta."
+  ru:
+    reading: Ма́джхима-ника́я
+    translation: Собрание средних наставлений, MN
+    explanation: 152 су́тты средней длины; ссылка — номер су́тты. MN 10 — Satipaṭṭhāna Sutta, MN 26 — Ariyapariyesanā Sutta, MN 44 — Cūḷavedalla Sutta.
+  parents:
+  - Sutta-piṭaka
+  children: []
+  see_also:
+  - Mahāsatipaṭṭhāna Sutta
+  opposites: []
+  nid: 1795830964708
+  cid: 1795830964709
+  guid: 'f=7te`x-9D'
+- term: Saṃyutta-nikāya
+  en:
+    reading: Saṃyútta-nikā́ya
+    translation: "Collection of Connected Discourses"
+    explanation: "It holds short suttas grouped by topic in 56 sections (saṃyutta); a reference gives the section and the sutta. SN 56.11 is the eleventh sutta of section 56 (on the four truths): the first discourse."
+  ru:
+    reading: Самью́тта-ника́я
+    translation: Собрание связанных наставлений, SN
+    explanation: 'Короткие су́тты, собранные по темам в 56 разделов (saṃyutta); ссылка — раздел и су́тта. SN 56.11 — 56-й раздел (о четырёх истинах), 11-я су́тта: первая проповедь.'
+  parents:
+  - Sutta-piṭaka
+  children:
+  - Dhammacakkappavattana Sutta
+  see_also: []
+  opposites: []
+  nid: 1795830964710
+  cid: 1795830964711
+  guid: 'z^<BZZ$K>9'
+- term: Dhammacakkappavattana Sutta
+  en:
+    reading: Dhammacakkappaváttana Sútta
+    translation: "Discourse on Setting the Dhamma Wheel in Motion"
+    explanation: "It is the first discourse (SN 56.11), given to five monks in the deer park of Isipatana near Varanasi: the middle path and the four noble truths. At its end, Koṇḍañña gains the Dhamma eye (dhamma-cakkhu)."
+  ru:
+    reading: Дхаммачаккаппава́ттана Су́тта
+    translation: Запуск колеса Дха́ммы
+    explanation: 'Первая проповедь (SN 56.11) пятерым монахам в оленьем парке Isipatana близ Варанаси: срединный путь и четыре благородные истины. В конце Koṇḍañña получает «око Дха́ммы» (dhamma-cakkhu).'
+  parents:
+  - Saṃyutta-nikāya
+  children: []
+  see_also:
+  - sutta
+  - majjhimā paṭipadā
+  - cattāri ariyasaccāni
+  - dhamma-cakkhu
+  opposites: []
+  nid: 1795830964712
+  cid: 1795830964713
+  guid: 'zE=Rnx^4{)'
+- term: Aṅguttara-nikāya
+  en:
+    reading: Aṅgúttara-nikā́ya
+    translation: "Collection of Numerical Discourses"
+    explanation: "It holds suttas grouped by the number of items in 11 sections (nipāta), from the ones to the elevens; a reference gives the section and the sutta. AN 4.14 is the fourteenth sutta of the section of the fours."
+  ru:
+    reading: Ангу́ттара-ника́я
+    translation: Собрание номерных наставлений, AN
+    explanation: Су́тты, сгруппированные по числу пунктов в 11 разделов (nipāta) — от «единиц» до «одиннадцати»; ссылка — раздел и су́тта. AN 4.14 — раздел «четвёрок», 14-я су́тта.
+  parents:
+  - Sutta-piṭaka
+  children:
+  - Kālāma Sutta
+  see_also: []
+  opposites: []
+  nid: 1795830964714
+  cid: 1795830964715
+  guid: 'glNygCeb:l'
+- term: Kālāma Sutta
+  en:
+    reading: Kālā́ma Sútta
+    translation: "Discourse to the Kālāmas"
+    explanation: "It is AN 3.65; its formal title is the Kesamutti Sutta. The Buddha advises the people of Kesamutta not to rely on oral tradition (anussava), a chain of teachers (paramparā), the authority of texts or logic, but to see for themselves which dhammas are unwholesome, blamed by the wise and leading to harm and suffering, and give them up."
+  ru:
+    reading: Кала́ма Су́тта
+    translation: Беседа с кала́мами
+    explanation: AN 3.65 (формально Kesamutti Sutta). Бу́дда советует жителям Kesamutta не полагаться на предание (anussava), преемственность (paramparā), авторитет текстов и логику, а самим увидеть, какие дха́ммы неблагие, осуждаемые мудрыми и ведущие к вреду и страданию, и оставить их.
+  parents:
+  - Aṅguttara-nikāya
+  children: []
+  see_also:
+  - ehipassiko
+  - paramparā
+  - akusala
+  opposites: []
+  nid: 1795830964716
+  cid: 1795830964717
+  guid: 'twO:@z=pDs'
+- term: Khuddaka-nikāya
+  en:
+    reading: Khúddaka-nikā́ya
+    translation: "Collection of Short Texts"
+    explanation: "It holds texts of various kinds, among them the Dhammapada, the Sutta-nipāta, the Theragāthā, the Jātaka and the Buddhavaṃsa."
+  ru:
+    reading: Кху́ддака-ника́я
+    translation: Собрание малых текстов
+    explanation: Разнородные тексты, в том числе Dhammapada, Sutta-nipāta, Theragāthā, Jātaka и Buddhavaṃsa.
+  parents:
+  - Sutta-piṭaka
+  children:
+  - Dhammapada
+  - Sutta-nipāta
+  - Jātaka
+  see_also: []
+  opposites: []
+  nid: 1795830964718
+  cid: 1795830964719
+  guid: 'OjVPOZ-#Y<'
+- term: Dhammapada
+  en:
+    reading: Dhammapáda
+    translation: "Verses on Dhamma (Path of Dhamma)"
+    explanation: "It holds 423 verses in 26 chapters; a reference gives the verse number. Dhp 277–279 are the verses on the three characteristics (tilakkhaṇa)."
+  ru:
+    reading: Дхаммапа́да
+    translation: Путь Дха́ммы, Dhp
+    explanation: 423 строфы в 26 главах; ссылка — номер строфы. Dhp 277–279 — строфы о трёх характеристиках (tilakkhaṇa).
+  parents:
+  - Khuddaka-nikāya
+  children: []
+  see_also:
+  - tilakkhaṇa
+  opposites: []
+  nid: 1795830964720
+  cid: 1795830964721
+  guid: 'H$Pr2?tjs`'
+- term: Sutta-nipāta
+  en:
+    reading: Sútta-nipā́ta
+    translation: "Group of Discourses"
+    explanation: "It is one of the oldest anthologies, mostly in verse; a reference gives the chapter and the sutta. Snp 1.8 is the Karaṇīya Mettā Sutta."
+  ru:
+    reading: Су́тта-нипа́та
+    translation: Сборник наставлений, Snp
+    explanation: Один из древнейших сборников, в основном в стихах; ссылка — глава и су́тта. Snp 1.8 — Karaṇīya Mettā Sutta.
+  parents:
+  - Khuddaka-nikāya
+  children: []
+  see_also:
+  - Sabbe sattā bhavantu sukhitattā
+  - sutta
+  opposites: []
+  nid: 1795830964722
+  cid: 1795830964723
+  guid: 'LOA8@<v&jz'
+- term: Jātaka
+  en:
+    reading: Jā́taka
+    translation: "Birth Stories"
+    explanation: "It is a book of the Khuddaka-nikāya about the earlier births of the future Buddha (bodhisatta). The word jātaka is already named among the nine kinds of teaching in MN 22."
+  ru:
+    reading: Джа́така
+    translation: Рассказы о прежних рождениях
+    explanation: Книга Khuddaka-nikāya о прежних рождениях будущего Бу́дды (bodhisatta). Слово jātaka названо среди девяти видов наставлений уже в MN 22.
+  parents:
+  - Khuddaka-nikāya
+  children: []
+  see_also:
+  - Buddha
+  - kamma
+  - dasa pāramiyo
+  opposites: []
+  nid: 1795830964724
+  cid: 1795830964725
+  guid: 'f)v:u#$%R%'
+- term: Abhidhamma-piṭaka
+  en:
+    reading: Abhidhámma-píṭaka
+    translation: "Collection of Higher Teaching (lit. “basket of higher teaching”)"
+    explanation: "It presents the teaching systematically in seven books; the first is the Dhammasaṅgaṇī, a list of dhammas, among them the ten defilements (kilesa)."
+  ru:
+    reading: Абхидха́мма-пи́така
+    translation: корзина высшего учения
+    explanation: Систематическое изложение учения в семи книгах; первая — Dhammasaṅgaṇī, перечень дха́мм, в том числе десяти загрязнений (kilesa).
+  parents:
+  - Tipiṭaka
+  children: []
+  see_also:
+  - paramattha-dhamma
+  - kilesa
+  opposites: []
+  nid: 1795830964726
+  cid: 1795830964727
+  guid: 'g&hU=Pk_f9'
+- term: aṭṭhakathā
+  en:
+    reading: aṭṭhakáthā
+    translation: "commentary (lit. “talk on meaning”)"
+    explanation: "The word names the commentaries on the canon; Buddhaghosa composed the main ones in the fifth century from old Sinhalese commentaries, and some are by Dhammapāla and other authors. When a card says according to the commentaries, it means these."
+  ru:
+    reading: аттхака́тха
+    translation: комментарии
+    explanation: Толкования к канону; главные составил Buddhaghosa в V веке по древним сингальским комментариям, часть — Dhammapāla и другие авторы. Когда в карточке сказано «по комментариям», речь о них.
+  parents:
+  - section: Sources
+  children: []
+  see_also:
+  - Tipiṭaka
+  - Visuddhimagga
+  - Pāḷi
+  opposites: []
+  nid: 1795830964728
+  cid: 1795830964729
+  guid: 'Nr%||7(.~a'
+- term: Visuddhimagga
+  en:
+    reading: Visuddhimágga
+    translation: "Path of Purification"
+    explanation: "It is a fifth-century treatise by Buddhaghosa: a compendium of the Theravāda teaching in 23 chapters, built on the three trainings (sīla, samādhi, paññā) and the seven purifications (satta visuddhiyo). In this deck, a reference gives the chapter, as in Visuddhimagga, ch. 21."
+  ru:
+    reading: Висуддхима́гга
+    translation: Путь очищения
+    explanation: 'Трактат Buddhaghosa (V век): свод учения тхерава́ды в 23 главах, построенный на трёх тренировках (sīla, samādhi, paññā) и семи очищениях (satta visuddhiyo). В колоде ссылка дана по главам: «Visuddhimagga, гл. 21».'
+  parents:
+  - section: Sources
+  children: []
+  see_also:
+  - satta visuddhiyo
+  - vipassanā-ñāṇa
+  - aṭṭhakathā
+  - Theravāda
+  opposites: []
+  nid: 1795830964730
+  cid: 1795830964731
+  guid: 'wmO.s@Yzbl'
+- term: sutta
+  en:
+    reading: sútta
+    translation: "discourse (lit. “thread”)"
+    explanation: "It is a single discourse of the Buddha or of his disciples, a unit of the Sutta-piṭaka; a reference gives the number, for example SN 56.11. The word also means thread."
+  ru:
+    reading: су́тта
+    translation: беседа, наставление
+    explanation: Отдельная беседа Бу́дды или его учеников — единица Sutta-piṭaka; ссылка идёт по номеру, например SN 56.11. Слово значит и «нить».
+  parents:
+  - section: Sources
+  children: []
+  see_also:
+  - Sutta-piṭaka
+  - Tipiṭaka
+  - Sutta-nipāta
+  - Dhammacakkappavattana Sutta
+  opposites: []
+  nid: 1795830964732
+  cid: 1795830964733
+  guid: 'heOXi[86=w'
+- term: Pāḷi
+  en:
+    reading: Pā́ḷi
+    translation: "text; language of these texts (lit. “line”)"
+    explanation: "It is the language of the Pāli canon (Tipiṭaka). In the commentaries, the word pāḷi means the text of the canon, as opposed to the commentary (aṭṭhakathā)."
+  ru:
+    reading: Па́ли
+    translation: язык канона, текст канона
+    explanation: Язык палийского канона (Tipiṭaka). В комментариях слово pāḷi значит «текст канона» — в отличие от комментария (aṭṭhakathā).
+  parents:
+  - section: Sources
+  children: []
+  see_also:
+  - Tipiṭaka
+  - Theravāda
+  - aṭṭhakathā
+  opposites: []
+  nid: 1795830964734
+  cid: 1795830964735
+  guid: 'FjQ,+m1HTB'

@@ -1,0 +1,322 @@
+# Sourced glossary of subdeck 3 (Mind and matter): one entry per card of dict/3-Mind-and-matter.yaml.
+# It is the citation record of the English card text. It is not a build input: build.py never reads it.
+# Rules: STYLE.md. Sources: sources.yaml. Renderings are in own words; no text is copied from any source.
+# `en` is the translation line; it is composed from `tradition` and `literal`. `facts` lists each fact claim of the explanation with its source item; it is empty when the explanation makes none.
+# `options` (status choice): A and B; the top level repeats A. A source item may carry `printed_as`: the Pāli spelling the book prints, when it differs from the term (that form is accepted).
+
+section: {en: Mind and matter, src: names-p4, loc: §2}
+
+entries:
+- term: pañcakkhandha
+  nid: 1795830964354
+  en: five aggregates (five heaps)
+  tradition: five aggregates
+  literal: five heaps
+  sources:
+  - {src: hart-aol, loc: p. 42, for: tradition, pdf: 47}
+  - {src: goenka-ds, loc: p. 84, for: tradition, pdf: 96}
+  - {src: dpd, loc: s.v. pañcakkhandha, for: literal, id: 39770}
+  status: ok
+  note: Neither cited page prints the Pāli compound; the English is attested on both. The Goenka glossary lists the five as matter, consciousness, perception, sensation and reaction.
+  facts:
+  - claim: The aggregates sort all mind and matter
+    sources:
+    - {src: sc, loc: SN 22.48, for: fact}
+    - {src: goenka-ds, loc: p. 84, for: fact, pdf: 96}
+- term: rūpa
+  nid: 1795830964356
+  en: matter; visual object (lit. “form”)
+  tradition: matter; visual object
+  literal: form
+  sources:
+  - {src: goenka-ds, loc: p. 86, for: tradition, pdf: 98}
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Khandhapabbaṃ, for: tradition}
+  - {src: dpd, loc: s.v. rūpa 1, for: literal, id: 55151}
+  status: ok
+  note: The Goenka glossary gives both senses; the sutta edition renders it as matter in the passage on the aggregates. The second sense covers the Russian word for form.
+  facts:
+  - claim: Rūpa is the four elements and derived matter
+    sources:
+    - {src: sc, loc: SN 12.2, for: fact}
+    - {src: vri-ledi-manuals, loc: p. 13, for: fact, pdf: 36}
+  - claim: Rūpa includes matter inside and outside the body
+    sources:
+    - {src: sc, loc: SN 22.48, for: fact}
+- term: mahābhūta
+  nid: 1795830964358
+  en: four elements (four great elements)
+  tradition: four elements
+  literal: four great elements
+  sources:
+  - {src: goenka-ds, loc: p. 85, for: tradition, pdf: 97, printed_as: Mahā-bhūtāni}
+  - {src: dpd, loc: s.v. mahābhūta, for: literal, id: 51856}
+  status: ok
+  note: The Goenka glossary names the four as earth, water, fire and air; Ledi calls them the four great essentials, a wider wording of the same referent.
+  facts:
+  - claim: 'Goenka tradition: the four qualities appear as sensations in the body'
+    sources:
+    - {src: hart-aol, loc: p. 103, for: fact, pdf: 108}
+- term: paṭhavī-dhātu
+  nid: 1795830964360
+  en: earth element (solid state)
+  tradition: earth element
+  literal: solid state
+  sources:
+  - {src: vri-mahasati, loc: sec. Kāyānupassanā – Dhātumanasikārapabbaṃ, for: sense, printed_as: pathavīdhātu}
+  - {src: goenka-ds, loc: p. 85, for: tradition, pdf: 97, printed_as: pathavī-dhātu}
+  - {src: dpd, loc: s.v. paṭhavīdhātu, for: literal, id: 41515}
+  status: ok
+  note: Both books print the Pāli without the retroflex t. The Goenka glossary pairs the element with weight.
+  facts: []
+- term: āpo-dhātu
+  nid: 1795830964362
+  en: water element (element of cohesion)
+  tradition: water element
+  literal: element of cohesion
+  sources:
+  - {src: vri-mahasati, loc: sec. Kāyānupassanā – Dhātumanasikārapabbaṃ, for: sense, printed_as: āpodhātu}
+  - {src: goenka-ds, loc: p. 85, for: tradition, pdf: 97}
+  - {src: dpd, loc: s.v. āpodhātu 1, for: literal, id: 11966}
+  status: ok
+  note: The sutta edition joins the two parts; the Goenka glossary pairs the element with cohesion.
+  facts: []
+- term: tejo-dhātu
+  nid: 1795830964364
+  en: fire element (element of heat)
+  tradition: fire element
+  literal: element of heat
+  sources:
+  - {src: vri-mahasati, loc: sec. Kāyānupassanā – Dhātumanasikārapabbaṃ, for: sense, printed_as: tejodhātu}
+  - {src: goenka-ds, loc: p. 85, for: tradition, pdf: 97}
+  - {src: dpd, loc: s.v. tejodhātu 1, for: literal, id: 31196}
+  status: ok
+  note: The sutta edition joins the two parts; the Goenka glossary pairs the element with temperature.
+  facts: []
+- term: vāyo-dhātu
+  nid: 1795830964366
+  en: air element (element of motion)
+  tradition: air element
+  literal: element of motion
+  sources:
+  - {src: vri-mahasati, loc: sec. Kāyānupassanā – Dhātumanasikārapabbaṃ, for: sense, printed_as: vāyodhātu}
+  - {src: goenka-ds, loc: p. 85, for: tradition, pdf: 97}
+  - {src: dpd, loc: s.v. vāyodhātu 1, for: literal, id: 66899}
+  - {src: dpd, loc: s.v. vāyodhātu 2, for: literal, id: 74599}
+  status: ok
+  note: The sutta edition joins the two parts; the Goenka glossary pairs the element with motion.
+  facts: []
+- term: upādāyarūpa
+  nid: 1795830964368
+  en: derived matter
+  tradition: null
+  literal: derived matter
+  sources:
+  - {src: dpd, loc: s.v. upādāyarūpa, for: literal, id: 16355}
+  status: ok
+  note: The Manuals print derivative material qualities on p. 28 in a spelling that is not the headword, so that page is not cited; the wording is own after DPD. Rūpa is matter.
+  facts: []
+- term: kalāpa
+  nid: 1795830964370
+  en: smallest indivisible unit of matter (lit. “bundle, group”)
+  tradition: smallest indivisible unit of matter
+  literal: bundle, group
+  sources:
+  - {src: hart-aol, loc: p. 150, for: tradition, pdf: 155}
+  - {src: goenka-ds, loc: p. 84, for: tradition, pdf: 96}
+  - {src: dpd, loc: s.v. kalāpa 2, for: literal, id: 20604}
+  - {src: dpd, loc: s.v. kalāpa 3, for: literal, id: 20605}
+  status: ok
+  note: Hart and Goenka give the same definition; the Russian line adds the literal sense group. Over 40 characters.
+  facts:
+  - claim: 'Goenka tradition: kalāpas are seen at the stage of dissolution (bhaṅga)'
+    sources:
+    - {src: goenka-ssd, loc: p. 6, for: fact, pdf: 24}
+- term: vedanā
+  nid: 1795830964372
+  en: sensation
+  tradition: sensation
+  literal: feeling
+  in_compounds: sensation
+  sources:
+  - {src: hart-aol, loc: p. 154, for: tradition, pdf: 159}
+  - {src: goenka-ds, loc: p. 89, for: tradition, pdf: 101}
+  - {src: vri-mahasati, loc: sec. Vedanānupassanā, for: tradition}
+  - {src: dpd, loc: s.v. vedanā 1, for: literal, id: 70238}
+  status: ok
+  note: goenka-ds writes feeling / sensation; hart-aol and the mahasati text use sensation alone, which wins by precedence. The mahasati English has pleasant, unpleasant and neither-unpleasant-nor-pleasant sensation.
+  facts:
+  - claim: Goenka teaches observing bodily sensations with equanimity
+    sources:
+    - {src: goenka-ssd, loc: p. 48, for: fact, pdf: 66}
+    - {src: hart-aol, loc: p. 154, for: fact, pdf: 159}
+    - {src: goenka-ssd, loc: p. 53, for: fact, pdf: 71}
+  - claim: Everything arising in the mind comes together with sensation
+    sources:
+    - {src: goenka-ssd, loc: p. 26, for: fact, pdf: 44}
+- term: sukhā vedanā
+  nid: 1795830964374
+  en: pleasant sensation
+  tradition: pleasant sensation
+  literal: pleasant sensation
+  sources:
+  - {src: vri-mahasati, loc: sec. Vedanānupassanā, for: tradition}
+  - {src: vri-ubakhin-journal, loc: p. 266, for: tradition, pdf: 280, printed_as: sukha vedanā}
+  - {src: dpd, loc: s.v. sukha 1, for: literal, id: 63455}
+  - {src: dpd, loc: s.v. vedanā 1, for: literal, id: 70238}
+  status: ok
+  note: 'Follows the core renderings: pleasant for sukhā, sensation for vedanā. The sutta edition says these words mean body sensations.'
+  facts:
+  - claim: The mental counterpart of sukhā is joy (somanassa)
+    sources:
+    - {src: goenka-ssd, loc: p. 53, for: fact, pdf: 71}
+    - {src: vri-ledi-manuals, loc: p. 49, for: fact, pdf: 72}
+- term: dukkhā vedanā
+  nid: 1795830964376
+  en: unpleasant sensation
+  tradition: unpleasant sensation
+  literal: unpleasant sensation
+  sources:
+  - {src: vri-mahasati, loc: sec. Vedanānupassanā, for: tradition}
+  - {src: vri-ubakhin-journal, loc: p. 266, for: tradition, pdf: 280, printed_as: dukkha vedanā}
+  - {src: dpd, loc: s.v. dukkha 1, for: literal, id: 32875}
+  - {src: dpd, loc: s.v. vedanā 1, for: literal, id: 70238}
+  status: ok
+  note: 'Follows the core renderings: unpleasant for dukkhā in this compound, sensation for vedanā.'
+  facts:
+  - claim: The mental counterpart of dukkhā is grief (domanassa)
+    sources:
+    - {src: goenka-ssd, loc: p. 53, for: fact, pdf: 71}
+    - {src: vri-ledi-manuals, loc: p. 135, for: fact, pdf: 158}
+    - {src: vri-ledi-manuals, loc: p. 49, for: fact, pdf: 72}
+- term: adukkhamasukhā vedanā
+  nid: 1795830964378
+  en: neutral sensation (neither unpleasant nor pleasant)
+  tradition: neutral sensation
+  literal: neither unpleasant nor pleasant
+  sources:
+  - {src: vri-mahasati, loc: sec. Vedanā in the Practice of Satipaṭṭhāna, for: tradition}
+  - {src: goenka-ssd, loc: p. 53, for: tradition, pdf: 71, printed_as: adukkhamasukha vedana}
+  - {src: dpd, loc: s.v. adukkhamasukha 1, for: literal, id: 2910}
+  - {src: dpd, loc: s.v. vedanā 1, for: literal, id: 70238}
+  status: ok
+  note: The essay of the sutta edition and Goenka say neutral; the bracket spells the same sense out from the DPD parts. Over 40 characters.
+  facts: []
+- term: somanassa-domanassa
+  nid: 1795830964749
+  en: joy and grief (mental pleasure and displeasure)
+  tradition: joy and grief
+  literal: mental pleasure and displeasure
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Maggasaccaniddeso, for: tradition}
+  - {src: dpd, loc: s.v. somanassadomanassa, for: literal, id: 65366}
+  status: ok
+  note: The mahasati edition gives joy and grief for the pair in the jhāna formula; DPD gives (mental) pleasure and displeasure. This card was added after the first card list.
+  facts:
+  - claim: Somanassa and domanassa are the mental counterparts of sukhā and dukkhā
+    sources:
+    - {src: goenka-ssd, loc: p. 53, for: fact, pdf: 71}
+    - {src: goenka-ssd, loc: p. 84, for: fact, pdf: 102}
+    - {src: dpd, loc: s.v. somanassadomanassa, for: fact}
+  - claim: DN 22 defines domanassa as the unpleasant feeling born from mind contact
+    sources:
+    - {src: sc, loc: DN 22, for: fact}
+    - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Dukkhasaccaniddeso, for: fact}
+  - claim: Goenka's vedanānupassanā uses sukhā and dukkhā, not somanassa and domanassa
+    sources:
+    - {src: goenka-ssd, loc: p. 80, for: fact, pdf: 98}
+    - {src: goenka-ssd, loc: p. 84, for: fact, pdf: 102}
+  - claim: The Goenka tradition therefore stresses bodily sensations in vedanānupassanā
+    sources:
+    - {src: goenka-ssd, loc: p. 84, for: fact, pdf: 102}
+  - claim: In abhijjhā-domanassa, domanassa means aversion
+    sources:
+    - {src: goenka-ssd, loc: p. 27, for: fact, pdf: 45}
+- term: saññā
+  nid: 1795830964380
+  en: perception; recognition (lit. “knowing together”)
+  tradition: perception; recognition
+  literal: knowing together
+  sources:
+  - {src: hart-aol, loc: p. 152, for: tradition, pdf: 157}
+  - {src: goenka-ds, loc: p. 87, for: tradition, pdf: 99}
+  - {src: dpd, loc: s.v. saññā 1, for: literal, id: 57393}
+  status: ok
+  note: Both glossaries give the two senses and call it one of the aggregates. Over 40 characters.
+  facts:
+  - claim: 'Goenka: saññā evaluates good or bad, then reaction follows'
+    sources:
+    - {src: goenka-ssd, loc: p. 58, for: fact, pdf: 76}
+    - {src: goenka-ssd, loc: p. 68, for: fact, pdf: 86}
+- term: saṅkhāra
+  nid: 1795830964382
+  en: mental formation; mental reaction (lit. “making together”)
+  tradition: mental formation; mental reaction
+  literal: making together
+  in_compounds:
+    default: mental formation
+    per_compound:
+      saṅkhāra-dukkhatā:
+        en: conditioned things
+        sources:
+        - {src: dpd, loc: s.v. saṅkhāra 4, for: literal, id: 56771}
+      Aniccā vata saṅkhārā:
+        en: conditioned things
+        sources:
+        - {src: hart-aol, loc: p. 105, for: tradition, pdf: 110}
+      saṅkhārupekkhā-ñāṇa:
+        en: formations
+        sources:
+        - {src: dpd, loc: s.v. saṅkhārupekkhāñāṇa, for: literal, id: 87071}
+  sources:
+  - {src: hart-aol, loc: p. 152, for: tradition, pdf: 157}
+  - {src: goenka-ssd, loc: p. 116, for: tradition, pdf: 134}
+  - {src: dpd, loc: s.v. saṅkhāra 3, for: literal, id: 56770}
+  status: ok
+  note: Both glossaries give formation, volitional activity, mental reaction and conditioning as one entry. In the two compounds named first the part means conditioned things (DPD saṅkhāra 4); in saṅkhārupekkhā-ñāṇa DPD says formations.
+  facts:
+  - claim: 'Goenka: reactions of craving and aversion'
+    sources:
+    - {src: goenka-ssd, loc: p. 63, for: fact, pdf: 81}
+  - claim: Old saṅkhāras surface and pass away under equanimity
+    sources:
+    - {src: goenka-ds, loc: p. 87, for: fact, pdf: 99}
+    - {src: hart-aol, loc: p. 152, for: fact, pdf: 157}
+  - claim: Saṅkhāras are volitions of body, speech and mind
+    sources:
+    - {src: sc, loc: SN 12.2, for: fact}
+    - {src: goenka-ds, loc: p. 87, for: fact, pdf: 99}
+    - {src: vri-ubakhin-journal, loc: p. 51, for: fact, pdf: 65}
+- term: viññāṇa
+  nid: 1795830964384
+  en: consciousness (lit. “knowing distinctly”)
+  tradition: consciousness
+  literal: knowing distinctly
+  sources:
+  - {src: hart-aol, loc: p. 154, for: tradition, pdf: 159}
+  - {src: goenka-ds, loc: p. 89, for: tradition, pdf: 101}
+  - {src: dpd, loc: s.v. viññāṇa 1, for: literal, id: 67692}
+  status: ok
+  note: Both glossaries add cognition as a second word, which this card leaves out; the literal part follows DPD and matches seeing distinctly for vipassanā.
+  facts:
+  - claim: In the suttas viññāṇa is sixfold, sense-based consciousness
+    sources:
+    - {src: sc, loc: SN 12.2, for: fact}
+- term: cha bāhirāni āyatanāni
+  nid: 1795830964386
+  en: six external sense spheres
+  tradition: null
+  literal: six external sense spheres
+  sources:
+  - {src: dpd, loc: s.v. cha bāhirāni āyatanāni, for: literal, id: 27263}
+  status: ok
+  note: No local book prints this phrase, so the line is own wording after DPD; sense spheres is how the sutta edition renders the second part elsewhere.
+  facts: []
+
+glosses:
+- card: cha bāhirāni āyatanāni
+  opposite: cha ajjhattikāni āyatanāni
+  en: six internal sense spheres
+  sources:
+  - {src: dpd, loc: s.v. cha ajjhattikāni āyatanāni, for: literal, id: 27262}
+  status: ok
+  note: No local book prints it; own wording after DPD. The Russian gloss (inner spheres, the sense organs) agrees.

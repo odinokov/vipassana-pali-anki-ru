@@ -1,0 +1,786 @@
+# Sourced glossary of subdeck 2 (Teaching): one entry per card of dict/2-Teaching.yaml.
+# It is the citation record of the English card text. It is not a build input: build.py never reads it.
+# Rules: STYLE.md. Sources: sources.yaml. Renderings are in own words; no text is copied from any source.
+# `en` is the translation line; it is composed from `tradition` and `literal`. `facts` lists each fact claim of the explanation with its source item; it is empty when the explanation makes none.
+# `options` (status choice): A and B; the top level repeats A. A source item may carry `printed_as`: the Pāli spelling the book prints, when it differs from the term (that form is accepted).
+
+section: {en: Teaching, src: names-p4, loc: §2}
+
+entries:
+- term: cattāri ariyasaccāni
+  nid: 1795830964244
+  en: four noble truths
+  tradition: four noble truths
+  literal: four noble truths
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ, for: tradition}
+  - {src: hart-aol, loc: p. 149, for: tradition, pdf: 154}
+  - {src: dpd, loc: s.v. cattāri ariyasaccāni, for: literal, id: 26116}
+  status: ok
+  note: No book prints the Pāli phrase; the Mahāsatipaṭṭhāna section and the Hart glossary give the English for the set of truths.
+  facts: []
+- term: dukkha-sacca
+  nid: 1795830964246
+  en: truth of suffering
+  tradition: truth of suffering
+  literal: truth of suffering
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Dukkhasaccaniddeso, for: tradition}
+  - {src: goenka-ds, loc: p. 86, for: tradition, pdf: 98}
+  - {src: dpd, loc: s.v. dukkhasacca, for: literal, id: 32943}
+  status: ok
+  note: 'The parts follow the core words: sacca is truth and dukkha is suffering. The sutta edition adds noble, which belongs to the whole set of truths.'
+  facts: []
+- term: pañcupādānakkhandha
+  nid: 1795830964248
+  en: five aggregates of clinging (five heaps of clinging)
+  tradition: five aggregates of clinging
+  literal: five heaps of clinging
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Khandhapabbaṃ, for: tradition, printed_as: pañca upādānakkhandhā}
+  - {src: goenka-ssd, loc: p. 113, for: tradition, pdf: 131, printed_as: pañcupādānakkhandhā}
+  - {src: dpd, loc: s.v. pañcupādānakkhandhā, for: literal, id: 39950}
+  status: ok
+  note: The Pāli is printed in the plural and, in the sutta edition, split in two. The DPD row is the inflected form of the term.
+  facts: []
+- term: samudaya-sacca
+  nid: 1795830964250
+  en: truth of arising (truth of the origin)
+  tradition: truth of arising
+  literal: truth of the origin
+  sources:
+  - {src: goenka-ssd, loc: p. 116, for: tradition, pdf: 134, printed_as: samudayasacca}
+  - {src: dpd, loc: s.v. samudayasacca, for: literal, id: 59992}
+  status: ok
+  note: The other books print a longer form that adds of suffering, over the 5-word limit, so only the short glossary form of the Satipaṭṭhāna discourses is used.
+  facts: []
+- term: nirodha-sacca
+  nid: 1795830964252
+  en: truth of cessation
+  tradition: null
+  literal: truth of cessation
+  sources:
+  - {src: goenka-ds, loc: p. 85, for: sense, pdf: 97}
+  - {src: dpd, loc: s.v. nirodhasacca, for: literal, id: 38110}
+  status: ok
+  note: 'Own wording. Every book prints a form with of suffering added: six words with the article, five without. The sister cards of the four truths keep the short form, so the card says truth of cessation and tradition is null.'
+  facts: []
+- term: magga-sacca
+  nid: 1795830964254
+  en: truth of the path
+  tradition: truth of the path
+  literal: truth of the path
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Maggasaccaniddeso, for: tradition}
+  - {src: goenka-ssd, loc: p. 90, for: tradition, pdf: 108, printed_as: maggasaccaṃ}
+  - {src: dpd, loc: s.v. maggasacca, for: literal, id: 50540}
+  status: ok
+  note: Longer forms in the books add the goal of the path; the part alone names the path.
+  facts: []
+- term: ariyo aṭṭhaṅgiko maggo
+  nid: 1795830964256
+  en: noble eightfold path
+  tradition: noble eightfold path
+  literal: noble eightfold path
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Maggasaccaniddeso, for: tradition}
+  - {src: vri-ubakhin-journal, loc: p. 130, for: tradition, pdf: 144, printed_as: ariyo aṭṭhaṅgiko maggo}
+  - {src: dpd, loc: s.v. ariyo aṭṭhaṅgiko maggo, for: literal, id: 9050}
+  status: ok
+  note: The sutta edition lists the eight factors after the name, and the Journal prints the Pāli beside the English; lower case follows the style rule.
+  facts:
+  - claim: Speech, action, livelihood belong to the morality group
+    sources:
+    - {src: sc, loc: MN 44, for: fact}
+  - claim: Effort, awareness, concentration belong to the concentration group
+    sources:
+    - {src: sc, loc: MN 44, for: fact}
+  - claim: Understanding and thought belong to the wisdom group
+    sources:
+    - {src: sc, loc: MN 44, for: fact}
+- term: tilakkhaṇa
+  nid: 1795830964258
+  en: three characteristics (three marks)
+  tradition: three characteristics
+  literal: three marks
+  sources:
+  - {src: vri-mahasati, loc: sec. Vedanā in the Practice of Satipaṭṭhāna, for: tradition, printed_as: ti-lakkhaṇā}
+  - {src: vri-ledi-manuals, loc: p. 196, for: tradition, pdf: 219, printed_as: ti-lakkhaṇa}
+  - {src: dpd, loc: s.v. tilakkhaṇa 1, for: literal, id: 30816}
+  status: ok
+  note: The three are impermanence, suffering and non-self.
+  facts: []
+- term: anicca
+  nid: 1795830964260
+  en: impermanence
+  tradition: impermanence
+  literal: not permanent
+  in_compounds:
+    default: impermanence
+    per_compound:
+      Aniccā vata saṅkhārā:
+        en: impermanent
+        sources:
+        - {src: hart-aol, loc: p. 149, for: tradition, pdf: 154}
+        - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  sources:
+  - {src: vri-mahasati, loc: sec. Vedanā in the Practice of Satipaṭṭhāna, for: tradition}
+  - {src: dpd, loc: s.v. anicca 2, for: literal, id: 71783}
+  status: ok
+  note: 'The books give the glossary form impermanent and use the noun impermanence in running text. In the verse the adjective fits: impermanent are conditioned things.'
+  facts:
+  - claim: 'Goenka tradition: impermanence is understood through changing sensations'
+    sources:
+    - {src: goenka-ds, loc: p. 89, for: fact, pdf: 101}
+- term: dukkha
+  nid: 1795830964262
+  en: suffering; unsatisfactoriness
+  tradition: suffering; unsatisfactoriness
+  literal: unease, something unsatisfactory
+  in_compounds:
+    default: suffering
+    per_compound:
+      dukkhā vedanā:
+        en: unpleasant
+        sources:
+        - {src: vri-mahasati, loc: sec. Vedanā in the Practice of Satipaṭṭhāna, for: tradition}
+  sources:
+  - {src: hart-aol, loc: p. 150, for: tradition, pdf: 155}
+  - {src: goenka-ds, loc: p. 84, for: tradition, pdf: 96}
+  - {src: dpd, loc: s.v. dukkha 3, for: literal, id: 32877}
+  status: ok
+  note: Use suffering in dukkha-sacca and dukkha-dukkhatā; in dukkhā vedanā the mahasati endnote and the sensation passage give physical pain or unpleasant, so use unpleasant there.
+  facts: []
+- term: dukkha-dukkhatā
+  nid: 1795830964264
+  en: suffering as pain
+  tradition: null
+  literal: suffering as pain
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 24, for: sense, pdf: 47, printed_as: Dukkhadukkhatā}
+  - {src: dpd, loc: s.v. dukkhadukkhatā, for: literal, id: 32891}
+  status: ok
+  note: Own wording after DPD. Ledi prints it with the word ill for dukkha, while the core rendering of dukkha is suffering; the line keeps the core word and the page explains the bodily and mental kind.
+  facts: []
+- term: saṅkhāra-dukkhatā
+  nid: 1795830964266
+  en: suffering of conditioned things
+  tradition: null
+  literal: suffering of conditioned things
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 24, for: sense, pdf: 47, printed_as: Saṅkhāradukkhatā}
+  - {src: dpd, loc: s.v. saṅkhāradukkhatā, for: literal, id: 56782}
+  - {src: dpd, loc: s.v. saṅkhāra 4, for: literal, id: 56771}
+  status: ok
+  note: Own wording after DPD. Ledi uses the word ill for dukkha; the core word dukkha is suffering. The part saṅkhāra means conditioned things here (core per-compound entry), as the Russian line says.
+  facts: []
+- term: vipariṇāma-dukkhatā
+  nid: 1795830964268
+  en: suffering of change
+  tradition: null
+  literal: suffering of change
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 24, for: sense, pdf: 47, printed_as: Vipariṇāmadukkhatā}
+  - {src: dpd, loc: s.v. vipariṇāmadukkhatā, for: literal, id: 68337}
+  status: ok
+  note: Own wording after DPD. Ledi uses the word ill and the word changeability on a nearby page; the core rendering suffering is kept in this line.
+  facts:
+  - claim: A pleasant sensation is painful when it changes
+    sources:
+    - {src: sc, loc: MN 44, for: fact}
+- term: anattā
+  nid: 1795830964270
+  en: non-self; selflessness
+  tradition: non-self; selflessness
+  literal: non-self; selflessness
+  sources:
+  - {src: vri-mahasati, loc: sec. Vedanā in the Practice of Satipaṭṭhāna, for: tradition, printed_as: anatta}
+  - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  - {src: dpd, loc: s.v. anatta 1, for: literal, id: 3544}
+  status: ok
+  note: The sutta edition prints selflessness; the Goenka glossary and Hart print non-self or not self. The literal is own wording of the DPD sense; the DPD row is the stem form anatta.
+  facts: []
+- term: paṭicca-samuppāda
+  nid: 1795830964272
+  en: dependent origination (lit. “arising together in dependence”)
+  tradition: dependent origination
+  literal: arising together in dependence
+  sources:
+  - {src: vri-mahasati, loc: sec. Vedanā in the Practice of Satipaṭṭhāna, for: tradition, printed_as: paṭiccasamuppāda}
+  - {src: vri-gotama, loc: p. 4, for: tradition, pdf: 9, printed_as: paṭiccasamuppāda}
+  - {src: dpd, loc: s.v. paṭiccasamuppāda, for: literal, id: 40373}
+  status: ok
+  note: Hart and the Goenka glossary print chain of conditioned arising, the same sense in other words; the sutta edition goes first.
+  facts:
+  - claim: Goenka teaches craving arises as a reaction to sensation
+    sources:
+    - {src: goenka-ds, loc: p. 89, for: fact, pdf: 101}
+  - claim: 'Goenka: at the link of sensation, equanimity breaks the chain'
+    sources:
+    - {src: goenka-ds, loc: p. 27, for: fact, pdf: 39}
+- term: avijjā
+  nid: 1795830964274
+  en: ignorance (lit. “not knowing”)
+  tradition: ignorance
+  literal: not knowing
+  sources:
+  - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  - {src: vri-gotama, loc: p. 13, for: tradition, pdf: 18}
+  - {src: dpd, loc: s.v. avijjā, for: literal, id: 10520}
+  status: ok
+  note: The Goenka glossary adds illusion as a second word; the Russian line has only the first sense.
+  facts: []
+- term: nāmarūpa
+  nid: 1795830964276
+  en: mind and matter (lit. “name and form”)
+  tradition: mind and matter
+  literal: name and form
+  in_compounds: mind and matter
+  sources:
+  - {src: goenka-ds, loc: p. 85, for: tradition, pdf: 97}
+  - {src: dpd, loc: s.v. nāmarūpa 1, for: literal, id: 36456}
+  status: ok
+  note: hart-aol has no entry; goenka-ds glossary pairs it with the mental-physical continuum. The Russian line already has the same literal bracket.
+  facts:
+  - claim: 'Goenka: Vipassana investigates mind and matter by direct experience'
+    sources:
+    - {src: goenka-ssd, loc: p. 13, for: fact, pdf: 31}
+- term: nāma
+  nid: 1795830964278
+  en: mind; mentality (lit. “name”)
+  tradition: mind; mentality
+  literal: name
+  sources:
+  - {src: goenka-ds, loc: p. 85, for: tradition, pdf: 97}
+  - {src: vri-ubakhin-journal, loc: p. 35, for: tradition, pdf: 49}
+  - {src: dpd, loc: s.v. nāma 4, for: literal, id: 36430}
+  status: ok
+  note: In the mind-and-matter pair the part means the mental side; DPD gives the plain word name as its literal sense. The sutta edition has no hit for this sense.
+  facts: []
+- term: saḷāyatana
+  nid: 1795830964280
+  en: six sense doors (six sense spheres)
+  tradition: six sense doors
+  literal: six sense spheres
+  sources:
+  - {src: vri-mahasati, loc: sec. Vedanā in the Practice of Satipaṭṭhāna, for: sense}
+  - {src: vri-gotama, loc: p. 13, for: tradition, pdf: 18}
+  - {src: goenka-ssd, loc: p. 47, for: tradition, pdf: 65}
+  - {src: dpd, loc: s.v. saḷāyatana 1, for: literal, id: 61506}
+  status: ok
+  note: The sutta edition prints six sense-spheres in the chain and six sense doors for the doors in the same essay. Ledi prints six sense spheres, which is the DPD sense and the Russian wording; the Gotama and Goenka books say sense doors for the same six, and the card follows them.
+  facts: []
+- term: cakkhu
+  nid: 1795830964282
+  en: eye
+  tradition: eye
+  literal: eye
+  in_compounds: eye
+  sources:
+  - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  - {src: dpd, loc: s.v. cakkhu 1, for: literal, id: 25717}
+  status: ok
+  note: In dhamma-cakkhu the DPD sense is spiritual vision (cakkhu 4, id 25720); eye of Dhamma is still the same rendering, only figurative.
+  facts: []
+- term: sota
+  nid: 1795830964284
+  en: ear
+  tradition: ear
+  literal: ear
+  sources:
+  - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  - {src: vri-ledi-manuals, loc: p. 57, for: tradition, pdf: 80}
+  - {src: dpd, loc: s.v. sota 2.1, for: literal, id: 65199}
+  status: ok
+  note: Sota also means stream in DPD; only the sense organ is meant here.
+  facts: []
+- term: ghāna
+  nid: 1795830964286
+  en: nose
+  tradition: nose
+  literal: nose
+  sources:
+  - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  - {src: vri-ledi-manuals, loc: p. 57, for: tradition, pdf: 80}
+  - {src: dpd, loc: s.v. ghāna, for: literal, id: 25594}
+  status: ok
+  note: The one DPD row lists the word as the organ of smell.
+  facts: []
+- term: jivhā
+  nid: 1795830964288
+  en: tongue
+  tradition: tongue
+  literal: tongue
+  sources:
+  - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  - {src: vri-ledi-manuals, loc: p. 57, for: tradition, pdf: 80}
+  - {src: dpd, loc: s.v. jivhā, for: literal, id: 28513}
+  status: ok
+  note: ''
+  facts: []
+- term: kāya
+  nid: 1795830964290
+  en: body
+  tradition: body
+  literal: body
+  sources:
+  - {src: hart-aol, loc: p. 151, for: tradition, pdf: 156}
+  - {src: goenka-ds, loc: p. 84, for: tradition, pdf: 96}
+  - {src: dpd, loc: s.v. kāya 1.1, for: literal, id: 21131}
+  status: ok
+  note: DPD also lists heap and group for the word; the sense base and the observation of the body use the first sense.
+  facts: []
+- term: mano
+  nid: 1795830964292
+  en: mind
+  tradition: mind
+  literal: mind
+  sources:
+  - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  - {src: dpd, loc: s.v. mano 1, for: literal, id: 51239}
+  status: ok
+  note: Here the word is the sixth sense base, with thoughts as its objects.
+  facts: []
+- term: taṇhā
+  nid: 1795830964294
+  en: craving (lit. “thirst”)
+  tradition: craving
+  literal: thirst
+  in_compounds: craving
+  sources:
+  - {src: hart-aol, loc: p. 153, for: tradition, pdf: 158}
+  - {src: goenka-ds, loc: p. 88, for: tradition, pdf: 100}
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Samudayasaccaniddeso, for: tradition}
+  - {src: dpd, loc: s.v. taṇhā 1, for: literal, id: 29346}
+  status: ok
+  note: Both books say the term covers craving and its mirror image, aversion; the mahasati English renders the three compounds as craving for sensual pleasures, for repeated rebirth and for annihilation.
+  facts:
+  - claim: 'Goenka: the mind reacts blindly to sensations with craving or aversion'
+    sources:
+    - {src: goenka-ds, loc: p. 35, for: fact, pdf: 47}
+- term: kāma-taṇhā
+  nid: 1795830964296
+  en: craving for sensual pleasures (lit. “thirst for sensual pleasure”)
+  tradition: craving for sensual pleasures
+  literal: thirst for sensual pleasure
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Samudayasaccaniddeso, for: tradition, printed_as: kāmataṇhā}
+  - {src: dpd, loc: s.v. kāmataṇhā, for: literal, id: 20990}
+  status: ok
+  note: The part taṇhā keeps the core word craving; the sutta edition names the first of three kinds of craving.
+  facts: []
+- term: bhava-taṇhā
+  nid: 1795830964298
+  en: craving for repeated rebirth (craving for becoming)
+  tradition: craving for repeated rebirth
+  literal: craving for becoming
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Samudayasaccaniddeso, for: tradition, printed_as: bhavataṇhā}
+  - {src: dpd, loc: s.v. bhavataṇhā, for: literal, id: 49531}
+  status: ok
+  note: The core words give craving for becoming; the sutta edition words the same craving as repeated rebirth, a wider paraphrase and no conflict.
+  facts: []
+- term: vibhava-taṇhā
+  nid: 1795830964300
+  en: craving for annihilation (craving for nonexistence)
+  tradition: craving for annihilation
+  literal: craving for nonexistence
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Samudayasaccaniddeso, for: tradition, printed_as: vibhavataṇhā}
+  - {src: goenka-ssd, loc: p. 86, for: sense, pdf: 104}
+  - {src: dpd, loc: s.v. vibhavataṇhā, for: literal, id: 68605}
+  status: ok
+  note: The Mahāsatipaṭṭhāna edition renders the third craving of the arising truth by the first English phrase; the second part is taṇhā, craving, as in the core rendering. goenka-ssd p. 86 explains it as the wish for the round of life to stop, which agrees with the Russian line.
+  facts: []
+- term: upādāna
+  nid: 1795830964302
+  en: clinging; attachment (grasping)
+  tradition: clinging; attachment
+  literal: grasping
+  sources:
+  - {src: vri-gotama, loc: p. 13, for: tradition, pdf: 18}
+  - {src: goenka-ds, loc: p. 89, for: tradition, pdf: 101}
+  - {src: hart-aol, loc: p. 46, for: tradition, pdf: 51}
+  - {src: dpd, loc: s.v. upādāna 2, for: literal, id: 16316}
+  status: ok
+  note: Gotama prints clinging beside the Pāli; the Goenka glossary gives both words; Hart prints attachment among the links of the causal chain, with no Pāli. The Mahāsatipaṭṭhāna edition prints clinging only inside the five aggregates.
+  facts:
+  - claim: Without attachment, nothing to depend on or grasp (anissita)
+    sources:
+    - {src: goenka-ssd, loc: p. 67, for: fact, pdf: 85}
+  - claim: Upādāna is a firm grip
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 121, for: fact, pdf: 144}
+  - claim: Craving is the condition of clinging
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 121, for: fact, pdf: 144}
+    - {src: vri-gotama, loc: p. 13, for: fact, pdf: 18}
+    - {src: sc, loc: SN 12.2, for: fact}
+  - claim: Sensual clinging is craving intensified
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 121, for: fact, pdf: 144}
+- term: bhava
+  nid: 1795830964304
+  en: becoming
+  tradition: becoming
+  literal: being, becoming, existence
+  in_compounds: becoming
+  sources:
+  - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  - {src: goenka-ds, loc: p. 18, for: tradition, pdf: 30}
+  - {src: dpd, loc: s.v. bhava 2, for: literal, id: 49519}
+  status: ok
+  note: goenka-ds glosses it as the process of becoming, and hart-aol has no entry; for bhava-taṇhā the mahasati English says craving for repeated rebirth (sec. 21), a wider paraphrase of the same part.
+  facts: []
+- term: jāti
+  nid: 1795830964306
+  en: birth
+  tradition: birth
+  literal: birth
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Dukkhasaccaniddeso, for: tradition}
+  - {src: vri-gotama, loc: p. 13, for: tradition, pdf: 18}
+  - {src: dpd, loc: s.v. jāti 1, for: literal, id: 28209}
+  status: ok
+  note: Both books print birth for the term in the chain and in the first truth; DPD adds the sense of rebirth.
+  facts: []
+- term: jarā-maraṇa
+  nid: 1795830964308
+  en: decay and death (aging and dying)
+  tradition: decay and death
+  literal: aging and dying
+  sources:
+  - {src: hart-aol, loc: p. 46, for: tradition, pdf: 51}
+  - {src: vri-gotama, loc: p. 13, for: tradition, pdf: 18}
+  - {src: dpd, loc: s.v. jarāmaraṇa, for: literal, id: 28042}
+  status: ok
+  note: Hart and Gotama print decay and death for the last link; the Goenka books print aging and death, the same sense, so Hart is used by precedence. The Mahāsatipaṭṭhāna edition prints the two parts apart, so it cannot carry the compound.
+  facts: []
+- term: saṃsāra
+  nid: 1795830964310
+  en: cycle of rebirth (wandering on)
+  tradition: cycle of rebirth
+  literal: wandering on
+  sources:
+  - {src: hart-aol, loc: p. 152, for: tradition, pdf: 157}
+  - {src: vri-ubakhin-journal, loc: p. 60, for: tradition, pdf: 74}
+  - {src: hart-aol, loc: p. 48, for: sense, pdf: 53}
+  - {src: dpd, loc: s.v. saṃsāra 1, for: literal, id: 61784}
+  status: ok
+  note: Hart glossary and the Journal print the cycle of rebirth; Hart p. 48 words it as repeated existences, the same sense as the Russian line.
+  facts:
+  - claim: Saṃsāra ends with nibbāna when craving is uprooted
+    sources:
+    - {src: vri-gotama, loc: p. 13, for: fact, pdf: 18}
+    - {src: vri-gotama, loc: p. 12, for: fact, pdf: 17}
+- term: punabbhava
+  nid: 1795830964312
+  en: renewed existence; rebirth
+  tradition: null
+  literal: renewed existence; rebirth
+  sources:
+  - {src: dpd, loc: s.v. punabbhava, for: literal, id: 46750}
+  status: ok
+  note: Own wording after DPD. No local book prints the headword (the Mahāsatipaṭṭhāna edition has only the adjective ponobbhavikā, a different word), so there is no tradition English. DPD gives renewed existence and rebirth.
+  facts: []
+- term: paṭisandhi
+  nid: 1795830964314
+  en: rebirth-linking
+  tradition: null
+  literal: rebirth-linking
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 132, for: sense, pdf: 146}
+  - {src: vri-ubakhin-journal, loc: p. 294, for: sense, pdf: 308}
+  - {src: dpd, loc: s.v. paṭisandhi 2, for: literal, id: 40836}
+  status: ok
+  note: Own wording after DPD. The Journal glosses it as conception, the moment the next birth is taken up, which goes to this note. DPD gives rebirth-linking, which is the Russian sense.
+  facts: []
+- term: kamma
+  nid: 1795830964316
+  en: action (deed)
+  tradition: action
+  literal: deed
+  sources:
+  - {src: hart-aol, loc: p. 150, for: tradition, pdf: 155}
+  - {src: goenka-ds, loc: p. 84, for: tradition, pdf: 96}
+  - {src: dpd, loc: s.v. kamma 1, for: literal, id: 20233}
+  status: ok
+  note: Both glossaries print action, an act done by oneself that bears on the future, which matches the Russian line on intentional action; DPD offers deed.
+  facts:
+  - claim: The result of an action comes from its intention
+    sources:
+    - {src: hart-aol, loc: p. 36, for: fact, pdf: 41}
+- term: kammassakatā
+  nid: 1795830964318
+  en: ownership of one's own actions
+  tradition: null
+  literal: ownership of one's own actions
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 86, for: sense, pdf: 109}
+  - {src: dpd, loc: s.v. kammassakatā, for: literal, id: 20353}
+  status: ok
+  note: 'The Manuals print the longer compound Kammassakatā-sammādiṭṭhi, and its English explains the first part: beings own their kamma. That phrase is longer than 5 words, so tradition is null and the wording is our own.'
+  facts: []
+- term: vipāka
+  nid: 1795830964320
+  en: effect (ripening)
+  tradition: effect
+  literal: ripening
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 53, for: tradition, pdf: 67}
+  - {src: vri-ledi-manuals, loc: p. 47, for: tradition, pdf: 70}
+  - {src: dpd, loc: s.v. vipāka 1, for: literal, id: 68412}
+  status: ok
+  note: The Journal lists effect beside the Pāli and the Manuals title the relation as one of effect; the Manuals also use resultant for a class of consciousness. The Russian word fruit fits the DPD sense.
+  facts: []
+- term: paramattha-dhamma
+  nid: 1795830964322
+  en: ultimate realities (things in the highest sense)
+  tradition: ultimate realities
+  literal: things in the highest sense
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 45, for: tradition, pdf: 59, printed_as: paramattha dhamma}
+  - {src: dpd, loc: s.v. paramattha 1, for: literal, id: 42976}
+  - {src: dpd, loc: s.v. dhamma 1.06, for: literal, id: 34631}
+  status: ok
+  note: In this compound, Dhamma takes the per-compound rendering ultimate realities, printed on this Journal page with the Pāli (split spelling). The count of four is not stated on this page.
+  facts: []
+- term: citta
+  nid: 1795830964324
+  en: mind
+  tradition: mind
+  literal: mind, heart
+  in_compounds: mind
+  sources:
+  - {src: hart-aol, loc: p. 150, for: tradition, pdf: 155}
+  - {src: goenka-ds, loc: p. 84, for: tradition, pdf: 96}
+  - {src: vri-mahasati, loc: n. 14, for: tradition}
+  - {src: dpd, loc: s.v. citta 1.1, for: literal, id: 26555}
+  status: ok
+  note: The mahasati endnote says mind is right here and thought would mislead. The Russian line also has a second part, state of mind, which is the same sense.
+  facts: []
+- term: cetasika
+  nid: 1795830964326
+  en: mental factors (mental concomitants)
+  tradition: mental factors
+  literal: mental concomitants
+  sources:
+  - {src: goenka-ssd, loc: p. 17, for: tradition, pdf: 35}
+  - {src: vri-ledi-manuals, loc: p. 8, for: sense, pdf: 31}
+  - {src: dpd, loc: s.v. cetasika 3, for: literal, id: 80638}
+  status: ok
+  note: goenka-ssd names the cetasika in one run of three English words; the first is used, and the Manuals say mental properties on p. 8. The Mahāsatipaṭṭhāna hits are the adjective mental, not this noun.
+  facts:
+  - claim: Seven factors are in every moment of mind
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 9, for: fact, pdf: 32}
+  - claim: Six factors occur with wholesome and unwholesome states alike
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 9, for: fact, pdf: 32}
+    - {src: vri-ledi-manuals, loc: p. 10, for: fact, pdf: 33}
+  - claim: Fourteen factors are unwholesome
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 10, for: fact, pdf: 33}
+  - claim: Twenty-five factors are beautiful (sobhana)
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 56, for: fact, pdf: 79}
+- term: phassa
+  nid: 1795830964328
+  en: contact (touch)
+  tradition: contact
+  literal: touch
+  sources:
+  - {src: vri-mahasati, loc: sec. Vedanā in the Practice of Satipaṭṭhāna, for: tradition}
+  - {src: vri-gotama, loc: p. 13, for: tradition, pdf: 18}
+  - {src: dpd, loc: s.v. phassa 1, for: literal, id: 47646}
+  status: ok
+  note: The edition prints contact in the chain; Gotama prints it beside the Pāli. DPD literal is touch.
+  facts: []
+- term: cetanā
+  nid: 1795830964330
+  en: volition; intention (will)
+  tradition: volition; intention
+  literal: will
+  sources:
+  - {src: hart-aol, loc: p. 156, for: tradition, pdf: 161}
+  - {src: vri-ledi-manuals, loc: p. 10, for: tradition, pdf: 33}
+  - {src: dpd, loc: s.v. cetanā, for: literal, id: 27033}
+  status: ok
+  note: Hart lists will, volition and intention in his notes; the Manuals print volition. Both senses of the Russian line are covered.
+  facts:
+  - claim: Cetanā is present in every moment of mind
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 9, for: fact, pdf: 32}
+  - claim: Kamma is wholesome or unwholesome intention
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 95, for: fact, pdf: 118}
+- term: manasikāra
+  nid: 1795830964332
+  en: attention
+  tradition: attention
+  literal: making in mind
+  in_compounds: attention
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 9, for: tradition, pdf: 32}
+  - {src: dpd, loc: s.v. manasikāra, for: literal, id: 51128}
+  status: ok
+  note: The Manuals of Dhamma and DPD give attention; the same as the Russian line. It was chosen over reflection.
+  facts: []
+- term: yoniso manasikāra
+  nid: 1795830964334
+  en: wise attention
+  tradition: null
+  literal: wise attention
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 17, for: sense, pdf: 40, printed_as: yoniso-manasikāra}
+  - {src: dpd, loc: s.v. yoniso manasikāra, for: literal, id: 54319}
+  status: ok
+  note: Own wording after DPD. The Manuals print rational exercise of mind beside the Pāli, which goes to this note. The card keeps the core word attention and pairs with the gloss unwise attention.
+  facts: []
+- term: ekaggatā
+  nid: 1795830964336
+  en: one-pointedness
+  tradition: null
+  literal: one-pointedness
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 10, for: sense, pdf: 33}
+  - {src: dpd, loc: s.v. ekaggatā, for: literal, id: 17414}
+  status: ok
+  note: Own wording after DPD. The Manuals print concentration of mind next to the Pāli, which goes to this note; Hart and the Journal say one-pointedness of mind without the Pāli. The Russian line fits both.
+  facts: []
+- term: sabbacittasādhāraṇa
+  nid: 1795830964338
+  en: universal mental factors
+  tradition: null
+  literal: universal mental factors
+  sources:
+  - {src: dpd, loc: s.v. sabba 1, for: literal, id: 58771}
+  - {src: dpd, loc: s.v. sādhāraṇa 1, for: literal, id: 62207}
+  - {src: dpd, loc: s.v. cetasika 3, for: literal, id: 80638}
+  status: ok
+  note: Own wording after DPD. The Manuals print the shorter name Sabbacittaka and universal properties for the same group of seven factors, which goes to this note; the long headword itself is not printed locally. The wording universal mental factors is chosen here; citta is mind in the core rendering and is not repeated here.
+  facts: []
+- term: nibbāna
+  nid: 1795830964340
+  en: extinction; liberation (lit. “blowing out”)
+  tradition: extinction; liberation
+  literal: blowing out
+  sources:
+  - {src: hart-aol, loc: p. 151, for: tradition, pdf: 156}
+  - {src: goenka-ds, loc: p. 85, for: tradition, pdf: 97}
+  - {src: vri-mahasati, loc: sec. Vedanā in the Practice of Satipaṭṭhāna, for: tradition}
+  - {src: dpd, loc: s.v. nibbāna 2, for: literal, id: 37570}
+  status: ok
+  note: Hart and Goenka glossaries print extinction; the edition prints liberation beside the Pāli. Both senses are in the Russian line.
+  facts:
+  - claim: Two elements of one nibbāna, not two kinds
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 86, for: fact, pdf: 109}
+- term: saupādisesā nibbānadhātu
+  nid: 1795830964342
+  en: Nibbāna with a remainder
+  tradition: null
+  literal: Nibbāna with a remainder
+  sources:
+  - {src: dpd, loc: s.v. saupādisesa 1, for: literal, id: 56259}
+  - {src: dpd, loc: s.v. nibbānadhātu, for: literal, id: 37578}
+  status: ok
+  note: Own wording after DPD. The Journal prints full extinction of defilements for sa-upādisesa nibbāna, the form without dhātu, which goes to this note. Both Nibbāna cards drop dhātu; the whole term is not printed locally.
+  facts: []
+- term: anupādisesā nibbānadhātu
+  nid: 1795830964344
+  en: Nibbāna with no remainder
+  tradition: null
+  literal: Nibbāna with no remainder
+  sources:
+  - {src: dpd, loc: s.v. anupādisesa 1, for: literal, id: 4820}
+  - {src: dpd, loc: s.v. nibbānadhātu, for: literal, id: 37578}
+  status: ok
+  note: The Manuals print anupādisesa Nibbāna and explain it in a phrase longer than 5 words, so tradition is null and the wording is our own; the whole term with dhātu is not printed.
+  facts: []
+- term: paññatti
+  nid: 1795830964346
+  en: concept; apparent truth (designation)
+  tradition: concept; apparent truth
+  literal: designation
+  sources:
+  - {src: goenka-ssd, loc: p. 113, for: tradition, pdf: 131}
+  - {src: goenka-ssd, loc: p. 4, for: tradition, pdf: 22}
+  - {src: vri-ubakhin-journal, loc: p. 45, for: tradition, pdf: 59}
+  - {src: dpd, loc: s.v. paññatti 1, for: literal, id: 39974}
+  status: ok
+  note: The word list of goenka-ssd gives concept; the discourse and the Journal call paññatti apparent truth. The Russian line (concept, conventional label) fits both.
+  facts:
+  - claim: Goenka calls paññatti apparent truth; Vipassana pierces it toward ultimate truth
+    sources:
+    - {src: goenka-ssd, loc: p. 4, for: fact, pdf: 22}
+- term: saṅkhata
+  nid: 1795830964348
+  en: conditioned things (lit. “put together”)
+  tradition: conditioned things
+  literal: put together
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 52, for: tradition, pdf: 75}
+  - {src: dpd, loc: s.v. saṅkhata, for: literal, id: 56712}
+  status: ok
+  note: The Manuals print conditioned things beside the Pāli; DPD literal is put together. Hart and Goenka have no entry for the word.
+  facts: []
+- term: asaṅkhata
+  nid: 1795830964350
+  en: unconditioned (lit. “not put together”)
+  tradition: unconditioned
+  literal: not put together
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 52, for: tradition, pdf: 75}
+  - {src: dpd, loc: s.v. asaṅkhata 1, for: literal, id: 9320}
+  status: ok
+  note: The Manuals print unconditioned beside the Pāli on the same page as saṅkhata; Hart uses the unconditioned only in the nibbāna entry.
+  facts: []
+- term: sammutisacca
+  nid: 1795830964352
+  en: conventional truth (truth by common agreement)
+  tradition: conventional truth
+  literal: truth by common agreement
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 7, for: tradition, pdf: 30, printed_as: Sammuti-sacca}
+  - {src: dpd, loc: s.v. sammutisacca, for: literal, id: 60909}
+  status: ok
+  note: The Manuals print conventional truth for this term; Hart and Goenka call the same layer apparent truth (no Pāli on those pages), the first words of the Russian line. In compounds, sacca is truth.
+  facts:
+  - claim: 'Goenka teaching: one sees apparent truth and also ultimate truth'
+    sources:
+    - {src: goenka-ds, loc: p. 14, for: fact, pdf: 26}
+
+glosses:
+- card: anicca
+  opposite: nicca
+  en: permanent
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 78, for: tradition, pdf: 92}
+  - {src: dpd, loc: s.v. nicca 1, for: literal, id: 36976}
+  status: ok
+  note: The Journal prints permanent beside the Pāli, as the Russian gloss says.
+- card: anattā
+  opposite: attā
+  en: self
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 78, for: tradition, pdf: 92}
+  - {src: dpd, loc: s.v. atta 1.1, for: literal, id: 2433}
+  status: ok
+  note: The Journal prints self beside the Pāli; the Russian gloss (I, self) agrees.
+- card: yoniso manasikāra
+  opposite: ayoniso manasikāra
+  en: unwise attention
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 17, for: sense, pdf: 40, printed_as: ayoniso-manasikāra}
+  - {src: dpd, loc: s.v. ayoniso manasikāra, for: literal, id: 8799}
+  status: ok
+  note: The Manuals print the Pāli with an improper or irrational exercise of mind, split across the columns of the page, so the wording is our own and keeps the core word attention. The Russian gloss adds that it feeds defilements, which this page does not state.
+- card: sammutisacca
+  opposite: paramatthasacca
+  en: ultimate truth
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 7, for: tradition, pdf: 30, printed_as: Paramattha-sacca}
+  - {src: dpd, loc: s.v. paramatthasacca, for: literal, id: 42980}
+  status: ok
+  note: The Manuals print ultimate truth beside the Pāli, as the Russian gloss (highest truth) says.

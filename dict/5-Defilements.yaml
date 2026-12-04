@@ -1,0 +1,692 @@
+# Vipassana: Pāli → English + Russian::5 Defilements: 30 cards. Source of the Anki deck; build.py reads this file.
+# Russian title: Загрязнения
+#
+# One file per subdeck, one entry per card. The en: block is the English text, the ru: block the Russian text.
+# term, parents, children, see_also, opposites and the ids are shared by both languages and written once.
+# reading: the Pāli reading, stressed on the same vowel in en: and ru: (Latin in en:, Cyrillic in ru:).
+# translation, explanation: the text of the card; build.py makes the HTML. They stay '' in en: until they are written.
+# parents: a headword, or {section: <subdeck title>} = the root of that section; the order is the order of the tree paths.
+# opposites: a headword, or {term: ...} for an opposite that has no card (a free opposite); its text is in glosses:.
+# glosses: in en: and in ru:, only when the entry has free opposites: {free opposite term: text of the opposite}.
+# nid, cid, guid: the ids of the note and the card; keep them, Anki matches notes by them.
+# Tags are not stored: build.py derives them from the tree (subdeck, ancestors, headword).
+# Order of the entries = study order of this subdeck: a card stands after its parents, a child after its parent
+# in the order of "Includes". build.py stops if two cards have the same headword, a reference is unknown,
+# or a relation is one-sided (parents <-> children, see_also <-> see_also, opposites <-> opposites).
+# build.py numbers `due` in this order (study_order), subdecks in the order 1..9.
+
+- term: kilesa
+  en:
+    reading: kilésa
+    translation: "mental defilement (impurity; unwholesome mental state)"
+    explanation: "They are states that stain and torment the mind. In the Abhidhamma (Dhammasaṅgaṇī) there are ten: greed (lobha), hatred (dosa), delusion (moha), conceit (māna), wrong views (diṭṭhi), doubt (vicikicchā), dullness (thīna), agitation (uddhacca), shamelessness (ahirika) and recklessness (anottappa)."
+  ru:
+    reading: киле́са
+    translation: загрязнения ума
+    explanation: 'Состояния, которые пачкают и мучают ум. В Абхидха́мме (Dhammasaṅgaṇī) их десять: жадность (lobha), ненависть (dosa), заблуждение (moha), самомнение (māna), ложные воззрения (diṭṭhi), сомнение (vicikicchā), вялость (thīna), беспокойство (uddhacca), бесстыдство (ahirika) и отсутствие страха перед дурным (anottappa).'
+  parents:
+  - section: Defilements
+  children:
+  - akusala-mūla
+  - māna
+  - diṭṭhi
+  - vicikicchā
+  - thīna
+  - uddhacca
+  - ahirika
+  - anottappa
+  see_also:
+  - akusala
+  - nīvaraṇa
+  - anusaya
+  - āsava
+  - Abhidhamma-piṭaka
+  opposites: []
+  nid: 1795830964442
+  cid: 1795830964443
+  guid: 'b^%kjYc2I:'
+- term: akusala-mūla
+  en:
+    reading: akúsala-mū́la
+    translation: "unwholesome roots"
+    explanation: "There are three unwholesome roots. All unwholesome (akusala) states and actions are rooted in greed (lobha), in hatred (dosa) and in delusion (moha). Each unwholesome moment has only one or two of these roots."
+  ru:
+    reading: аку́сала-му́ла
+    translation: три корня неблагого
+    explanation: Жадность (lobha), ненависть (dosa) и заблуждение (moha) — корни всех неблагих (akusala) состояний и поступков. В каждый неблагой момент действуют только один или два из этих корней.
+  parents:
+  - kilesa
+  children:
+  - lobha
+  - dosa
+  - moha
+  see_also:
+  - akusala
+  opposites:
+  - kusala-mūla
+  nid: 1795830964444
+  cid: 1795830964445
+  guid: 'Rj!WiB%;t'
+- term: lobha
+  en:
+    reading: lóbha
+    translation: "greed (wanting, covetousness)"
+    explanation: "It is the wish to possess, or attraction; in the Goenka tradition, lobha is also rendered as craving, the reaction to a pleasant sensation (sukhā vedanā). A synonym is rāga."
+  ru:
+    reading: ло́бха
+    translation: жадность
+    explanation: Желание обладать, влечение; у Гое́нки — реакция на приятное ощущение (sukhā vedanā). Синоним — rāga.
+  parents:
+  - akusala-mūla
+  children: []
+  see_also:
+  - rāga
+  - taṇhā
+  - sukhā vedanā
+  - kāmacchanda
+  opposites:
+  - alobha
+  nid: 1795830964446
+  cid: 1795830964447
+  guid: 'jmX}uAFu?H'
+- term: dosa
+  en:
+    reading: dósa
+    translation: "aversion; hatred (ill will)"
+    explanation: "It is dislike, anger (kodha) and repugnance (paṭigha); in the Goenka tradition, aversion is the reaction to an unpleasant sensation (dukkhā vedanā)."
+  ru:
+    reading: до́са
+    translation: отвращение, ненависть
+    explanation: Неприязнь, гнев (kodha), отторжение (paṭigha); у Гое́нки — реакция на неприятное ощущение (dukkhā vedanā).
+  parents:
+  - akusala-mūla
+  children: []
+  see_also:
+  - byāpāda
+  - paṭigha
+  - dukkhā vedanā
+  - vibhava-taṇhā
+  opposites:
+  - adosa
+  - mettā
+  nid: 1795830964448
+  cid: 1795830964449
+  guid: 'w<n>s6^IUD'
+- term: moha
+  en:
+    reading: móha
+    translation: "delusion (confusion)"
+    explanation: "It is cloudiness of mind and ignorance of the true nature of phenomena. A synonym is avijjā."
+  ru:
+    reading: мо́ха
+    translation: заблуждение
+    explanation: Неясность ума, незнание истинной природы явлений; синоним avijjā.
+  parents:
+  - akusala-mūla
+  children: []
+  see_also:
+  - avijjā
+  - adukkhamasukhā vedanā
+  - ahirika
+  - anottappa
+  opposites:
+  - amoha
+  - paññā
+  nid: 1795830964450
+  cid: 1795830964451
+  guid: 'ErIWJdVtMl'
+- term: ahirika
+  en:
+    reading: ahírika
+    translation: "shamelessness (lack of conscience)"
+    explanation: "It is the lack of shame (hirī) about wrongdoing, an insensitive conscience. In AN 2.7, it forms a pair with recklessness (anottappa); in the Abhidhamma it is one of the ten mental defilements (kilesa) and accompanies every unwholesome state of mind."
+    glosses:
+      hirī: "moral shame"
+  ru:
+    reading: ахи́рика
+    translation: бесстыдство
+    explanation: Отсутствие стыда перед дурным, нечуткость совести (hirī). В AN 2.7 — парой с anottappa; в Абхидха́мме — один из десяти kilesa и сопровождает каждое неблагое состояние ума.
+    glosses:
+      hirī: стыд перед дурным, совесть
+  parents:
+  - kilesa
+  children: []
+  see_also:
+  - anottappa
+  - akusala
+  - moha
+  opposites:
+  - term: hirī
+  nid: 1795830964452
+  cid: 1795830964453
+  guid: 'KF}#(B9A-*'
+- term: anottappa
+  en:
+    reading: anottáppa
+    translation: "recklessness (no dread of wrongdoing)"
+    explanation: "It is the lack of fear (ottappa) of the consequences of wrongdoing. In AN 2.7, it forms a pair with shamelessness (ahirika); in the Abhidhamma it is one of the ten mental defilements (kilesa) and accompanies every unwholesome state of mind."
+    glosses:
+      ottappa: "moral dread"
+  ru:
+    reading: анотта́ппа
+    translation: отсутствие страха перед дурным
+    explanation: Отсутствие боязни последствий дурного (ottappa). Пара к ahirika (AN 2.7); в Абхидха́мме — один из десяти kilesa и сопровождает каждое неблагое состояние ума.
+    glosses:
+      ottappa: боязнь дурного, осмотрительность
+  parents:
+  - kilesa
+  children: []
+  see_also:
+  - ahirika
+  - akusala
+  - moha
+  opposites:
+  - term: ottappa
+  nid: 1795830964454
+  cid: 1795830964455
+  guid: 'O[_^!Y$P%0'
+- term: rāga
+  en:
+    reading: rā́ga
+    translation: "craving (passion, attachment)"
+    explanation: "It is a synonym of lobha; in the Goenka tradition, craving is the reaction to a pleasant sensation (sukhā vedanā). It belongs to the triad rāga, dosa, moha, where rāga, like taṇhā, is rendered as craving."
+  ru:
+    reading: ра́га
+    translation: страсть, влечение
+    explanation: Синоним lobha; у Гое́нки — реакция на приятное ощущение (sukhā vedanā). Входит в тройку rāga, dosa, moha; там же rāga, как и taṇhā, передаётся словом «жажда».
+  parents:
+  - section: Defilements
+  children: []
+  see_also:
+  - lobha
+  - taṇhā
+  - kāmarāga
+  opposites: []
+  nid: 1795830964456
+  cid: 1795830964457
+  guid: 'mxz`s+iWt]'
+- term: anusaya
+  en:
+    reading: anúsaya
+    translation: "dormant mental impurity (latent tendency)"
+    explanation: "They are dormant dispositions of the mind. In MN 44 the tendency to craving (rāga) underlies a pleasant sensation (vedanā), repugnance (paṭigha) an unpleasant one and ignorance (avijjā) a neutral one, though not in every case. There are seven latent tendencies (AN 7.11): kāmarāga, paṭigha, diṭṭhi, vicikicchā, māna, bhavarāga, avijjā."
+  ru:
+    reading: ану́сая
+    translation: скрытые склонности
+    explanation: 'Спящие предрасположенности ума. По MN 44, склонность к страсти (rāga) лежит в основе приятного ощущения (vedanā), склонность к отторжению (paṭigha) — неприятного, к неведению (avijjā) — нейтрального, но не всегда. Всего их семь (AN 7.11): kāmarāga, paṭigha, diṭṭhi, vicikicchā, māna, bhavarāga, avijjā.'
+  parents:
+  - section: Defilements
+  children:
+  - kāmarāga
+  - paṭigha
+  - diṭṭhi
+  - vicikicchā
+  - māna
+  - bhavarāga
+  - avijjā
+  see_also:
+  - vedanā
+  - kilesa
+  - saṅkhāra
+  - adukkhamasukhā vedanā
+  - āsava
+  opposites: []
+  nid: 1795830964458
+  cid: 1795830964459
+  guid: 'CIfo:Ct$<='
+- term: diṭṭhi
+  en:
+    reading: díṭṭhi
+    translation: "view"
+    explanation: "It is a view, an opinion; more often a wrong view that one clings to. In the Abhidhamma (Dhammasaṅgaṇī) it is one of the ten mental defilements (kilesa); in AN 7.11, diṭṭhānusaya is one of the seven latent tendencies."
+  ru:
+    reading: ди́ттхи
+    translation: воззрение; ложное воззрение
+    explanation: Взгляд, мнение; чаще — ложный взгляд, за который цепляются. В Абхидха́мме входит в десять kilesa (Dhammasaṅgaṇī); в AN 7.11 — diṭṭhānusaya, одна из семи скрытых склонностей.
+  parents:
+  - kilesa
+  - anusaya
+  children: []
+  see_also:
+  - sakkāya-diṭṭhi
+  - upādāna
+  - vicikicchā
+  - sammā-diṭṭhi
+  opposites: []
+  nid: 1795830964460
+  cid: 1795830964461
+  guid: 'x-zw;UT7Sr'
+- term: bhavarāga
+  en:
+    reading: bhavarā́ga
+    translation: "passion for becoming"
+    explanation: "It is attraction to becoming (bhava + rāga). As bhavarāgānusayo it is the sixth of the seven latent tendencies (AN 7.11). In SN 22.102, the perception of impermanence (aniccasaññā), when developed and cultivated, removes kāmarāga, rūparāga and bhavarāga."
+  ru:
+    reading: бхавара́га
+    translation: страсть к существованию
+    explanation: Влечение к существованию (bhava + rāga); шестая из семи скрытых склонностей — bhavarāgānusayo (AN 7.11). В SN 22.102 восприятие непостоянства (aniccasaññā), когда оно развито и взращено, устраняет и kāmarāga, и rūparāga, и bhavarāga.
+  parents:
+  - anusaya
+  children: []
+  see_also:
+  - bhava-taṇhā
+  - rūparāga
+  - arūparāga
+  - anicca
+  opposites: []
+  nid: 1795830964462
+  cid: 1795830964463
+  guid: 'l&DQY]5v=-'
+- term: āsava
+  en:
+    reading: ā́sava
+    translation: "mental impurity (outflow)"
+    explanation: "They are the deepest mental impurities, literally those that flow out of the mind: sensual desire (kāmāsava), desire for becoming (bhavāsava) and ignorance (avijjāsava) in DN 33; the Abhidhamma adds a fourth, views (diṭṭhāsava). Their destruction (āsavakkhaya) marks a liberated being (arahant)."
+  ru:
+    reading: а́сава
+    translation: глубинные загрязнения, «истечения»
+    explanation: 'Самые глубокие загрязнения, «вытекающие» из ума: влечение к чувственному (kāmāsava), к существованию (bhavāsava) и неведение (avijjāsava) — так в DN 33; Абхидха́мма добавляет четвёртое, воззрения (diṭṭhāsava). Их уничтожение (āsavakkhaya) — признак арха́та (arahant).'
+  parents:
+  - section: Defilements
+  children: []
+  see_also:
+  - kilesa
+  - anusaya
+  - arahant
+  opposites: []
+  nid: 1795830964464
+  cid: 1795830964465
+  guid: 'Gh^m8<{MQ*'
+- term: nīvaraṇa
+  en:
+    reading: nīváraṇa
+    translation: "hindrance (covering, obstacle)"
+    explanation: "The five hindrances are obstacles that cloud the mind and get in the way of concentration (samādhi) and insight (vipassanā). Knowing whether a hindrance is present, how it arises, how it is given up and how it does not arise again (MN 10) is part of observation of mental contents (dhammānupassanā)."
+  ru:
+    reading: нива́рана
+    translation: пять препятствий
+    explanation: Помехи, которые застилают ум и мешают сосредоточению (samādhi) и прозрению (vipassanā). Знать, есть ли помеха, как она возникает, как отбрасывается и как больше не возникает (MN 10), — часть dhammānupassanā.
+  parents:
+  - section: Defilements
+  children:
+  - kāmacchanda
+  - byāpāda
+  - thīna-middha
+  - uddhacca-kukkucca
+  - vicikicchā
+  see_also:
+  - kilesa
+  - satta bojjhaṅgā
+  - dhammānupassanā
+  - upacāra samādhi
+  - citta-visuddhi
+  opposites: []
+  nid: 1795830964466
+  cid: 1795830964467
+  guid: 'C:{zijY9e&'
+- term: kāmacchanda
+  en:
+    reading: kāmacchánda
+    translation: "sense desire (wish for sensual pleasure)"
+    explanation: "It is the first hindrance: attraction to pleasant objects of the senses."
+  ru:
+    reading: камаччха́нда
+    translation: чувственное желание
+    explanation: Влечение к приятным объектам чувств; первое препятствие.
+  parents:
+  - nīvaraṇa
+  children: []
+  see_also:
+  - kāma-taṇhā
+  - lobha
+  - kāmarāga
+  - chanda
+  - pañcorambhāgiyāni saṃyojanāni
+  opposites:
+  - nekkhamma
+  nid: 1795830964468
+  cid: 1795830964469
+  guid: 'D&Y^_q.ECc'
+- term: byāpāda
+  en:
+    reading: byāpā́da
+    translation: "aversion (ill will; malevolence)"
+    explanation: "It is the second hindrance: malice, irritation and dislike."
+  ru:
+    reading: бьяпа́да
+    translation: недоброжелательность
+    explanation: Злоба, раздражение, неприязнь; второе препятствие.
+  parents:
+  - nīvaraṇa
+  children: []
+  see_also:
+  - dosa
+  - paṭigha
+  - pañcorambhāgiyāni saṃyojanāni
+  opposites:
+  - mettā
+  nid: 1795830964470
+  cid: 1795830964471
+  guid: 'bcCHn:Yn4s'
+- term: thīna-middha
+  en:
+    reading: thī́na-míddha
+    translation: "sloth and torpor (dullness and drowsiness)"
+    explanation: "It is the third hindrance: dullness and numbness of the mind (thīna) and sleepy heaviness (middha). Effort (viriya) counteracts it."
+  ru:
+    reading: тхи́на-ми́ддха
+    translation: вялость и сонливость
+    explanation: Вялость, оцепенение ума (thīna) и сонливая тяжесть (middha); третье препятствие. Противодействие — усилие (viriya).
+  parents:
+  - nīvaraṇa
+  children: []
+  see_also:
+  - thīna
+  opposites:
+  - viriya
+  nid: 1795830964472
+  cid: 1795830964473
+  guid: 'pxV)0VBOpj'
+- term: thīna
+  en:
+    reading: thī́na
+    translation: "sloth (dullness)"
+    explanation: "In the Abhidhamma, one of the ten defilements (kilesa): dullness and numbness of the mind. With middha it forms the third hindrance (thīna-middha); the commentary tells them apart: thīna is a sickness of the mind, middha of the mental factors."
+  ru:
+    reading: тхи́на
+    translation: вялость
+    explanation: 'В Абхидха́мме — одно из десяти загрязнений (kilesa): вялость, оцепенение ума. Вместе с middha образует третье препятствие (thīna-middha); комментарий различает их: thīna — недуг ума, middha — недуг ментальных факторов.'
+  parents:
+  - kilesa
+  children: []
+  see_also:
+  - thīna-middha
+  opposites: []
+  nid: 1795830964751
+  cid: 1795830964752
+  guid: 'Pn/n)IO~N!'
+- term: uddhacca-kukkucca
+  en:
+    reading: uddhácca-kukkúcca
+    translation: "agitation and remorse (restlessness and uneasiness)"
+    explanation: "It is the fourth hindrance: agitation and scatteredness of the mind (uddhacca) and remorse for wrongdoing and for good left undone (kukkucca)."
+  ru:
+    reading: уддха́чча-кукку́чча
+    translation: беспокойство и сожаление
+    explanation: Взбудораженность, разбросанность ума (uddhacca) и раскаяние о дурном поступке и о несделанном благом (kukkucca); четвёртое препятствие.
+  parents:
+  - nīvaraṇa
+  children: []
+  see_also:
+  - uddhacca
+  opposites:
+  - passaddhi
+  nid: 1795830964474
+  cid: 1795830964475
+  guid: 'E@e~~~XyWq'
+- term: saṃyojana
+  en:
+    reading: saṃyójana
+    translation: "fetter; bondage (lit. “binding together”)"
+    explanation: "The ten fetters bind beings to the cycle of rebirth (saṃsāra). The first three end at stream entry (sotāpatti), the fourth and fifth weaken in the once-returner (sakadāgāmī) per the commentaries and end in the non-returner (anāgāmī), the last five only in the liberated being (arahant). In AN 10.13, the fourth and fifth are kāmacchanda and byāpāda."
+  ru:
+    reading: самьо́джана
+    translation: десять оков
+    explanation: Узы, привязывающие к круговороту рождений (saṃsāra). Первые три отпадают при вхождении в поток (sotāpatti), четвёртая и пятая слабеют у sakadāgāmī (по комментариям) и отпадают у anāgāmī, последние пять — только у арха́та (arahant). В AN 10.13 четвёртая и пятая названы kāmacchanda и byāpāda.
+  parents:
+  - section: Defilements
+  children:
+  - sakkāya-diṭṭhi
+  - vicikicchā
+  - sīlabbata-parāmāsa
+  - kāmarāga
+  - paṭigha
+  - rūparāga
+  - arūparāga
+  - māna
+  - uddhacca
+  - avijjā
+  see_also:
+  - ariya-puggala
+  - saṃsāra
+  - magga-ñāṇa
+  - pañcorambhāgiyāni saṃyojanāni
+  - pañcuddhambhāgiyāni saṃyojanāni
+  - sattakkhattuparama
+  opposites: []
+  nid: 1795830964476
+  cid: 1795830964477
+  guid: 'wRHu{A.pW('
+- term: sakkāya-diṭṭhi
+  en:
+    reading: sakkā́ya-díṭṭhi
+    translation: "belief in a self; view of an existing body"
+    explanation: "It is the first of the ten fetters: the belief that the aggregates (khandha) are a self or belong to a self. It falls away in the stream-enterer (sotāpanna)."
+  ru:
+    reading: сакка́я-ди́ттхи
+    translation: воззрение о личности
+    explanation: Убеждение, что совокупности (khandha) — это «я» или принадлежат «я». Первая из оков; исчезает у вошедшего в поток (sotāpanna).
+  parents:
+  - saṃyojana
+  children: []
+  see_also:
+  - anattā
+  - sotāpanna
+  - māna
+  - diṭṭhi-visuddhi
+  - diṭṭhi
+  - pañcorambhāgiyāni saṃyojanāni
+  opposites: []
+  nid: 1795830964478
+  cid: 1795830964479
+  guid: 'gb3:VA9S~X'
+- term: vicikicchā
+  en:
+    reading: vicikícchā
+    translation: "doubt (uncertainty)"
+    explanation: "It is the fifth hindrance and the second of the ten fetters (saṃyojana): hesitant doubt about the Buddha, Dhamma and Saṅgha and about the training (sikkhā), which paralyzes practice."
+  ru:
+    reading: вичики́ччха
+    translation: сомнение
+    explanation: Нерешительное сомнение в Бу́дде, Дха́мме, Са́нгхе и в тренировке (sikkhā), парализующее практику. Пятое препятствие и вторая из десяти оков (saṃyojana).
+  parents:
+  - nīvaraṇa
+  - saṃyojana
+  - kilesa
+  - anusaya
+  children: []
+  see_also:
+  - kaṅkhāvitaraṇa-visuddhi
+  - diṭṭhi
+  opposites:
+  - saddhā
+  nid: 1795830964480
+  cid: 1795830964481
+  guid: 'x+#Cw_uNUH'
+- term: sīlabbata-parāmāsa
+  en:
+    reading: sīlábbata-parāmā́sa
+    translation: "attachment to rites and rituals (lit. “clinging to rites and rules”)"
+    explanation: "It is the third of the ten fetters: the belief that rules (sīla), vows (vata) or rituals lead to liberation by themselves."
+  ru:
+    reading: сила́ббата-парама́са
+    translation: цепляние за обряды и правила
+    explanation: Убеждение, что правила (sīla), обеты (vata) или ритуалы сами по себе ведут к освобождению. Третья из оков.
+  parents:
+  - saṃyojana
+  children: []
+  see_also:
+  - sotāpanna
+  opposites: []
+  nid: 1795830964482
+  cid: 1795830964483
+  guid: 'tUK=tc3zmL'
+- term: kāmarāga
+  en:
+    reading: kāmarā́ga
+    translation: "passion for sensual pleasure"
+    explanation: "It is the fourth of the ten fetters: attraction to sensual pleasures; in AN 10.13, kāmacchanda stands in this place. It weakens in the once-returner (sakadāgāmī) according to the commentaries and falls away in the non-returner (anāgāmī)."
+  ru:
+    reading: камара́га
+    translation: чувственная страсть
+    explanation: Влечение к чувственным удовольствиям; четвёртая из оков (в AN 10.13 на этом месте — kāmacchanda); ослабевает (по комментариям) у однажды возвращающегося (sakadāgāmī), исчезает у невозвращающегося (anāgāmī).
+  parents:
+  - saṃyojana
+  - anusaya
+  children: []
+  see_also:
+  - kāmacchanda
+  - kāma-taṇhā
+  - rāga
+  - sakadāgāmī
+  - anāgāmī
+  opposites: []
+  nid: 1795830964484
+  cid: 1795830964485
+  guid: 'xA8(^k-Cx!'
+- term: paṭigha
+  en:
+    reading: páṭigha
+    translation: "repugnance (repulsion; striking back)"
+    explanation: "It is the fifth of the ten fetters: repulsion, irritation and malice; in AN 10.13, byāpāda stands in this place. It weakens in the once-returner (sakadāgāmī) according to the commentaries and falls away in the non-returner (anāgāmī)."
+  ru:
+    reading: па́тигха
+    translation: отторжение, раздражение
+    explanation: Отторжение, раздражение, злоба; пятая из оков (в AN 10.13 на этом месте — byāpāda); ослабевает (по комментариям) у однажды возвращающегося (sakadāgāmī), исчезает у невозвращающегося (anāgāmī).
+  parents:
+  - saṃyojana
+  - anusaya
+  children: []
+  see_also:
+  - dosa
+  - sakadāgāmī
+  - anāgāmī
+  - byāpāda
+  opposites: []
+  nid: 1795830964486
+  cid: 1795830964487
+  guid: 'Q&LS-L#j~-'
+- term: rūparāga
+  en:
+    reading: rūparā́ga
+    translation: "passion for form-realm existence"
+    explanation: "It is the sixth of the ten fetters: attachment to the form-realm worlds (rūpa-loka) and to absorptions in the form sphere (rūpajjhāna)."
+  ru:
+    reading: рупара́га
+    translation: страсть к тонкоматериальному бытию
+    explanation: Привязанность к тонкоматериальным мирам (rūpa-loka) и состояниям (rūpajjhāna); шестая из оков.
+  parents:
+  - saṃyojana
+  children: []
+  see_also:
+  - rūpajjhāna
+  - pañcuddhambhāgiyāni saṃyojanāni
+  - bhavarāga
+  opposites: []
+  nid: 1795830964488
+  cid: 1795830964489
+  guid: 'hxM4c5FTf'
+- term: arūparāga
+  en:
+    reading: arūparā́ga
+    translation: "passion for formless-realm existence"
+    explanation: "It is the seventh of the ten fetters: attachment to the formless-realm worlds (arūpa-loka) and to absorptions in the formless sphere (arūpajjhāna)."
+  ru:
+    reading: арупара́га
+    translation: страсть к нематериальному бытию
+    explanation: Привязанность к нематериальным мирам (arūpa-loka) и состояниям (arūpajjhāna); седьмая из оков.
+  parents:
+  - saṃyojana
+  children: []
+  see_also:
+  - pañcuddhambhāgiyāni saṃyojanāni
+  - bhavarāga
+  opposites: []
+  nid: 1795830964490
+  cid: 1795830964491
+  guid: 'F{SatqO$$m'
+- term: māna
+  en:
+    reading: mā́na
+    translation: "conceit; pride (comparing oneself)"
+    explanation: "It is the eighth of the ten fetters: the comparing of oneself with others as better, worse or equal. It falls away only in the liberated being (arahant). The I-am conceit (asmimāna) still lingers after the five lower fetters are gone (SN 22.89)."
+  ru:
+    reading: ма́на
+    translation: самомнение
+    explanation: 'Сравнение себя с другими: «я лучше, хуже, равен»; восьмая из оков, исчезает лишь у арха́та (arahant). Самомнение «я есть» (asmimāna) остаётся и после отпадения пяти низших оков (SN 22.89).'
+  parents:
+  - saṃyojana
+  - kilesa
+  - anusaya
+  children: []
+  see_also:
+  - sakkāya-diṭṭhi
+  opposites: []
+  nid: 1795830964492
+  cid: 1795830964493
+  guid: 'Cz*},a^Ri}'
+- term: uddhacca
+  en:
+    reading: uddhácca
+    translation: "agitation"
+    explanation: "It is the ninth of the ten fetters: an agitation of the mind."
+  ru:
+    reading: уддха́чча
+    translation: беспокойство
+    explanation: Взбудораженность ума; девятая из оков.
+  parents:
+  - saṃyojana
+  - kilesa
+  children: []
+  see_also:
+  - uddhacca-kukkucca
+  opposites: []
+  nid: 1795830964494
+  cid: 1795830964495
+  guid: 'EU&:r~-GF'
+- term: pañcorambhāgiyāni saṃyojanāni
+  en:
+    reading: pañcorambhāgiyā́ni saṃyojanā́ni
+    translation: "five lower fetters"
+    explanation: "In AN 10.13, the five are sakkāya-diṭṭhi, vicikicchā, sīlabbata-parāmāsa, kāmacchanda and byāpāda. The first three fall away in a stream-enterer; all five have ended in a non-returner (anāgāmī, AN 3.86), and a liberated being (arahant) has ended them too."
+  ru:
+    reading: панчорамбхагия́ни самьоджана́ни
+    translation: пять низших оков
+    explanation: 'AN 10.13: sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāsa, kāmacchanda, byāpāda. Первые три исчерпаны у вошедшего в поток; все пять оставлены у невозвращающегося (anāgāmī, AN 3.86), а также у арха́та (arahant).'
+  parents:
+  - section: Defilements
+  children: []
+  see_also:
+  - saṃyojana
+  - sakkāya-diṭṭhi
+  - kāmacchanda
+  - byāpāda
+  - anāgāmī
+  opposites:
+  - pañcuddhambhāgiyāni saṃyojanāni
+  nid: 1795830964496
+  cid: 1795830964497
+  guid: 'HevJ4dUA~~'
+- term: pañcuddhambhāgiyāni saṃyojanāni
+  en:
+    reading: pañcuddhambhāgiyā́ni saṃyojanā́ni
+    translation: "five higher fetters"
+    explanation: "In AN 10.13, the five are rūparāga, arūparāga, māna, uddhacca and avijjā. They remain in a non-returner (anāgāmī), who has abandoned only the five lower fetters (AN 3.86); a liberated being (arahant) abandons them completely."
+  ru:
+    reading: панчуддхамбхагия́ни самьоджана́ни
+    translation: пять высших оков
+    explanation: 'AN 10.13: rūparāga, arūparāga, māna, uddhacca, avijjā. Остаются у невозвращающегося (anāgāmī), оставившего лишь пять низших (AN 3.86); полностью оставляет их арха́т.'
+  parents:
+  - section: Defilements
+  children: []
+  see_also:
+  - saṃyojana
+  - rūparāga
+  - arūparāga
+  - avijjā
+  - arahant
+  opposites:
+  - pañcorambhāgiyāni saṃyojanāni
+  nid: 1795830964498
+  cid: 1795830964499
+  guid: 'nc$50OUW,S'

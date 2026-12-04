@@ -1,0 +1,246 @@
+# Decks and deck options of the package. Same order as in the collection; the keys are the keys of
+# the Anki JSON. mod and usn of the decks are set by build.py. desc_file names the file in this folder
+# that holds the description (the key desc) of the deck.
+# The subdecks are "Vipassana: Pāli → English + Russian::<n> <title>": the number and the title (spaces as hyphens) are in the
+# file name of the cards in dict/, the title is the name of a tree section.
+
+decks:
+- id: 1795830964738
+  name: 'Vipassana: Pāli → English + Russian::2 Teaching'
+  lrnToday: [0, 0]
+  revToday: [0, 0]
+  newToday: [0, 0]
+  timeToday: [0, 0]
+  collapsed: false
+  browserCollapsed: false
+  desc: ''
+  dyn: 0
+  conf: 1
+  extendNew: 0
+  extendRev: 0
+  reviewLimit: null
+  newLimit: null
+  reviewLimitToday: null
+  newLimitToday: null
+- id: 1795830964739
+  name: 'Vipassana: Pāli → English + Russian::1 Foundations'
+  lrnToday: [0, 0]
+  revToday: [0, 0]
+  newToday: [0, 0]
+  timeToday: [0, 0]
+  collapsed: false
+  browserCollapsed: false
+  desc: ''
+  dyn: 0
+  conf: 1
+  extendNew: 0
+  extendRev: 0
+  reviewLimit: null
+  newLimit: null
+  reviewLimitToday: null
+  newLimitToday: null
+- id: 1795830964740
+  name: 'Vipassana: Pāli → English + Russian::8 Course and tradition'
+  lrnToday: [0, 0]
+  revToday: [0, 0]
+  newToday: [0, 0]
+  timeToday: [0, 0]
+  collapsed: false
+  browserCollapsed: false
+  desc: ''
+  dyn: 0
+  conf: 1
+  extendNew: 0
+  extendRev: 0
+  reviewLimit: null
+  newLimit: null
+  reviewLimitToday: null
+  newLimitToday: null
+- id: 1
+  name: Default
+  lrnToday: [0, 0]
+  revToday: [0, 0]
+  newToday: [0, 0]
+  timeToday: [0, 0]
+  collapsed: true
+  browserCollapsed: true
+  desc: ''
+  dyn: 0
+  conf: 1
+  extendNew: 0
+  extendRev: 0
+  reviewLimit: null
+  newLimit: null
+  reviewLimitToday: null
+  newLimitToday: null
+- id: 1795830964741
+  name: 'Vipassana: Pāli → English + Russian::6 Wholesome qualities'
+  lrnToday: [0, 0]
+  revToday: [0, 0]
+  newToday: [0, 0]
+  timeToday: [0, 0]
+  collapsed: false
+  browserCollapsed: false
+  desc: ''
+  dyn: 0
+  conf: 1
+  extendNew: 0
+  extendRev: 0
+  reviewLimit: null
+  newLimit: null
+  reviewLimitToday: null
+  newLimitToday: null
+- id: 1795830964742
+  name: 'Vipassana: Pāli → English + Russian::7 Insight'
+  lrnToday: [0, 0]
+  revToday: [0, 0]
+  newToday: [0, 0]
+  timeToday: [0, 0]
+  collapsed: false
+  browserCollapsed: false
+  desc: ''
+  dyn: 0
+  conf: 1
+  extendNew: 0
+  extendRev: 0
+  reviewLimit: null
+  newLimit: null
+  reviewLimitToday: null
+  newLimitToday: null
+- id: 1795830964743
+  name: 'Vipassana: Pāli → English + Russian::5 Defilements'
+  lrnToday: [0, 0]
+  revToday: [0, 0]
+  newToday: [0, 0]
+  timeToday: [0, 0]
+  collapsed: false
+  browserCollapsed: false
+  desc: ''
+  dyn: 0
+  conf: 1
+  extendNew: 0
+  extendRev: 0
+  reviewLimit: null
+  newLimit: null
+  reviewLimitToday: null
+  newLimitToday: null
+- id: 1795830964744
+  name: 'Vipassana: Pāli → English + Russian::9 Sources'
+  lrnToday: [0, 0]
+  revToday: [0, 0]
+  newToday: [0, 0]
+  timeToday: [0, 0]
+  collapsed: false
+  browserCollapsed: false
+  desc: ''
+  dyn: 0
+  conf: 1
+  extendNew: 0
+  extendRev: 0
+  reviewLimit: null
+  newLimit: null
+  reviewLimitToday: null
+  newLimitToday: null
+- id: 1795830964745
+  name: 'Vipassana: Pāli → English + Russian'
+  lrnToday: [0, 0]
+  revToday: [0, 0]
+  newToday: [0, 0]
+  timeToday: [0, 0]
+  collapsed: false
+  browserCollapsed: false
+  desc_file: description.html
+  dyn: 0
+  conf: 1
+  extendNew: 0
+  extendRev: 0
+  reviewLimit: null
+  newLimit: null
+  reviewLimitToday: null
+  newLimitToday: null
+- id: 1795830964746
+  name: 'Vipassana: Pāli → English + Russian::3 Mind and matter'
+  lrnToday: [0, 0]
+  revToday: [0, 0]
+  newToday: [0, 0]
+  timeToday: [0, 0]
+  collapsed: false
+  browserCollapsed: false
+  desc: ''
+  dyn: 0
+  conf: 1
+  extendNew: 0
+  extendRev: 0
+  reviewLimit: null
+  newLimit: null
+  reviewLimitToday: null
+  newLimitToday: null
+- id: 1795830964747
+  name: 'Vipassana: Pāli → English + Russian::4 Practice'
+  lrnToday: [0, 0]
+  revToday: [0, 0]
+  newToday: [0, 0]
+  timeToday: [0, 0]
+  collapsed: false
+  browserCollapsed: false
+  desc: ''
+  dyn: 0
+  conf: 1
+  extendNew: 0
+  extendRev: 0
+  reviewLimit: null
+  newLimit: null
+  reviewLimitToday: null
+  newLimitToday: null
+dconf:
+  '1':
+    id: 1
+    mod: 0
+    name: Default
+    usn: 0
+    maxTaken: 60
+    autoplay: true
+    timer: 0
+    replayq: true
+    new:
+      bury: false
+      delays: [1.0, 10.0]
+      initialFactor: 2500
+      ints: [1, 4, 0]
+      order: 1
+      perDay: 20
+    rev:
+      bury: false
+      ease4: 1.3
+      ivlFct: 1.0
+      maxIvl: 36500
+      perDay: 200
+      hardFactor: 1.2
+    lapse:
+      delays: [10.0]
+      leechAction: 1
+      leechFails: 8
+      minInt: 1
+      mult: 0.0
+    dyn: false
+    newMix: 0
+    newPerDayMinimum: 0
+    interdayLearningMix: 0
+    reviewOrder: 0
+    newSortOrder: 0
+    newGatherPriority: 0
+    buryInterdayLearning: false
+    fsrsWeights: []
+    fsrsParams5: []
+    fsrsParams6: []
+    desiredRetention: 0.9
+    ignoreRevlogsBeforeDate: ''
+    easyDaysPercentages: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+    stopTimerOnAnswer: false
+    secondsToShowQuestion: 0.0
+    secondsToShowAnswer: 0.0
+    questionAction: 0
+    answerAction: 0
+    waitForAudio: true
+    sm2Retention: 0.9
+    weightSearch: ''

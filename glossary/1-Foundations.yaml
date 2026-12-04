@@ -1,0 +1,652 @@
+# Sourced glossary of subdeck 1 (Foundations): one entry per card of dict/1-Foundations.yaml.
+# It is the citation record of the English card text. It is not a build input: build.py never reads it.
+# Rules: STYLE.md. Sources: sources.yaml. Renderings are in own words; no text is copied from any source.
+# `en` is the translation line; it is composed from `tradition` and `literal`. `facts` lists each fact claim of the explanation with its source item; it is empty when the explanation makes none.
+# `options` (status choice): A and B; the top level repeats A. A source item may carry `printed_as`: the Pāli spelling the book prints, when it differs from the term (that form is accepted).
+
+section: {en: Foundations, src: names-p4, loc: §2}
+
+entries:
+- term: tiratana
+  nid: 1795830964164
+  en: Triple Gem (three jewels)
+  tradition: Triple Gem
+  literal: three jewels
+  sources:
+  - {src: goenka-ds, loc: p. 52, for: tradition, pdf: 64}
+  - {src: goenka-ds, loc: p. 81, for: tradition, pdf: 93}
+  - {src: dpd, loc: s.v. tiratana, for: literal, id: 30765}
+  status: ok
+  note: The refuge sets are named by this term in the Goenka books; hart-aol has no hit.
+  facts:
+  - claim: 'Goenka course: refuge is in enlightenment quality, not person or sect'
+    sources:
+    - {src: goenka-ds, loc: p. 52, for: fact, pdf: 64}
+- term: Buddha
+  nid: 1795830964166
+  en: Enlightened One (awakened one)
+  tradition: Enlightened One
+  literal: awakened one
+  sources:
+  - {src: hart-aol, loc: p. 13, for: tradition, pdf: 18}
+  - {src: vri-ubakhin-journal, loc: p. 45, for: tradition, pdf: 59}
+  - {src: dpd, loc: s.v. buddha 1, for: literal, id: 48511}
+  status: ok
+  note: Hart and the Journal print Enlightened One beside the Buddha; the general rendering differs in wording, so the line adds a bracket. (Chosen over enlightened person.)
+  facts:
+  - claim: Buddha commonly called himself tathāgata
+    sources:
+    - {src: hart-aol, loc: p. 153, for: fact, pdf: 158}
+    - {src: goenka-ds, loc: p. 88, for: fact, pdf: 100}
+- term: Dhamma
+  nid: 1795830964168
+  en: law of nature (teaching; truth)
+  tradition: law of nature
+  literal: teaching; truth
+  in_compounds:
+    default: Dhamma (untranslated)
+    per_compound:
+      bodhipakkhiyā dhammā:
+        en: factors
+        sources:
+        - {src: vri-ubakhin-journal, loc: p. 34, for: tradition, pdf: 48}
+      paramattha-dhamma:
+        en: ultimate realities
+        sources:
+        - {src: vri-ubakhin-journal, loc: p. 45, for: tradition, pdf: 59}
+      dhamma-vicaya:
+        en: investigation of Dhamma
+        sources:
+        - {src: vri-mahasati, loc: n. 21, for: tradition, printed_as: dhammavicaya}
+  sources:
+  - {src: vri-mahasati, loc: n. 21, for: tradition}
+  - {src: goenka-ssd, loc: p. 72, for: tradition, pdf: 90}
+  - {src: dpd, loc: s.v. dhamma 1.03, for: literal, id: 34628}
+  - {src: dpd, loc: s.v. dhamma 1.07, for: literal, id: 34632}
+  status: ok
+  note: Hart lists several senses; the endnote of the Mahāsatipaṭṭhāna edition reads Dhamma as the law of nature. In dhamma-vicaya the same endnote prints investigation of Dhamma, so the compound has its own entry. (Chosen over teaching; law of nature, truth.)
+  facts:
+  - claim: Goenka calls the Dhamma a law of nature
+    sources:
+    - {src: goenka-ssd, loc: p. 22, for: fact, pdf: 40}
+  - claim: dhamma means phenomenon, object of mind
+    sources:
+    - {src: hart-aol, loc: p. 150, for: fact, pdf: 155}
+- term: dhamma-guṇa
+  nid: 1795830964170
+  en: qualities of Dhamma
+  tradition: qualities of Dhamma
+  literal: qualities of the Dhamma
+  sources:
+  - {src: goenka-ssd, loc: p. 21, for: tradition, pdf: 39}
+  - {src: vri-ubakhin-journal, loc: p. 230, for: tradition, pdf: 244}
+  - {src: dpd, loc: s.v. dhammaguṇa, for: literal, id: 86790}
+  status: ok
+  note: The books speak of six qualities of Dhamma (the six chanted attributes) but do not print the compound itself; the English is attested, the Pāli compound is not.
+  facts:
+  - claim: The six qualities are chanted as Dhamma homage
+    sources:
+    - {src: goenka-ds, loc: p. 72, for: fact, pdf: 84}
+- term: svākkhāto
+  nid: 1795830964172
+  en: clearly expounded (well taught)
+  tradition: clearly expounded
+  literal: well taught
+  sources:
+  - {src: goenka-ds, loc: p. 73, for: tradition, pdf: 85}
+  - {src: vri-ubakhin-journal, loc: p. 230, for: tradition, pdf: 244}
+  - {src: vri-ubakhin-journal, loc: p. 130, for: sense, pdf: 144}
+  - {src: dpd, loc: s.v. svākkhāta, for: literal, id: 65474}
+  status: ok
+  note: goenka-ds renders it as clearly expounded, vri-ubakhin-journal p. 130 as well explained; same sense, goenka-ds used by precedence.
+  facts: []
+- term: sandiṭṭhiko
+  nid: 1795830964174
+  en: to be seen for oneself (directly visible)
+  tradition: to be seen for oneself
+  literal: directly visible
+  sources:
+  - {src: goenka-ds, loc: p. 73, for: tradition, pdf: 85}
+  - {src: vri-ubakhin-journal, loc: p. 230, for: tradition, pdf: 244}
+  - {src: vri-ubakhin-journal, loc: p. 130, for: sense, pdf: 144}
+  - {src: dpd, loc: s.v. sandiṭṭhika, for: literal, id: 58397}
+  status: ok
+  note: vri-ubakhin-journal p. 130 words it as experienced in this life; the Russian line (visible here and now) fits both.
+  facts: []
+- term: akāliko
+  nid: 1795830964176
+  en: giving results here and now (timeless)
+  tradition: giving results here and now
+  literal: timeless
+  sources:
+  - {src: goenka-ds, loc: p. 73, for: tradition, pdf: 85}
+  - {src: vri-ubakhin-journal, loc: p. 230, for: tradition, pdf: 244}
+  - {src: dpd, loc: s.v. akālika 2, for: literal, id: 177}
+  status: ok
+  note: Both books print the phrase on the cited pages; DPD gives the sense timeless. (Chosen over not bound to time.)
+  facts: []
+- term: ehipassiko
+  nid: 1795830964178
+  en: come and see
+  tradition: come and see
+  literal: come and see
+  sources:
+  - {src: goenka-ds, loc: p. 38, for: tradition, pdf: 50}
+  - {src: goenka-ds, loc: p. 73, for: tradition, pdf: 85}
+  - {src: dpd, loc: s.v. ehipassika, for: literal, id: 18220}
+  status: ok
+  note: The lookup found no hit for the Pāli form, but the English quality is in the books (checked by my own grep).
+  facts: []
+- term: opaneyyiko
+  nid: 1795830964180
+  en: leading straight to the goal (leading onward)
+  tradition: leading straight to the goal
+  literal: leading onward
+  sources:
+  - {src: goenka-ds, loc: p. 73, for: tradition, pdf: 85}
+  - {src: vri-ubakhin-journal, loc: p. 230, for: tradition, pdf: 244}
+  - {src: dpd, loc: s.v. opaneyyika, for: literal, id: 18689}
+  status: ok
+  note: Goenka prints the Pāli as opanayiko; the English phrase is on the cited page. (Chosen over bringing one onward toward the goal.)
+  facts: []
+- term: paccattaṃ veditabbo viññūhi
+  nid: 1795830964182
+  en: knowable by the wise, each for oneself
+  tradition: null
+  literal: knowable by the wise, each for oneself
+  sources:
+  - {src: goenka-ds, loc: p. 72, for: sense, pdf: 84, printed_as: paccataṃ veditabbo viññūhī}
+  - {src: vri-ubakhin-journal, loc: p. 130, for: sense, pdf: 144, printed_as: paccattaṃ veditabbo viññūhīti}
+  - {src: dpd, loc: s.v. paccattaṃ, for: literal, id: 39322}
+  - {src: dpd, loc: s.v. viññū 1, for: literal, id: 67800}
+  status: ok
+  note: Own wording; the two cited pages print the Pāli phrase in the form given in printed_as. (A longer printed rendering was set aside.)
+  facts: []
+- term: tividho saddhammo
+  nid: 1795830964184
+  en: threefold true Dhamma
+  tradition: null
+  literal: threefold true Dhamma
+  sources:
+  - {src: dpd, loc: s.v. tividha, for: literal, id: 30879}
+  - {src: dpd, loc: s.v. saddhamma 1.1, for: literal, id: 58045}
+  status: ok
+  note: Own wording after DPD (tividha, saddhamma). The Pāli phrase is printed in no book, so no page is cited for it. (A longer rendering was set aside.)
+  facts:
+  - claim: The scheme of three occurs in a commentary
+    sources:
+    - {src: dpd, loc: s.v. saddhammaṭṭhiti, for: fact}
+  - claim: Goenka stressed practice, not study alone
+    sources:
+    - {src: goenka-ssd, loc: p. 3, for: fact, pdf: 21}
+- term: pariyatti
+  nid: 1795830964186
+  en: theoretical study (scriptural study)
+  tradition: theoretical study
+  literal: scriptural study
+  sources:
+  - {src: goenka-ssd, loc: pdf p. 11, for: tradition, pdf: 11}
+  - {src: dpd, loc: s.v. pariyatti 1, for: literal, id: 43918}
+  status: ok
+  note: hart-aol says theory; the other books say theoretical study or theoretical aspect.
+  facts: []
+- term: paṭipatti
+  nid: 1795830964188
+  en: practice
+  tradition: practice
+  literal: practice
+  sources:
+  - {src: goenka-ssd, loc: p. 3, for: tradition, pdf: 21}
+  - {src: vri-gotama, loc: p. 16, for: tradition, pdf: 21}
+  - {src: dpd, loc: s.v. paṭipatti 1, for: literal, id: 40537}
+  status: ok
+  note: ''
+  facts:
+  - claim: practice, not pūjā, honors the Buddha properly
+    sources:
+    - {src: goenka-ds, loc: p. 86, for: fact, pdf: 98}
+- term: paṭivedha
+  nid: 1795830964190
+  en: penetration
+  tradition: penetration
+  literal: penetration
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 185, for: tradition, pdf: 199}
+  - {src: vri-ubakhin-journal, loc: p. 100, for: tradition, pdf: 114}
+  - {src: dpd, loc: s.v. paṭivedha, for: literal, id: 41085}
+  status: ok
+  note: goenka-ssd uses the form paṭivedhana and explains it as piercing through; the lead books are silent.
+  facts: []
+- term: Saṅgha
+  nid: 1795830964192
+  en: community
+  tradition: community
+  literal: community
+  sources:
+  - {src: hart-aol, loc: p. 152, for: tradition, pdf: 157}
+  - {src: goenka-ds, loc: p. 87, for: tradition, pdf: 99}
+  - {src: dpd, loc: s.v. saṅgha 1, for: literal, id: 56989}
+  status: ok
+  note: Both glossaries define it as the community of ariyas, or of monks and nuns; the Russian line (community) agrees.
+  facts: []
+- term: bhikkhu
+  nid: 1795830964194
+  en: monk (lit. “beggar”)
+  tradition: monk
+  literal: beggar
+  sources:
+  - {src: hart-aol, loc: p. 150, for: tradition, pdf: 155}
+  - {src: goenka-ds, loc: p. 83, for: tradition, pdf: 95}
+  - {src: dpd, loc: s.v. bhikkhu, for: literal, id: 49885}
+  status: ok
+  note: The glossaries add meditator as a second sense; vri-mahasati n. 1 says every meditator on the path is addressed as bhikkhu.
+  facts: []
+- term: bhikkhunī
+  nid: 1795830964196
+  en: nun
+  tradition: nun
+  literal: nun
+  sources:
+  - {src: hart-aol, loc: p. 150, for: tradition, pdf: 155}
+  - {src: goenka-ds, loc: p. 83, for: tradition, pdf: 95}
+  - {src: dpd, loc: s.v. bhikkhunī, for: literal, id: 49901}
+  status: ok
+  note: ''
+  facts: []
+- term: tisikkhā
+  nid: 1795830964198
+  en: three trainings
+  tradition: three trainings
+  literal: three trainings
+  sources:
+  - {src: hart-aol, loc: p. 128, for: tradition, pdf: 133}
+  - {src: goenka-ds, loc: p. 86, for: tradition, pdf: 98}
+  - {src: dpd, loc: s.v. ti 1, for: literal, id: 30430}
+  - {src: dpd, loc: s.v. sikkhā 1, for: literal, id: 62728}
+  status: ok
+  note: DPD has no row for the compound; literal is built from its two parts. The books list the trainings as sīla, samādhi, paññā.
+  facts:
+  - claim: Goenka course follows sīla, samādhi, paññā in that order
+    sources:
+    - {src: hart-aol, loc: p. 128, for: fact, pdf: 133}
+- term: sīla
+  nid: 1795830964200
+  en: morality (ethical conduct)
+  tradition: morality
+  literal: ethical conduct
+  in_compounds: morality
+  sources:
+  - {src: hart-aol, loc: p. 153, for: tradition, pdf: 158}
+  - {src: goenka-ds, loc: p. 85, for: tradition, pdf: 97}
+  - {src: dpd, loc: s.v. sīla 1, for: literal, id: 63146}
+  status: ok
+  note: ''
+  facts: []
+- term: sammā-vācā
+  nid: 1795830964202
+  en: right speech
+  tradition: right speech
+  literal: right speech
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Maggasaccaniddeso, for: tradition}
+  - {src: hart-aol, loc: p. 149, for: tradition, pdf: 154}
+  - {src: dpd, loc: s.v. sammāvācā, for: literal, id: 60859}
+  status: ok
+  note: ''
+  facts:
+  - claim: The eight path factors form three groups (MN 44)
+    sources:
+    - {src: sc, loc: MN 44, for: fact}
+    - {src: hart-aol, loc: p. 149, for: fact, pdf: 154}
+    - {src: goenka-ds, loc: p. 85, for: fact, pdf: 97}
+- term: sammā-kammanta
+  nid: 1795830964204
+  en: right action (right conduct)
+  tradition: right action
+  literal: right conduct
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Maggasaccaniddeso, for: tradition}
+  - {src: hart-aol, loc: p. 149, for: tradition, pdf: 154}
+  - {src: dpd, loc: s.v. sammākammanta 1, for: literal, id: 60793}
+  status: ok
+  note: hart-aol and goenka-ds print the plural, right actions.
+  facts:
+  - claim: The eight path factors form three groups (MN 44)
+    sources:
+    - {src: sc, loc: MN 44, for: fact}
+    - {src: hart-aol, loc: p. 149, for: fact, pdf: 154}
+    - {src: goenka-ds, loc: p. 85, for: fact, pdf: 97}
+- term: sammā-ājīva
+  nid: 1795830964206
+  en: right livelihood
+  tradition: right livelihood
+  literal: right livelihood
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Maggasaccaniddeso, for: tradition}
+  - {src: hart-aol, loc: p. 149, for: tradition, pdf: 154}
+  - {src: dpd, loc: s.v. sammāājīva 1, for: literal, id: 60791}
+  status: ok
+  note: ''
+  facts:
+  - claim: The eight path factors form three groups (MN 44)
+    sources:
+    - {src: sc, loc: MN 44, for: fact}
+    - {src: hart-aol, loc: p. 149, for: fact, pdf: 154}
+    - {src: goenka-ds, loc: p. 85, for: fact, pdf: 97}
+- term: sikkhāpada
+  nid: 1795830964208
+  en: rule of training
+  tradition: rule of training
+  literal: training rule
+  sources:
+  - {src: goenka-ds, loc: p. 81, for: tradition, pdf: 93}
+  - {src: dpd, loc: s.v. sikkhāpada, for: literal, id: 62746}
+  status: ok
+  note: The same book calls the sets of such rules precepts; the Pāli word itself is only in chanted passages (p. 80, pdf 92).
+  facts:
+  - claim: chanted precept lines end with veramaṇī sikkhāpadaṃ samādiyāmi
+    sources:
+    - {src: goenka-ds, loc: p. 80, for: fact, pdf: 92}
+  - claim: course participants take five or eight precepts
+    sources:
+    - {src: hart-aol, loc: p. 59, for: fact, pdf: 64}
+    - {src: goenka-ds, loc: p. 81, for: fact, pdf: 93}
+- term: pañcasīla
+  nid: 1795830964210
+  en: five precepts
+  tradition: five precepts
+  literal: five precepts
+  sources:
+  - {src: hart-aol, loc: p. 57, for: tradition, pdf: 62}
+  - {src: goenka-ds, loc: p. 10, for: tradition, pdf: 22}
+  - {src: dpd, loc: s.v. pañcasīla, for: literal, id: 39891}
+  status: ok
+  note: hart-aol capitalizes it as a title (Five Precepts); goenka-ssd also uses it. Here sīla means a single rule of training, not morality as a whole, so the line says precepts instead of the core rendering morality.
+  facts:
+  - claim: course keeps the third precept as full celibacy
+    sources:
+    - {src: hart-aol, loc: p. 59, for: fact, pdf: 64}
+    - {src: hart-aol, loc: p. 57, for: fact, pdf: 62}
+    - {src: goenka-ds, loc: p. 80, for: fact, pdf: 92}
+- term: aṭṭhasīla
+  nid: 1795830964212
+  en: eight precepts
+  tradition: eight precepts
+  literal: eight precepts
+  sources:
+  - {src: hart-aol, loc: p. 57, for: tradition, pdf: 62}
+  - {src: goenka-ds, loc: p. 81, for: tradition, pdf: 93}
+  - {src: dpd, loc: s.v. aṭṭha 1.1, for: literal, id: 1713}
+  - {src: dpd, loc: s.v. sīla 5, for: literal, id: 63150}
+  status: ok
+  note: DPD has no row for the compound; literal is built from its parts. goenka-ds prints the Pāli as aṭṭhaṅga-sīla. Here sīla means a single rule of training, not morality as a whole, so the line says precepts instead of the core rendering morality.
+  facts:
+  - claim: all take eight; first-timers may eat lightly, so take five
+    sources:
+    - {src: hart-aol, loc: p. 59, for: fact, pdf: 64}
+- term: samādhi
+  nid: 1795830964214
+  en: concentration (stability of mind)
+  tradition: concentration
+  literal: stability of mind
+  in_compounds: concentration
+  sources:
+  - {src: hart-aol, loc: p. 149, for: tradition, pdf: 154}
+  - {src: vri-mahasati, loc: n. 18, for: tradition}
+  - {src: goenka-ds, loc: p. 86, for: tradition, pdf: 98}
+  - {src: dpd, loc: s.v. samādhi 1, for: literal, id: 59623}
+  status: ok
+  note: Both books give concentration and tie it to a steady, trained mind.
+  facts:
+  - claim: concentration is developed by watching the breath
+    sources:
+    - {src: hart-aol, loc: p. 70, for: fact, pdf: 75}
+    - {src: hart-aol, loc: p. 128, for: fact, pdf: 133}
+- term: sammā-vāyāma
+  nid: 1795830964216
+  en: right effort
+  tradition: right effort
+  literal: right effort
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Maggasaccaniddeso, for: tradition}
+  - {src: hart-aol, loc: p. 149, for: tradition, pdf: 154}
+  - {src: dpd, loc: s.v. sammāvāyāma 1, for: literal, id: 60860}
+  status: ok
+  note: ''
+  facts:
+  - claim: The eight path factors form three groups (MN 44)
+    sources:
+    - {src: sc, loc: MN 44, for: fact}
+    - {src: hart-aol, loc: p. 149, for: fact, pdf: 154}
+    - {src: goenka-ds, loc: p. 85, for: fact, pdf: 97}
+- term: sammā-sati
+  nid: 1795830964218
+  en: right awareness (right mindfulness)
+  tradition: right awareness
+  literal: right mindfulness
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Maggasaccaniddeso, for: tradition}
+  - {src: hart-aol, loc: p. 151, for: tradition, pdf: 156}
+  - {src: goenka-ds, loc: p. 85, for: tradition, pdf: 97}
+  - {src: dpd, loc: s.v. sammāsati 1, for: literal, id: 60837}
+  status: ok
+  note: The tradition deliberately says awareness, never mindfulness; DPD's wording is the general one.
+  facts:
+  - claim: The eight path factors form three groups (MN 44)
+    sources:
+    - {src: sc, loc: MN 44, for: fact}
+    - {src: hart-aol, loc: p. 149, for: fact, pdf: 154}
+    - {src: goenka-ds, loc: p. 85, for: fact, pdf: 97}
+- term: sammā-samādhi
+  nid: 1795830964220
+  en: right concentration
+  tradition: right concentration
+  literal: right concentration
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Maggasaccaniddeso, for: tradition}
+  - {src: hart-aol, loc: p. 149, for: tradition, pdf: 154}
+  - {src: dpd, loc: s.v. sammāsamādhi 1, for: literal, id: 60840}
+  status: ok
+  note: DPD's meaning is perfect stability of mind; same sense.
+  facts:
+  - claim: right concentration is present reality without craving or aversion
+    sources:
+    - {src: goenka-ds, loc: p. 9, for: fact, pdf: 21}
+    - {src: hart-aol, loc: p. 73, for: fact, pdf: 78}
+  - claim: samādhi on the breath uses no words, mantra or visual images
+    sources:
+    - {src: vri-ubakhin-journal, loc: p. 167, for: fact, pdf: 181}
+    - {src: hart-aol, loc: p. 75, for: fact, pdf: 80}
+  - claim: The eight path factors form three groups (MN 44)
+    sources:
+    - {src: sc, loc: MN 44, for: fact}
+    - {src: hart-aol, loc: p. 149, for: fact, pdf: 154}
+    - {src: goenka-ds, loc: p. 85, for: fact, pdf: 97}
+- term: paññā
+  nid: 1795830964222
+  en: wisdom
+  tradition: wisdom
+  literal: wisdom
+  in_compounds: wisdom
+  sources:
+  - {src: vri-mahasati, loc: n. 5, for: tradition}
+  - {src: hart-aol, loc: p. 149, for: tradition, pdf: 154}
+  - {src: dpd, loc: s.v. paññā 1, for: literal, id: 39994}
+  status: ok
+  note: hart-aol adds that it is insight which purifies the mind.
+  facts:
+  - claim: wisdom is developed by the practice of Vipassana
+    sources:
+    - {src: hart-aol, loc: p. 151, for: fact, pdf: 156}
+    - {src: goenka-ds, loc: p. 86, for: fact, pdf: 98}
+  - claim: received and intellectual wisdom lead to the next step
+    sources:
+    - {src: goenka-ds, loc: p. 12, for: fact, pdf: 24}
+- term: sammā-diṭṭhi
+  nid: 1795830964224
+  en: right understanding (right view)
+  tradition: right understanding
+  literal: right view
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Maggasaccaniddeso, for: tradition}
+  - {src: hart-aol, loc: p. 149, for: tradition, pdf: 154}
+  - {src: dpd, loc: s.v. sammādiṭṭhi 1, for: literal, id: 60799}
+  status: ok
+  note: Same factor, different wording from the Russian (the Russian line means view); not a conflict. vri-ubakhin-journal also says right understanding (p. 50).
+  facts:
+  - claim: The eight path factors form three groups (MN 44)
+    sources:
+    - {src: sc, loc: MN 44, for: fact}
+    - {src: hart-aol, loc: p. 149, for: fact, pdf: 154}
+    - {src: goenka-ds, loc: p. 85, for: fact, pdf: 97}
+- term: sammā-saṅkappa
+  nid: 1795830964226
+  en: right thought (right intention)
+  tradition: right thought
+  literal: right intention
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Saccapabbaṃ – Maggasaccaniddeso, for: tradition}
+  - {src: hart-aol, loc: p. 149, for: tradition, pdf: 154}
+  - {src: dpd, loc: s.v. sammāsaṅkappa 1, for: literal, id: 60835}
+  status: ok
+  note: vri-ubakhin-journal p. 50 says right aspiration; lead books agree on thought.
+  facts:
+  - claim: The eight path factors form three groups (MN 44)
+    sources:
+    - {src: sc, loc: MN 44, for: fact}
+    - {src: hart-aol, loc: p. 149, for: fact, pdf: 154}
+    - {src: goenka-ds, loc: p. 85, for: fact, pdf: 97}
+- term: tisso paññā
+  nid: 1795830964228
+  en: three kinds of wisdom
+  tradition: three kinds of wisdom
+  literal: three kinds of wisdom
+  sources:
+  - {src: hart-aol, loc: p. 84, for: tradition, pdf: 89}
+  - {src: goenka-ds, loc: p. 86, for: tradition, pdf: 98}
+  - {src: dpd, loc: s.v. ti 1, for: literal, id: 30430}
+  - {src: dpd, loc: s.v. paññā 1, for: literal, id: 39994}
+  status: ok
+  note: The Pāli phrase is not printed; both books list the three kinds in English.
+  facts:
+  - claim: only experiential wisdom liberates
+    sources:
+    - {src: goenka-ds, loc: p. 12, for: fact, pdf: 24}
+    - {src: hart-aol, loc: p. 151, for: fact, pdf: 156}
+- term: sutamayā paññā
+  nid: 1795830964230
+  en: received wisdom (lit. “wisdom made of hearing”)
+  tradition: received wisdom
+  literal: wisdom made of hearing
+  sources:
+  - {src: hart-aol, loc: p. 84, for: tradition, pdf: 89}
+  - {src: goenka-ds, loc: p. 86, for: tradition, pdf: 98}
+  - {src: dpd, loc: s.v. sutamaya, for: literal, id: 63792}
+  status: ok
+  note: Over 40 characters.
+  facts:
+  - claim: received wisdom helps direction but is borrowed
+    sources:
+    - {src: goenka-ds, loc: p. 12, for: fact, pdf: 24}
+- term: cintāmayā paññā
+  nid: 1795830964232
+  en: intellectual wisdom (lit. “wisdom made of thought”)
+  tradition: intellectual wisdom
+  literal: wisdom made of thought
+  sources:
+  - {src: hart-aol, loc: p. 84, for: tradition, pdf: 89}
+  - {src: hart-aol, loc: p. 150, for: tradition, pdf: 155}
+  - {src: dpd, loc: s.v. cintāmaya, for: literal, id: 26742}
+  status: ok
+  note: Over 40 characters. goenka-ds glossary adds gained by intellectual analysis.
+  facts:
+  - claim: intellectual wisdom is risky if taken as an end
+    sources:
+    - {src: goenka-ds, loc: p. 12, for: fact, pdf: 24}
+- term: bhāvanāmayā paññā
+  nid: 1795830964234
+  en: experiential wisdom (lit. “wisdom made of development”)
+  tradition: experiential wisdom
+  literal: wisdom made of development
+  sources:
+  - {src: hart-aol, loc: p. 84, for: tradition, pdf: 89}
+  - {src: hart-aol, loc: p. 150, for: tradition, pdf: 155}
+  - {src: goenka-ds, loc: p. 12, for: tradition, pdf: 24}
+  - {src: dpd, loc: s.v. bhāvanāmaya, for: literal, id: 49807}
+  status: ok
+  note: Over 40 characters (56). Matches the Russian line and its literal bracket.
+  facts:
+  - claim: only experiential wisdom liberates
+    sources:
+    - {src: goenka-ds, loc: p. 12, for: fact, pdf: 24}
+    - {src: hart-aol, loc: p. 151, for: fact, pdf: 156}
+- term: majjhimā paṭipadā
+  nid: 1795830964236
+  en: middle path (middle way)
+  tradition: middle path
+  literal: middle way
+  sources:
+  - {src: vri-gotama, loc: p. 11, for: tradition, pdf: 16}
+  - {src: vri-gotama, loc: p. 6, for: tradition, pdf: 11}
+  - {src: dpd, loc: s.v. majjhimā paṭipadā, for: literal, id: 50752}
+  status: ok
+  note: The lead books do not print the Pāli phrase; vri-gotama names the first sermon as the one explaining the middle path.
+  facts: []
+- term: kusala
+  nid: 1795830964238
+  en: wholesome (skillful)
+  tradition: wholesome
+  literal: skillful
+  in_compounds: wholesome
+  sources:
+  - {src: goenka-ds, loc: p. 84, for: tradition, pdf: 96}
+  - {src: goenka-ssd, loc: p. 60, for: tradition, pdf: 78}
+  - {src: dpd, loc: s.v. kusala 2, for: literal, id: 22621}
+  status: ok
+  note: DPD's first sense is healthy, beneficial; the Russian line gives both wholesome and skillful.
+  facts:
+  - claim: A wholesome moment has two or three of these roots
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 57, for: fact, pdf: 80}
+  - claim: Amoha is present only in states with knowledge
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 57, for: fact, pdf: 80}
+- term: akusala
+  nid: 1795830964240
+  en: unwholesome (unskillful)
+  tradition: unwholesome
+  literal: unskillful
+  in_compounds: unwholesome
+  sources:
+  - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  - {src: goenka-ssd, loc: p. 60, for: tradition, pdf: 78}
+  - {src: dpd, loc: s.v. akusala 3, for: literal, id: 246}
+  status: ok
+  note: goenka-ds adds harmful in its glossary.
+  facts:
+  - claim: An unwholesome moment has only one or two roots
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 55, for: fact, pdf: 78}
+    - {src: vri-ledi-manuals, loc: p. 56, for: fact, pdf: 79}
+- term: saraṇa
+  nid: 1795830964242
+  en: refuge
+  tradition: refuge
+  literal: refuge
+  sources:
+  - {src: goenka-ds, loc: p. 87, for: tradition, pdf: 99}
+  - {src: vri-ubakhin-journal, loc: p. 296, for: tradition, pdf: 310}
+  - {src: dpd, loc: s.v. saraṇa 1.1, for: literal, id: 61001}
+  status: ok
+  note: ''
+  facts: []
+
+glosses:
+- card: sammā-diṭṭhi
+  opposite: micchā-diṭṭhi
+  en: wrong view
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 76, for: tradition, pdf: 90}
+  - {src: dpd, loc: s.v. micchādiṭṭhi 1, for: literal, id: 52591}
+  status: ok
+  note: No lead-source hit; vri-ubakhin-journal says wrong view, vri-ledi-manuals says wrong belief. The Russian gloss (false view) agrees.

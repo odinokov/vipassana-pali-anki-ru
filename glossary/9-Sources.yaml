@@ -1,0 +1,267 @@
+# Sourced glossary of subdeck 9 (Sources): one entry per card of dict/9-Sources.yaml.
+# It is the citation record of the English card text. It is not a build input: build.py never reads it.
+# Rules: STYLE.md. Sources: sources.yaml. Renderings are in own words; no text is copied from any source.
+# `en` is the translation line; it is composed from `tradition` and `literal`. `facts` lists each fact claim of the explanation with its source item; it is empty when the explanation makes none.
+# `options` (status choice): A and B; the top level repeats A. A source item may carry `printed_as`: the Pāli spelling the book prints, when it differs from the term (that form is accepted).
+
+section: {en: Sources, src: names-p4, loc: §2}
+
+entries:
+- term: Tipiṭaka
+  nid: 1795830964698
+  en: Pāli canon (lit. “three baskets”)
+  tradition: Pāli canon
+  literal: three baskets
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 261, for: tradition, pdf: 275}
+  - {src: hart-aol, loc: p. 153, for: sense, pdf: 158}
+  - {src: goenka-ds, loc: p. 88, for: sense, pdf: 100}
+  - {src: dpd, loc: s.v. tipiṭaka, for: literal, id: 30663}
+  status: ok
+  note: The Journal names the canon in the same passage that glosses the word as three baskets; Hart and the Goenka glossary give the same literal sense. The printed English spells the word Pāli, while the headword Pāḷi uses the other letter.
+  facts:
+  - claim: First written down in Sri Lanka, in the first century BCE
+    sources:
+    - {src: vridhamma-tipitaka, loc: sec. Preservation of the Words of the Buddha through the Ages, for: fact}
+- term: Vinaya-piṭaka
+  nid: 1795830964700
+  en: Collection of Monastic Discipline (lit. “basket of discipline”)
+  tradition: Collection of Monastic Discipline
+  literal: basket of discipline
+  sources:
+  - {src: hart-aol, loc: p. 153, for: tradition, pdf: 158}
+  - {src: goenka-ds, loc: p. 88, for: tradition, pdf: 100}
+  - {src: dpd, loc: s.v. vinayapiṭaka, for: literal, id: 68099}
+  status: ok
+  note: Both glossaries list it as the first of the three collections; the literal basket is the DPD reading of the second part. Over 40 characters because it carries the literal in a bracket.
+  facts: []
+- term: Sutta-piṭaka
+  nid: 1795830964702
+  en: Collection of Discourses (lit. “basket of discourses”)
+  tradition: Collection of Discourses
+  literal: basket of discourses
+  sources:
+  - {src: hart-aol, loc: p. 153, for: tradition, pdf: 158}
+  - {src: goenka-ds, loc: p. 88, for: tradition, pdf: 100}
+  - {src: vri-ubakhin-journal, loc: p. 139, for: sense, pdf: 153}
+  - {src: dpd, loc: s.v. suttapiṭaka, for: literal, id: 63842}
+  status: ok
+  note: Sutta is rendered discourse as in the core entry; the Journal prints the basket wording on its page 139. Over 40 characters because it carries the literal in a bracket.
+  facts: []
+- term: Dīgha-nikāya
+  nid: 1795830964704
+  en: Collection of Long Discourses
+  tradition: null
+  literal: Collection of Long Discourses
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 210, for: sense, pdf: 224, printed_as: Dīghanikāya}
+  - {src: vri-ubakhin-journal, loc: p. 140, for: sense, pdf: 154}
+  - {src: dpd, loc: s.v. dīghanikāya, for: literal, id: 32740}
+  status: ok
+  note: The card keeps the first four words of the printed title (the copy rule). The Journal title has a tail naming the Buddha, seven words in all, over the five-word limit, so tradition is null. The DPD row gives the same meaning.
+  facts: []
+- term: Mahāsatipaṭṭhāna Sutta
+  nid: 1795830964706
+  en: Great Discourse on Establishing Awareness
+  tradition: null
+  literal: Great Discourse on Establishing Awareness
+  sources:
+  - {src: vri-mahasati, loc: sec. Mahāsatipaṭṭhāna Sutta, for: sense}
+  - {src: goenka-ssd, loc: pdf p. 11, for: sense, pdf: 11}
+  - {src: dpd, loc: s.v. mahāsatipaṭṭhānasutta 1, for: literal, id: 51930}
+  status: ok
+  note: The VRI edition and the Goenka commentary volume print a title of more than five words, so it is not used as tradition and the wording is own, built on the core words for awareness and discourse. The Russian line names the same text. Over 40 characters because the title is long.
+  facts:
+  - claim: DN 22 is the longer parallel of MN 10
+    sources:
+    - {src: sc, loc: DN 22, for: fact}
+    - {src: sc, loc: MN 10, for: fact}
+  - claim: DN 22 sets out the four truths section in detail
+    sources:
+    - {src: sc, loc: DN 22, for: fact}
+  - claim: 'The four foundations: body, sensations, mind, mental contents'
+    sources:
+    - {src: sc, loc: MN 10, for: fact}
+    - {src: sc, loc: DN 22, for: fact}
+  - claim: Each is observed ardently, with comprehension and awareness
+    sources:
+    - {src: sc, loc: MN 10, for: fact}
+    - {src: sc, loc: DN 22, for: fact}
+- term: Majjhima-nikāya
+  nid: 1795830964708
+  en: Collection of Medium Length Discourses (lit. “middle collection”)
+  tradition: Collection of Medium Length Discourses
+  literal: middle collection
+  sources:
+  - {src: vridhamma-tipitaka, loc: sec. Overview of Tipitaka, for: tradition, printed_as: Majjhima Nikāya}
+  - {src: vri-ubakhin-journal, loc: p. 262, for: sense, pdf: 276, printed_as: Majjhimanikāya}
+  - {src: vri-ledi-manuals, loc: p. 70, for: sense, pdf: 93}
+  - {src: dpd, loc: s.v. majjhimanikāya, for: literal, id: 50750}
+  status: ok
+  note: The local books print the Pāli name only, so the web page of the Vipassana Research Institute is used; it names the collection as medium length discourses. Over 40 characters because it carries the literal in a bracket.
+  facts: []
+- term: Saṃyutta-nikāya
+  nid: 1795830964710
+  en: Collection of Connected Discourses
+  tradition: null
+  literal: Collection of Connected Discourses
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 269, for: sense, pdf: 283}
+  - {src: vri-ledi-manuals, loc: p. 45, for: sense, pdf: 68}
+  - {src: dpd, loc: s.v. saṃyuttanikāya, for: literal, id: 61665}
+  status: ok
+  note: No English title is printed in the local books; the wording follows the DPD meaning of the grouped discourses.
+  facts: []
+- term: Dhammacakkappavattana Sutta
+  nid: 1795830964712
+  en: Discourse on Setting the Dhamma Wheel in Motion
+  tradition: null
+  literal: Discourse on Setting the Dhamma Wheel in Motion
+  sources:
+  - {src: vri-gotama, loc: p. 6, for: sense, pdf: 11}
+  - {src: goenka-ds, loc: p. 66, for: sense, pdf: 78}
+  - {src: goenka-ds, loc: p. 88, for: sense, pdf: 100}
+  - {src: dpd, loc: s.v. dhammacakkappavattanasutta, for: literal, id: 34679}
+  status: ok
+  note: Gotama prints an English title of seven words on another page, where the Pāli name stands without Sutta, and the Goenka glossary one of eight on p. 88, both over the five-word limit, so the wording is own; Dhamma stays untranslated and Sutta is rendered discourse as in the core entry. Over 40 characters because the title is long.
+  facts: []
+- term: Aṅguttara-nikāya
+  nid: 1795830964714
+  en: Collection of Numerical Discourses
+  tradition: null
+  literal: Collection of Numerical Discourses
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 266, for: sense, pdf: 280, printed_as: Aṅguttaranikāya}
+  - {src: goenka-ds, loc: p. 70, for: sense, pdf: 82}
+  - {src: dpd, loc: s.v. aṅguttaranikāya, for: literal, id: 823}
+  status: ok
+  note: The local books print only the Pāli name; the wording is own from the DPD meaning of discourses arranged by number.
+  facts: []
+- term: Kālāma Sutta
+  nid: 1795830964716
+  en: Discourse to the Kālāmas
+  tradition: null
+  literal: Discourse to the Kālāmas
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 39, for: sense, pdf: 53, printed_as: Kāḷāma Sutta}
+  - {src: hart-aol, loc: p. 155, for: sense, pdf: 160}
+  - {src: dpd, loc: s.v. kālāmā, for: literal, id: 21468}
+  - {src: dpd, loc: s.v. sutta 1.1, for: literal, id: 63819}
+  status: ok
+  note: The books print the title in Pāli only, and Hart gives the other name Kesamutti Sutta; the wording is own from the people it was addressed to. The DPD row cited is the people of Kosala, not the family name of the first teacher.
+  facts:
+  - claim: Give up what the wise blame and what leads to harm
+    sources:
+    - {src: sc, loc: AN 3.65, for: fact}
+- term: Khuddaka-nikāya
+  nid: 1795830964718
+  en: Collection of Short Texts
+  tradition: null
+  literal: Collection of Short Texts
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 186, for: sense, pdf: 209}
+  - {src: vri-ledi-manuals, loc: p. 180, for: sense, pdf: 203}
+  - {src: dpd, loc: s.v. khuddakanikāya, for: literal, id: 23832}
+  status: ok
+  note: Only the Pāli name is printed; the DPD says short discourses, and the Russian line says texts, which also fits the commentarial sense of all books outside the four nikāyas.
+  facts: []
+- term: Dhammapada
+  nid: 1795830964720
+  en: Verses on Dhamma (Path of Dhamma)
+  tradition: Verses on Dhamma
+  literal: Path of Dhamma
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 292, for: tradition, pdf: 306}
+  - {src: dpd, loc: s.v. dhammapada 2, for: literal, id: 34786}
+  - {src: dpd, loc: s.v. dhammapada 3, for: literal, id: 34787}
+  status: ok
+  note: The Journal glossary reads the title as verses, the DPD also has path; both name the same book, so the Russian path is a second reading and not a conflict. The literal comes from the second homonym, the path reading, and the third names the book.
+  facts: []
+- term: Sutta-nipāta
+  nid: 1795830964722
+  en: Group of Discourses
+  tradition: null
+  literal: Group of Discourses
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 18, for: sense, pdf: 41}
+  - {src: goenka-ds, loc: p. 68, for: sense, pdf: 80}
+  - {src: dpd, loc: s.v. suttanipāta, for: literal, id: 63834}
+  status: ok
+  note: The books print the Pāli name only; the wording is own from the two parts, discourse and group.
+  facts: []
+- term: Jātaka
+  nid: 1795830964724
+  en: Birth Stories
+  tradition: Birth Stories
+  literal: birth stories
+  sources:
+  - {src: vridhamma-tipitaka, loc: sec. Overview of Tipitaka, for: tradition}
+  - {src: vri-gotama, loc: p. 27, for: sense, pdf: 32}
+  - {src: vri-ubakhin-journal, loc: p. 81, for: sense, pdf: 95}
+  - {src: dpd, loc: s.v. jātaka 2, for: literal, id: 28187}
+  status: ok
+  note: The local books print Jātaka tales or stories without translating the word; the web page of the Vipassana Research Institute names the Jātaka as birth stories within the Khuddaka Nikāya entry, and the DPD reads the title the same way.
+  facts: []
+- term: Abhidhamma-piṭaka
+  nid: 1795830964726
+  en: Collection of Higher Teaching (lit. “basket of higher teaching”)
+  tradition: Collection of Higher Teaching
+  literal: basket of higher teaching
+  sources:
+  - {src: hart-aol, loc: p. 153, for: tradition, pdf: 158}
+  - {src: goenka-ds, loc: p. 89, for: sense, pdf: 101}
+  - {src: dpd, loc: s.v. abhidhammapiṭaka, for: literal, id: 7763}
+  status: ok
+  note: Hart and the Goenka glossary agree apart from an article; dhamma is teaching here as in Hart. Over 40 characters because it carries the literal in a bracket.
+  facts: []
+- term: aṭṭhakathā
+  nid: 1795830964728
+  en: commentary (lit. “talk on meaning”)
+  tradition: commentary
+  literal: talk on meaning
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 290, for: tradition, pdf: 304}
+  - {src: vri-ubakhin-journal, loc: p. 261, for: sense, pdf: 275}
+  - {src: dpd, loc: s.v. aṭṭhakathā, for: literal, id: 1724}
+  status: ok
+  note: The Journal glossary says commentary and the main text uses the plural; the Russian line is plural, a difference of number only.
+  facts: []
+- term: Visuddhimagga
+  nid: 1795830964730
+  en: Path of Purification
+  tradition: Path of Purification
+  literal: Path of Purification
+  sources:
+  - {src: goenka-ssd, loc: p. 32, for: tradition, pdf: 50}
+  - {src: vri-ubakhin-journal, loc: p. 82, for: tradition, pdf: 96}
+  - {src: dpd, loc: s.v. visuddhimagga 1, for: literal, id: 69309}
+  status: ok
+  note: Both books give the same English title for Buddhaghosa's treatise; DPD row 1 is the book, and the bracket path to purity added nothing.
+  facts: []
+- term: sutta
+  nid: 1795830964732
+  en: discourse (lit. “thread”)
+  tradition: discourse
+  literal: thread
+  in_compounds: discourse (Sutta is dropped in English titles)
+  sources:
+  - {src: hart-aol, loc: p. 153, for: tradition, pdf: 158}
+  - {src: goenka-ds, loc: p. 88, for: tradition, pdf: 100}
+  - {src: dpd, loc: s.v. sutta 1.1, for: literal, id: 63819}
+  status: ok
+  note: The edition keeps Sutta in titles with no English, and both glossaries give discourse of the Buddha or a leading disciple. The English titles of subdeck 9 drop the word Sutta; the Sutta-piṭaka holds the discourses (hart-aol p. 153).
+  facts: []
+- term: Pāḷi
+  nid: 1795830964734
+  en: text; language of these texts (lit. “line”)
+  tradition: text; language of these texts
+  literal: line
+  sources:
+  - {src: hart-aol, loc: p. 151, for: tradition, pdf: 156, printed_as: Pāli}
+  - {src: goenka-ds, loc: p. 86, for: tradition, pdf: 98, printed_as: Pāli}
+  - {src: dpd, loc: s.v. pāḷi 3, for: literal, id: 77365}
+  status: ok
+  note: Both glossaries give line and text and then the language of the texts; the Russian line names the language and the text of the canon. The DPD row that holds the literal line is the third homonym, whose main meaning is the ear, so it is used for the literal only. Over 40 characters because it carries the literal in a bracket.
+  facts: []
+
+glosses: []

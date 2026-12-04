@@ -1,0 +1,411 @@
+# Vipassana: Pāli → English + Russian::3 Mind and matter: 18 cards. Source of the Anki deck; build.py reads this file.
+# Russian title: Ум и материя
+#
+# One file per subdeck, one entry per card. The en: block is the English text, the ru: block the Russian text.
+# term, parents, children, see_also, opposites and the ids are shared by both languages and written once.
+# reading: the Pāli reading, stressed on the same vowel in en: and ru: (Latin in en:, Cyrillic in ru:).
+# translation, explanation: the text of the card; build.py makes the HTML. They stay '' in en: until they are written.
+# parents: a headword, or {section: <subdeck title>} = the root of that section; the order is the order of the tree paths.
+# opposites: a headword, or {term: ...} for an opposite that has no card (a free opposite); its text is in glosses:.
+# glosses: in en: and in ru:, only when the entry has free opposites: {free opposite term: text of the opposite}.
+# nid, cid, guid: the ids of the note and the card; keep them, Anki matches notes by them.
+# Tags are not stored: build.py derives them from the tree (subdeck, ancestors, headword).
+# Order of the entries = study order of this subdeck: a card stands after its parents, a child after its parent
+# in the order of "Includes". build.py stops if two cards have the same headword, a reference is unknown,
+# or a relation is one-sided (parents <-> children, see_also <-> see_also, opposites <-> opposites).
+# build.py numbers `due` in this order (study_order), subdecks in the order 1..9.
+
+- term: pañcakkhandha
+  en:
+    reading: pañcakkhándha
+    translation: "five aggregates (five heaps)"
+    explanation: "The five groups into which all mind and matter are sorted: matter (rūpa), sensation (vedanā), perception (saññā), mental formation (saṅkhāra) and consciousness (viññāṇa). Clinging (upādāna) to them is suffering; SN 22.48 distinguishes the aggregates from the aggregates of clinging (upādānakkhandha)."
+  ru:
+    reading: панчаккха́ндха
+    translation: пять совокупностей
+    explanation: 'Пять групп, на которые делятся все явления ума и материи: материя (rūpa), ощущение (vedanā), восприятие (saññā), формирования (saṅkhāra), сознание (viññāṇa). Цепляние (upādāna) к ним — страдание; SN 22.48 различает совокупности и совокупности цепляния (upādānakkhandha).'
+  parents:
+  - section: Mind and matter
+  children:
+  - rūpa
+  - vedanā
+  - saññā
+  - saṅkhāra
+  - viññāṇa
+  see_also:
+  - anattā
+  - nāmarūpa
+  - upādāna
+  - dukkha-sacca
+  - paññatti
+  - dhammānupassanā
+  - upādāyarūpa
+  - pañcupādānakkhandha
+  opposites: []
+  nid: 1795830964354
+  cid: 1795830964355
+  guid: 'Pko9%V4iJk'
+- term: rūpa
+  en:
+    reading: rū́pa
+    translation: "matter; visual object (lit. “form”)"
+    explanation: "The material side of experience, all matter inside and outside the body: the four elements (mahābhūta) and derived matter (upādāyarūpa); the body is one example. It is the first aggregate. The word also means what is seen, a visual object."
+  ru:
+    reading: ру́па
+    translation: материя, форма
+    explanation: 'Материальная сторона опыта — вся материя, внутри тела и вне его: четыре элемента (mahābhūta) и производная материя (upādāyarūpa); тело — один из примеров. Первая совокупность. Также — видимое, объект зрения.'
+  parents:
+  - pañcakkhandha
+  - nāmarūpa
+  - paramattha-dhamma
+  children:
+  - mahābhūta
+  - upādāyarūpa
+  - kalāpa
+  see_also:
+  - cakkhu
+  - cha bāhirāni āyatanāni
+  opposites: []
+  nid: 1795830964356
+  cid: 1795830964357
+  guid: '4$7`X([AH'
+- term: mahābhūta
+  en:
+    reading: mahābhū́ta
+    translation: "four elements (four great elements)"
+    explanation: "The basic properties of matter (rūpa); according to the Abhidhamma they are solidity (paṭhavī), cohesion (āpo), temperature (tejo) and motion (vāyo). In the Goenka tradition they are observed as varied sensations in the body."
+  ru:
+    reading: махабху́та
+    translation: четыре великих элемента
+    explanation: Основные свойства материи (rūpa); по Абхидха́мме — твёрдость (paṭhavī), сцепление (āpo), температура (tejo), движение (vāyo). У Гое́нки они наблюдаются как разнообразные ощущения в теле.
+  parents:
+  - rūpa
+  children:
+  - paṭhavī-dhātu
+  - āpo-dhātu
+  - tejo-dhātu
+  - vāyo-dhātu
+  see_also:
+  - kalāpa
+  - upādāyarūpa
+  - dhātumanasikāra
+  opposites: []
+  nid: 1795830964358
+  cid: 1795830964359
+  guid: 'P{*]m@c;u8'
+- term: paṭhavī-dhātu
+  en:
+    reading: páṭhavī-dhā́tu
+    translation: "earth element (solid state)"
+    explanation: "Solidity and heaviness; in sensations, density, weight, roughness and softness."
+  ru:
+    reading: па́тхави-дха́ту
+    translation: элемент земли
+    explanation: Твёрдость и тяжесть; в ощущениях — плотность, вес, шероховатость, мягкость.
+  parents:
+  - mahābhūta
+  children: []
+  see_also:
+  - dhātumanasikāra
+  opposites: []
+  nid: 1795830964360
+  cid: 1795830964361
+  guid: 'Pm14ySnH%y'
+- term: āpo-dhātu
+  en:
+    reading: ā́po-dhā́tu
+    translation: "water element (element of cohesion)"
+    explanation: "Cohesion and fluidity. According to the Abhidhamma it is not felt directly by touch but known by the mind."
+  ru:
+    reading: а́по-дха́ту
+    translation: элемент воды
+    explanation: Сцепление и текучесть. По Абхидха́мме не ощущается касанием напрямую, а познаётся умом.
+  parents:
+  - mahābhūta
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964362
+  cid: 1795830964363
+  guid: 'ocl.8NoW+'
+- term: tejo-dhātu
+  en:
+    reading: téjo-dhā́tu
+    translation: "fire element (element of heat)"
+    explanation: "Temperature; in sensations, heat, warmth, coolness and cold."
+  ru:
+    reading: те́джо-дха́ту
+    translation: элемент огня
+    explanation: Температура; в ощущениях — жар, тепло, прохлада, холод.
+  parents:
+  - mahābhūta
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964364
+  cid: 1795830964365
+  guid: 'Ce+bx((sP_'
+- term: vāyo-dhātu
+  en:
+    reading: vā́yo-dhā́tu
+    translation: "air element (element of motion)"
+    explanation: "Motion and support; in sensations, pressure, pulsation, vibration and tension."
+  ru:
+    reading: ва́йо-дха́ту
+    translation: элемент ветра
+    explanation: Движение и опора; в ощущениях — давление, пульсация, вибрация, напряжение.
+  parents:
+  - mahābhūta
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964366
+  cid: 1795830964367
+  guid: 'D>^!dKpMw5'
+- term: upādāyarūpa
+  en:
+    reading: upādāyarū́pa
+    translation: "derived matter"
+    explanation: "Matter that depends on the four elements (mahābhūta). SN 12.2 defines rūpa as cattāro ca mahābhūtā, catunnañca mahābhūtānaṃ upādāyarūpaṃ, that is, the four elements and the matter derived from them. In the Abhidhamma tradition it is 24 of the 28 kinds of matter."
+  ru:
+    reading: упадаяру́па
+    translation: производная материя
+    explanation: 'Материя, зависящая от четырёх великих элементов (mahābhūta): rūpa — это «cattāro ca mahābhūtā, catunnañca mahābhūtānaṃ upādāyarūpaṃ» (SN 12.2). В Абхидха́мме — 24 вида из 28 видов материи.'
+  parents:
+  - rūpa
+  children: []
+  see_also:
+  - mahābhūta
+  - pañcakkhandha
+  - nāmarūpa
+  opposites: []
+  nid: 1795830964368
+  cid: 1795830964369
+  guid: 'G%[gu6Hsdi'
+- term: kalāpa
+  en:
+    reading: kalā́pa
+    translation: "smallest indivisible unit of matter (lit. “bundle, group”)"
+    explanation: "A term of the Abhidhamma commentaries: an indivisible group of material qualities (rūpa-kalāpa) that arises and vanishes in an instant. In the Goenka tradition it is what is revealed in dissolution (bhaṅga)."
+  ru:
+    reading: кала́па
+    translation: мельчайшая частица материи (букв. «группа»)
+    explanation: 'Термин комментариев к Абхидха́мме: неделимая группа материальных свойств (rūpa-kalāpa), мгновенно возникающая и исчезающая. У Гое́нки — то, что открывается при растворении (bhaṅga).'
+  parents:
+  - rūpa
+  children: []
+  see_also:
+  - bhaṅga
+  - anicca
+  - mahābhūta
+  opposites: []
+  nid: 1795830964370
+  cid: 1795830964371
+  guid: 'Lu&wMBiWgc'
+- term: vedanā
+  en:
+    reading: védanā
+    translation: "sensation"
+    explanation: "The pleasant (sukhā), unpleasant (dukkhā) or neutral (adukkhamasukhā) quality of experience; the second aggregate and the seventh link of dependent origination. In the Goenka tradition sukhā and dukkhā are bodily sensations, observed with equanimity (upekkhā); whatever arises in the mind comes together with a sensation (vedanāsamosaraṇā)."
+  ru:
+    reading: ве́дана
+    translation: ощущение, чувство
+    explanation: Приятное (sukhā), неприятное (dukkhā) или нейтральное (adukkhamasukhā) качество опыта; вторая совокупность и седьмое звено цепи. У Гое́нки приятное и неприятное — телесные ощущения, которые наблюдают с невозмутимостью (upekkhā).
+  parents:
+  - pañcakkhandha
+  - paṭicca-samuppāda
+  - cetasika
+  children:
+  - sukhā vedanā
+  - dukkhā vedanā
+  - adukkhamasukhā vedanā
+  - somanassa-domanassa
+  see_also:
+  - vedanānupassanā
+  - upekkhā
+  - taṇhā
+  - vipāka
+  - phassa
+  - anusaya
+  - saññā
+  - sabbacittasādhāraṇa
+  - saupādisesā nibbānadhātu
+  - anupādisesā nibbānadhātu
+  opposites: []
+  nid: 1795830964372
+  cid: 1795830964373
+  guid: 'M87]wrwChJ'
+- term: sukhā vedanā
+  en:
+    reading: súkhā védanā
+    translation: "pleasant sensation"
+    explanation: "Pleasant sensation can feed the latent tendency to craving (rāgānusaya; MN 44): the mind is drawn to hold on to it. The mental counterpart of sukhā is joy (somanassa)."
+  ru:
+    reading: су́кха ве́дана
+    translation: приятное ощущение
+    explanation: Может питать скрытую склонность к страсти (rāgānusaya; MN 44) — ум тянется удержать. Душевный аналог — радость (somanassa).
+  parents:
+  - vedanā
+  children: []
+  see_also:
+  - lobha
+  - sukha
+  - somanassa-domanassa
+  opposites:
+  - dukkhā vedanā
+  nid: 1795830964374
+  cid: 1795830964375
+  guid: 'hI6i9|i}=K'
+- term: dukkhā vedanā
+  en:
+    reading: dúkkhā védanā
+    translation: "unpleasant sensation"
+    explanation: "Unpleasant sensation can feed the latent tendency to repugnance (paṭighānusaya; MN 44): the mind pushes it away. The mental counterpart of dukkhā is grief (domanassa)."
+  ru:
+    reading: ду́ккха ве́дана
+    translation: неприятное ощущение
+    explanation: Может питать скрытую склонность к отторжению (paṭighānusaya; MN 44) — ум отталкивает. Душевный аналог — горе (domanassa).
+  parents:
+  - vedanā
+  children: []
+  see_also:
+  - dosa
+  - dukkha
+  - somanassa-domanassa
+  opposites:
+  - sukhā vedanā
+  nid: 1795830964376
+  cid: 1795830964377
+  guid: 'qKuM.2BN}a'
+- term: adukkhamasukhā vedanā
+  en:
+    reading: adukkhamasúkhā védanā
+    translation: "neutral sensation (neither unpleasant nor pleasant)"
+    explanation: "Neutral sensation, neither unpleasant nor pleasant, can feed the latent tendency to ignorance (avijjānusaya; MN 44). In practice it is easily missed, because attention wanders."
+  ru:
+    reading: адуккхамасу́кха ве́дана
+    translation: нейтральное ощущение
+    explanation: 'Ни приятное, ни неприятное; по MN 44 может питать склонность к неведению (avijjānusaya). На практике его легко не заметить: внимание рассеивается.'
+  parents:
+  - vedanā
+  children: []
+  see_also:
+  - moha
+  - anusaya
+  - saṅkhāra-dukkhatā
+  opposites: []
+  nid: 1795830964378
+  cid: 1795830964379
+  guid: 'BIi);X(?a{'
+- term: somanassa-domanassa
+  en:
+    reading: somanássa-domanássa
+    translation: "joy and grief (mental pleasure and displeasure)"
+    explanation: "Joy (somanassa) and grief (domanassa) are the mental counterparts of sukhā and dukkhā; DN 22 calls domanassa the unpleasant feeling born from mind contact. In the Goenka tradition vedanānupassanā uses the words sukhā and dukkhā, not this pair, so the practice works with bodily sensations. In abhijjhā-domanassa, domanassa is read as dislike."
+  ru:
+    reading: сомана́сса-домана́сса
+    translation: душевные радость и горе
+    explanation: Радость (somanassa) и горе (domanassa) — душевные аналоги sukhā и dukkhā, приятное и неприятное чувство ума; в DN 22 domanassa — неприятное чувство, рождённое контактом ума. У Гое́нки в vedanānupassanā употреблены слова sukhā и dukkhā, а не эта пара, поэтому работают с ощущениями на теле. В abhijjhā-domanassa слово domanassa понимают как неприязнь.
+  parents:
+  - vedanā
+  children: []
+  see_also:
+  - sukhā vedanā
+  - dukkhā vedanā
+  - ātāpī
+  opposites: []
+  nid: 1795830964749
+  cid: 1795830964750
+  guid: 'nlSJkG>N^H'
+- term: saññā
+  en:
+    reading: sáññā
+    translation: "perception; recognition (lit. “knowing together”)"
+    explanation: "Recognition, such as telling blue from yellow (SN 22.79); the third aggregate. In the Goenka tradition it is also the evaluation, good or bad, that colors the sensation (vedanā) and starts the mental reaction (saṅkhāra)."
+  ru:
+    reading: са́ння
+    translation: восприятие, распознавание
+    explanation: 'Распознавание: «это синее, это жёлтое» (SN 22.79); третья совокупность. У Гое́нки — ещё и оценка («хорошо/плохо»), которая окрашивает ощущение (vedanā) и запускает реакцию (saṅkhāra).'
+  parents:
+  - pañcakkhandha
+  - cetasika
+  children: []
+  see_also:
+  - vedanā
+  - saṅkhāra
+  - sabbacittasādhāraṇa
+  opposites: []
+  nid: 1795830964380
+  cid: 1795830964381
+  guid: 'h+qlc=H%^Q'
+- term: saṅkhāra
+  en:
+    reading: saṅkhā́ra
+    translation: "mental formation; mental reaction (lit. “making together”)"
+    explanation: "Volitions (cetanā) of body, speech and mind conditioning the future; fourth aggregate and second link of dependent origination. In the Goenka tradition they are reactions of craving (rāga) and aversion (dosa): in Vipassana old ones surface and pass away if no new ones are made. In Dhp 277–278, sabbe saṅkhārā means all conditioned things (saṅkhata)."
+  ru:
+    reading: санкха́ра
+    translation: формирования; реакции ума
+    explanation: 'Волевые формирования (cetanā) тела, речи и ума, обусловливающие будущее; четвёртая совокупность и второе звено цепи. У Гое́нки — реакции влечения (rāga) и отвращения (dosa): в випа́ссане старые всплывают и уходят, если не создавать новых. В формуле sabbe saṅkhārā (Dhp 277–278) — вообще всё обусловленное (saṅkhata).'
+  parents:
+  - pañcakkhandha
+  - paṭicca-samuppāda
+  children: []
+  see_also:
+  - kamma
+  - cetanā
+  - Aniccā vata saṅkhārā
+  - saṅkhata
+  - anusaya
+  - saññā
+  opposites: []
+  nid: 1795830964382
+  cid: 1795830964383
+  guid: 'e/;lYM,&9Y'
+- term: viññāṇa
+  en:
+    reading: viññā́ṇa
+    translation: "consciousness (lit. “knowing distinctly”)"
+    explanation: "In the suttas it means consciousness of an object through one of the six sense doors (saḷāyatana); it is the fifth aggregate and the third link of dependent origination."
+  ru:
+    reading: виння́на
+    translation: сознание
+    explanation: В су́ттах — сознавание объекта через одно из шести чувств (saḷāyatana); пятая совокупность и третье звено цепи.
+  parents:
+  - pañcakkhandha
+  - paṭicca-samuppāda
+  children: []
+  see_also:
+  - citta
+  - cha bāhirāni āyatanāni
+  - paṭisandhi
+  opposites: []
+  nid: 1795830964384
+  cid: 1795830964385
+  guid: 'CSIpN(Nu^j'
+- term: cha bāhirāni āyatanāni
+  en:
+    reading: chá bāhirā́ni āyatanā́ni
+    translation: "six external sense spheres"
+    explanation: "The objects of the six senses are visual objects (rūpa), sounds (sadda), smells (gandha), tastes (rasa), touches (phoṭṭhabba) and objects of mind (dhammā), as in MN 137. They are the counterpart of the six internal spheres; SN 35.4 speaks of the external ones."
+    glosses:
+      cha ajjhattikāni āyatanāni: "six internal sense spheres"
+  ru:
+    reading: чха́ бахира́ни аятана́ни
+    translation: шесть внешних сфер
+    explanation: 'Шесть объектов чувств: rūpa (видимое), sadda (звук), gandha (запах), rasa (вкус), phoṭṭhabba (осязаемое), dhammā (объекты ума) — MN 137. Пара к внутренним шести; о внешних идёт речь в SN 35.4.'
+    glosses:
+      cha ajjhattikāni āyatanāni: шесть внутренних сфер (органы чувств)
+  parents:
+  - section: Mind and matter
+  children: []
+  see_also:
+  - saḷāyatana
+  - phassa
+  - viññāṇa
+  - rūpa
+  opposites:
+  - term: cha ajjhattikāni āyatanāni
+  nid: 1795830964386
+  cid: 1795830964387
+  guid: 'E0;H=ZB.h>'

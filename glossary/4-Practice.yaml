@@ -1,0 +1,412 @@
+# Sourced glossary of subdeck 4 (Practice): one entry per card of dict/4-Practice.yaml.
+# It is the citation record of the English card text. It is not a build input: build.py never reads it.
+# Rules: STYLE.md. Sources: sources.yaml. Renderings are in own words; no text is copied from any source.
+# `en` is the translation line; it is composed from `tradition` and `literal`. `facts` lists each fact claim of the explanation with its source item; it is empty when the explanation makes none.
+# `options` (status choice): A and B; the top level repeats A. A source item may carry `printed_as`: the Pāli spelling the book prints, when it differs from the term (that form is accepted).
+
+section: {en: Practice, src: names-p4, loc: §2}
+
+entries:
+- term: bhāvanā
+  nid: 1795830964388
+  en: mental development; meditation
+  tradition: mental development; meditation
+  literal: causing to be, cultivating
+  in_compounds: development
+  sources:
+  - {src: hart-aol, loc: p. 150, for: tradition, pdf: 155}
+  - {src: goenka-ds, loc: p. 83, for: tradition, pdf: 95}
+  - {src: dpd, loc: s.v. bhāvanā 1, for: literal, id: 49796}
+  status: ok
+  note: For mettā-bhāvanā both glossaries say systematic cultivation of mettā (hart-aol p. 151, pdf 156); the part in other compounds is development, as in the card.
+  facts: []
+- term: samatha
+  nid: 1795830964390
+  en: calm (quieting of the mind)
+  tradition: calm
+  literal: quieting of the mind
+  sources:
+  - {src: goenka-ds, loc: p. 87, for: tradition, pdf: 99}
+  - {src: hart-aol, loc: p. 68, for: sense, pdf: 73}
+  - {src: dpd, loc: s.v. samatha 1.1, for: literal, id: 59296}
+  status: ok
+  note: Goenka prints calm in the glossary; Hart prints tranquility in the line for samatha-bhāvanā, a word that belongs to passaddhi. Both fit the Russian line.
+  facts: []
+- term: mettā-bhāvanā
+  nid: 1795830964392
+  en: systematic cultivation of mettā (development of good will)
+  tradition: systematic cultivation of mettā
+  literal: development of good will
+  sources:
+  - {src: hart-aol, loc: p. 151, for: tradition, pdf: 156}
+  - {src: goenka-ds, loc: p. 85, for: tradition, pdf: 97}
+  - {src: dpd, loc: s.v. mettābhāvanā, for: literal, id: 53221}
+  status: ok
+  note: Both glossaries give the whole compound as systematic cultivation of mettā; the bracket keeps the core word good will. Hart also prints development of good will on p. 120.
+  facts:
+  - claim: Course teaches mettā-bhāvanā on the tenth day
+    sources:
+    - {src: goenka-ssd, loc: pdf p. 10, for: fact, pdf: 10}
+    - {src: vri-ubakhin-journal, loc: p. 253, for: fact, pdf: 267}
+- term: jhāna
+  nid: 1795830964394
+  en: mental absorption (deep meditative state)
+  tradition: mental absorption
+  literal: deep meditative state
+  sources:
+  - {src: hart-aol, loc: p. 150, for: tradition, pdf: 155}
+  - {src: goenka-ds, loc: p. 84, for: tradition, pdf: 96}
+  - {src: dpd, loc: s.v. jhāna 1, for: literal, id: 28748}
+  status: ok
+  note: Both glossaries also add trance as a second word; the sutta edition renders the inflected jhāna as absorption in its list of the path factors.
+  facts:
+  - claim: First jhāna formula names seclusion (viveka) as its source
+    sources:
+    - {src: goenka-ssd, loc: p. 93, for: fact, pdf: 111}
+- term: vitakka
+  nid: 1795830964396
+  en: initial application (aiming the mind at an object)
+  tradition: initial application
+  literal: aiming the mind at an object
+  sources:
+  - {src: vri-mahasati, loc: n. 27, for: sense}
+  - {src: vri-ledi-manuals, loc: p. 9, for: tradition, pdf: 32}
+  - {src: dpd, loc: s.v. vitakka 2, for: literal, id: 67820}
+  status: ok
+  note: Ledi prints initial application; the endnote of the sutta edition prints thought conception, which goes to this note. Both fit the Russian line.
+  facts: []
+- term: vicāra
+  nid: 1795830964398
+  en: sustained application (moving the mind around)
+  tradition: sustained application
+  literal: moving the mind around
+  sources:
+  - {src: vri-mahasati, loc: n. 27, for: tradition}
+  - {src: vri-ledi-manuals, loc: p. 9, for: tradition, pdf: 32}
+  - {src: dpd, loc: s.v. vicāra 3, for: literal, id: 67431}
+  status: ok
+  note: The pair with vitakka (initial application). Ledi and the mahasati endnote both print sustained application; the sutta text of that edition renders the word itself as rolling in thoughts, which stays here in the note.
+  facts:
+  - claim: Vicāra keeps the mind on the object vitakka directs it to
+    sources:
+    - {src: goenka-ssd, loc: p. 93, for: fact, pdf: 111}
+    - {src: vri-ledi-manuals, loc: p. 50, for: fact, pdf: 73}
+  - claim: Vitakka and vicāra are both factors of the first jhāna
+    sources:
+    - {src: sc, loc: DN 22, for: fact}
+    - {src: goenka-ssd, loc: p. 93, for: fact, pdf: 111}
+  - claim: Vitakka is a jhāna factor
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 49, for: fact, pdf: 72}
+- term: sukha
+  nid: 1795830964400
+  en: pleasure; happiness (ease)
+  tradition: pleasure; happiness
+  literal: ease
+  in_compounds:
+    default: happiness
+    per_compound:
+      sukhā vedanā:
+        en: pleasant
+        sources:
+        - {src: vri-mahasati, loc: sec. Vedanā in the Practice of Satipaṭṭhāna, for: tradition}
+  sources:
+  - {src: goenka-ds, loc: p. 88, for: tradition, pdf: 100}
+  - {src: dpd, loc: s.v. sukha 2, for: literal, id: 63456}
+  status: ok
+  note: goenka-ds lists pleasure and happiness (opposite of dukkha) and the mahasati endnote says bodily pleasure; hart-aol has no entry. The Russian second word means bliss, wider than the books. The cited page lists pleasure and happiness; the senses follow its order.
+  facts: []
+- term: vipassanā
+  nid: 1795830964402
+  en: insight (lit. “seeing distinctly”)
+  tradition: insight
+  literal: seeing distinctly
+  in_compounds: insight
+  sources:
+  - {src: hart-aol, loc: p. 154, for: tradition, pdf: 159}
+  - {src: goenka-ds, loc: p. 83, for: tradition, pdf: 95}
+  - {src: dpd, loc: s.v. vipassanā, for: literal, id: 68377}
+  status: ok
+  note: The books keep Vipassana as the name of the technique and gloss the common noun as insight (the development of insight). The Russian line has a second part, seeing things as they are, which matches the yathā-bhūta gloss.
+  facts:
+  - claim: Goenka explains vipassanā as seeing or observing in a special way
+    sources:
+    - {src: goenka-ds, loc: p. 79, for: fact, pdf: 91}
+    - {src: vri-ubakhin-journal, loc: p. 297, for: fact, pdf: 311}
+  - claim: 'Seeing things as they are: yathābhūtañāṇadassana, observation of mind and matter'
+    sources:
+    - {src: goenka-ssd, loc: p. 63, for: fact, pdf: 81}
+    - {src: vri-ubakhin-journal, loc: p. 297, for: fact, pdf: 311}
+- term: satipaṭṭhāna
+  nid: 1795830964404
+  en: establishing of awareness (attending with awareness)
+  tradition: establishing of awareness
+  literal: attending with awareness
+  sources:
+  - {src: vri-mahasati, loc: n. 2, for: tradition}
+  - {src: hart-aol, loc: p. 152, for: tradition, pdf: 157}
+  - {src: goenka-ds, loc: p. 88, for: tradition, pdf: 100}
+  - {src: dpd, loc: s.v. satipaṭṭhāna 1, for: literal, id: 57625}
+  status: ok
+  note: The endnote explains why the edition uses this wording instead of mindfulness; it fits the core word sati as awareness. The bracket is own wording of DPD satipaṭṭhāna (attending mindfully).
+  facts: []
+- term: kāyānupassanā
+  nid: 1795830964406
+  en: observation of the body (contemplation of the body)
+  tradition: observation of the body
+  literal: contemplation of the body
+  sources:
+  - {src: vri-mahasati, loc: sec. Vedanā in the Practice of Satipaṭṭhāna, for: tradition}
+  - {src: hart-aol, loc: p. 151, for: tradition, pdf: 156}
+  - {src: dpd, loc: s.v. kāyānupassanā, for: literal, id: 21261}
+  status: ok
+  note: The edition prints the English in brackets after the Pāli in its introduction, and in the section heading as observation of body.
+  facts:
+  - claim: Each section observes the body internally (ajjhatta) and externally (bahiddhā)
+    sources:
+    - {src: goenka-ssd, loc: p. 31, for: fact, pdf: 49}
+    - {src: goenka-ssd, loc: p. 32, for: fact, pdf: 50}
+- term: ānāpānasati
+  nid: 1795830964408
+  en: awareness of respiration (awareness of breathing in and out)
+  tradition: awareness of respiration
+  literal: awareness of breathing in and out
+  sources:
+  - {src: hart-aol, loc: p. 149, for: tradition, pdf: 154}
+  - {src: goenka-ds, loc: p. 87, for: tradition, pdf: 99}
+  - {src: dpd, loc: s.v. ānāpānasati, for: literal, id: 76663}
+  status: ok
+  note: The second part follows the core word sati as awareness; both glossaries print the same English.
+  facts:
+  - claim: 'Goenka: Anapana is observing the natural breath, without regulating it'
+    sources:
+    - {src: hart-aol, loc: p. 88, for: fact, pdf: 93}
+    - {src: goenka-ssd, loc: pdf p. 10, for: fact, pdf: 10}
+  - claim: 'Course: concentration exercise during the opening three and a half days'
+    sources:
+    - {src: hart-aol, loc: p. 7, for: fact, pdf: 13}
+    - {src: goenka-ssd, loc: pdf p. 10, for: fact, pdf: 10}
+- term: iriyāpatha
+  nid: 1795830964410
+  en: postures of the body (lit. “way of movement”)
+  tradition: postures of the body
+  literal: way of movement
+  sources:
+  - {src: goenka-ssd, loc: p. 34, for: tradition, pdf: 52}
+  - {src: dpd, loc: s.v. iriyāpatha 2, for: literal, id: 13839}
+  status: ok
+  note: The Satipaṭṭhāna discourses give the section title in English; Ledi lists the four postures as going, standing, sitting and lying (p. 168, pdf 191).
+  facts: []
+- term: sampajañña
+  nid: 1795830964412
+  en: constant thorough understanding of impermanence (clear comprehension)
+  tradition: constant thorough understanding of impermanence
+  literal: clear comprehension
+  sources:
+  - {src: vri-mahasati, loc: n. 3, for: tradition}
+  - {src: goenka-ssd, loc: p. 115, for: tradition, pdf: 133}
+  - {src: hart-aol, loc: p. 144, for: sense, pdf: 149}
+  - {src: dpd, loc: s.v. sampajañña 1, for: literal, id: 60223}
+  status: ok
+  note: The sutta edition and the Goenka glossary print this five-word rendering; Hart prints the shorter thorough understanding, and the edition chose the longer five-word form.
+  facts:
+  - claim: 'Goenka: sampajañña is understanding arising-passing of sensations, never missed'
+    sources:
+    - {src: goenka-ssd, loc: p. 27, for: fact, pdf: 45}
+    - {src: goenka-ssd, loc: p. 62, for: fact, pdf: 80}
+- term: paṭikūlamanasikāra
+  nid: 1795830964414
+  en: reflections on repulsiveness (attention to the repulsive in the body)
+  tradition: reflections on repulsiveness
+  literal: attention to the repulsive in the body
+  sources:
+  - {src: vri-mahasati, loc: sec. Kāyānupassanā – Paṭikūlamanasikārapabbaṃ, for: tradition}
+  - {src: dpd, loc: s.v. paṭikūlamanasikāra, for: literal, id: 84706}
+  - {src: dpd, loc: s.v. manasikāra, for: literal, id: 51128}
+  status: ok
+  note: The section heading of the sutta edition gives the English for the Pāli with pabbaṃ (section); the literal part follows the core word manasikāra as attention. A note on Ledi p. 168 (pdf 191) prints contemplation of loathsomeness for the same word.
+  facts: []
+- term: dhātumanasikāra
+  nid: 1795830964416
+  en: reflections on the material elements (attention to the elements)
+  tradition: reflections on the material elements
+  literal: attention to the elements
+  sources:
+  - {src: vri-mahasati, loc: sec. Kāyānupassanā – Dhātumanasikārapabbaṃ, for: tradition}
+  - {src: dpd, loc: s.v. dhātu 1, for: literal, id: 35037}
+  - {src: dpd, loc: s.v. manasikāra, for: literal, id: 51128}
+  status: ok
+  note: The section heading of the sutta edition gives the English for the Pāli with pabbaṃ (section); the literal part follows the core word manasikāra as attention. Ledi prints a six-word rendering on p. 168 (pdf 191), which is over the limit and not used.
+  facts: []
+- term: navasivathikā
+  nid: 1795830964418
+  en: nine charnel-ground observations (nine cemetery contemplations)
+  tradition: nine charnel-ground observations
+  literal: nine cemetery contemplations
+  sources:
+  - {src: vri-mahasati, loc: sec. Kāyānupassanā – Navasivathikapabbaṃ, for: tradition}
+  - {src: dpd, loc: s.v. nava 2.1, for: literal, id: 35886}
+  - {src: dpd, loc: s.v. sivathikā, for: literal, id: 63071}
+  status: ok
+  note: The section heading of the sutta edition prints the Pāli with pabbaṃ (section) and the English with the word section in brackets; the English words for the nine observations are used here. The Russian line matches this reading.
+  facts: []
+- term: vedanānupassanā
+  nid: 1795830964420
+  en: observation of sensations (contemplation of sensation)
+  tradition: observation of sensations
+  literal: contemplation of sensation
+  sources:
+  - {src: vri-mahasati, loc: sec. Vedanā in the Practice of Satipaṭṭhāna, for: tradition}
+  - {src: hart-aol, loc: p. 154, for: tradition, pdf: 159}
+  - {src: dpd, loc: s.v. vedanānupassanā, for: literal, id: 70260}
+  status: ok
+  note: Sensation follows the core word vedanā; the sutta edition prints the English in its introduction and in the section heading.
+  facts:
+  - claim: Observation of sensations has central importance in the Goenka tradition
+    sources:
+    - {src: hart-aol, loc: p. 143, for: fact, pdf: 148}
+    - {src: goenka-ds, loc: p. 88, for: fact, pdf: 100}
+  - claim: 'Goenka: each sensation is with craving (sāmisa) or without (nirāmisa)'
+    sources:
+    - {src: goenka-ssd, loc: p. 53, for: fact, pdf: 71}
+    - {src: goenka-ssd, loc: p. 54, for: fact, pdf: 72}
+- term: cittānupassanā
+  nid: 1795830964422
+  en: observation of the mind (contemplation of the mind)
+  tradition: observation of the mind
+  literal: contemplation of the mind
+  sources:
+  - {src: vri-mahasati, loc: sec. Vedanā in the Practice of Satipaṭṭhāna, for: tradition}
+  - {src: hart-aol, loc: p. 150, for: tradition, pdf: 155}
+  - {src: dpd, loc: s.v. cittānupassanā, for: literal, id: 26681}
+  status: ok
+  note: Mind follows the core word citta; Hart and the edition print the same English.
+  facts: []
+- term: dhammānupassanā
+  nid: 1795830964424
+  en: observation of mental contents (contemplation of mental phenomena)
+  tradition: observation of mental contents
+  literal: contemplation of mental phenomena
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā, for: tradition}
+  - {src: goenka-ssd, loc: p. 59, for: tradition, pdf: 77}
+  - {src: dpd, loc: s.v. dhammānupassanā, for: literal, id: 34954}
+  status: ok
+  note: 'This departs from the core default for Dhamma (untranslated): both books render the dhamma part here as mental contents, i.e. the objects of the mind. The Russian line keeps the Pāli word dhamma, which names the same referent.'
+  facts: []
+- term: anupassanā
+  nid: 1795830964426
+  en: constant observation (contemplation)
+  tradition: constant observation
+  literal: contemplation
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 267, for: tradition, pdf: 281}
+  - {src: dpd, loc: s.v. anupassanā 1, for: literal, id: 4770}
+  status: ok
+  note: The Journal explains the term as the first and second constant observation in the discussion of sensation; Goenka stresses that it means observing from moment to moment. The four compounds drop constant and name what is observed, namely the body, the sensations, the mind and the mental contents.
+  facts:
+  - claim: 'Goenka: anupassanā means observing continuously from moment to moment'
+    sources:
+    - {src: goenka-ssd, loc: p. 27, for: fact, pdf: 45}
+- term: ātāpī
+  nid: 1795830964428
+  en: ardent (lit. “burning”)
+  tradition: ardent
+  literal: burning
+  sources:
+  - {src: vri-mahasati, loc: sec. Vedanā in the Practice of Satipaṭṭhāna, for: tradition}
+  - {src: dpd, loc: s.v. ātāpī, for: literal, id: 11470}
+  status: ok
+  note: The sutta edition prints ardent in brackets after the Pāli; the Goenka discourses add ardently as the adverb.
+  facts:
+  - claim: The formula continues with setting aside wanting and dislike toward the world
+    sources:
+    - {src: vri-mahasati, loc: sec. Uddeso, for: fact}
+- term: udayabbaya
+  nid: 1795830964430
+  en: arising and passing away
+  tradition: arising and passing away
+  literal: rising and falling
+  in_compounds: arising and passing away
+  sources:
+  - {src: goenka-ds, loc: p. 89, for: tradition, pdf: 101}
+  - {src: dpd, loc: s.v. udayabbaya, for: literal, id: 14979}
+  status: ok
+  note: hart-aol has no entry; goenka-ds glossary equates it with impermanence.
+  facts:
+  - claim: 'Satipaṭṭhāna sections repeat a refrain: observing arising, observing passing away'
+    sources:
+    - {src: goenka-ssd, loc: p. 32, for: fact, pdf: 50}
+    - {src: goenka-ds, loc: p. 78, for: fact, pdf: 90}
+- term: bhaṅga
+  nid: 1795830964432
+  en: dissolution
+  tradition: dissolution
+  literal: breaking up, dissolution
+  in_compounds: dissolution
+  sources:
+  - {src: hart-aol, loc: p. 150, for: tradition, pdf: 155}
+  - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  - {src: dpd, loc: s.v. bhaṅga 2, for: literal, id: 49169}
+  status: ok
+  note: 'Both glossaries name it a stage of the technique: the body is felt dissolving into subtle vibrations.'
+  facts:
+  - claim: 'Goenka: body and mind dissolve into impermanent vibrations, a free flow'
+    sources:
+    - {src: goenka-ds, loc: p. 57, for: fact, pdf: 69}
+    - {src: vri-ubakhin-journal, loc: p. 181, for: fact, pdf: 195}
+    - {src: vri-ubakhin-journal, loc: p. 169, for: fact, pdf: 183}
+- term: kāyagatāsati
+  nid: 1795830964434
+  en: awareness of the body
+  tradition: null
+  literal: awareness of the body
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 168, for: sense, pdf: 191}
+  - {src: dpd, loc: s.v. kāyagatāsati, for: literal, id: 21148}
+  status: ok
+  note: No book prints an English rendering for exactly this word, so the line is own wording from the core word sati as awareness and kāya as body. Ledi discusses the term as the first step of training the mind.
+  facts: []
+- term: rūpajjhāna
+  nid: 1795830964436
+  en: absorption in the form sphere
+  tradition: null
+  literal: absorption in the form sphere
+  sources:
+  - {src: dpd, loc: s.v. rūpāvacarajjhāna, for: literal, id: 55309}
+  - {src: dpd, loc: s.v. rūpa 1, for: literal, id: 55151}
+  - {src: dpd, loc: s.v. jhāna 1, for: literal, id: 28748}
+  status: ok
+  note: No local book prints the Pāli term, so no page is cited for sense; the line is own wording of the parts and of the related rūpāvacara DPD entry. Ledi p. 168 (pdf 191) names a fourth Form-Sphere absorption with the rūpāvacara wording.
+  facts:
+  - claim: The four absorptions are the first to fourth jhāna
+    sources:
+    - {src: sc, loc: DN 33, for: fact}
+  - claim: There are four formless states, listed in DN 33
+    sources:
+    - {src: sc, loc: DN 33, for: fact}
+- term: nimitta
+  nid: 1795830964438
+  en: sign; mark
+  tradition: null
+  literal: sign; mark
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 162, for: sense, pdf: 185}
+  - {src: dpd, loc: s.v. nimitta 1, for: literal, id: 37758}
+  status: ok
+  note: Own wording after DPD. The Ledi note on this page explains the term as the mental image of concentration practice, which goes to this note. The Russian line gives the general sense of sign, which is also the DPD sense.
+  facts: []
+- term: ekāyano maggo
+  nid: 1795830964440
+  en: only way (direct path)
+  tradition: only way
+  literal: direct path
+  sources:
+  - {src: vri-mahasati, loc: sec. Vedanā in the Practice of Satipaṭṭhāna, for: tradition}
+  - {src: dpd, loc: s.v. ekāyana, for: literal, id: 17738}
+  - {src: dpd, loc: s.v. magga 1, for: literal, id: 50495}
+  status: ok
+  note: The edition prints the English for the whole phrase; the literal part is the DPD sense direct, as the Russian line has it. The Goenka glossary (p. 110) also gives direct way, but for the word ekāyana alone.
+  facts: []
+
+glosses: []

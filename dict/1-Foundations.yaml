@@ -1,0 +1,847 @@
+# Vipassana: Pāli → English + Russian::1 Foundations: 40 cards. Source of the Anki deck; build.py reads this file.
+# Russian title: Основы
+#
+# One file per subdeck, one entry per card. The en: block is the English text, the ru: block the Russian text.
+# term, parents, children, see_also, opposites and the ids are shared by both languages and written once.
+# reading: the Pāli reading, stressed on the same vowel in en: and ru: (Latin in en:, Cyrillic in ru:).
+# translation, explanation: the text of the card; build.py makes the HTML. They stay '' in en: until they are written.
+# parents: a headword, or {section: <subdeck title>} = the root of that section; the order is the order of the tree paths.
+# opposites: a headword, or {term: ...} for an opposite that has no card (a free opposite); its text is in glosses:.
+# glosses: in en: and in ru:, only when the entry has free opposites: {free opposite term: text of the opposite}.
+# nid, cid, guid: the ids of the note and the card; keep them, Anki matches notes by them.
+# Tags are not stored: build.py derives them from the tree (subdeck, ancestors, headword).
+# Order of the entries = study order of this subdeck: a card stands after its parents, a child after its parent
+# in the order of "Includes". build.py stops if two cards have the same headword, a reference is unknown,
+# or a relation is one-sided (parents <-> children, see_also <-> see_also, opposites <-> opposites).
+# build.py numbers `due` in this order (study_order), subdecks in the order 1..9.
+
+- term: tiratana
+  en:
+    reading: tirátana
+    translation: "Triple Gem (three jewels)"
+    explanation: "Buddha, Dhamma and Saṅgha, the three in which one takes refuge (saraṇa). In the Goenka tradition this is refuge in the quality of enlightenment, not in a person or a sect."
+  ru:
+    reading: тира́тана
+    translation: три драгоценности
+    explanation: Бу́дда, Дха́мма и Са́нгха — то, в чём принимают прибежище (saraṇa). В традиции Гое́нки это прибежище в свойстве пробуждения, а не в личности или секте.
+  parents:
+  - section: Foundations
+  children:
+  - Buddha
+  - Dhamma
+  - Saṅgha
+  see_also:
+  - tisaraṇa
+  - pañcasīla
+  - saraṇa
+  - cattāri sotāpannassa aṅgāni
+  opposites: []
+  nid: 1795830964164
+  cid: 1795830964165
+  guid: 'j;YSJKx_/4'
+- term: Buddha
+  en:
+    reading: Búddha
+    translation: "Enlightened One (awakened one)"
+    explanation: "One who discovered the path to liberation unaided and points it out to others. The historical Buddha is Siddhattha Gotama, who often used the word tathāgata for himself."
+  ru:
+    reading: Бу́дда
+    translation: Пробуждённый
+    explanation: Тот, кто сам открыл путь к освобождению и указывает его другим. Исторический Бу́дда — Сиддха́ттха Го́тама, который часто называл себя Татха́гатой (tathāgata).
+  parents:
+  - tiratana
+  children: []
+  see_also:
+  - arahant
+  - Namo tassa bhagavato arahato sammā-sambuddhassa
+  - Jātaka
+  opposites: []
+  nid: 1795830964166
+  cid: 1795830964167
+  guid: 'oa-%1~Fu7r'
+- term: Dhamma
+  en:
+    reading: Dhámma
+    translation: "law of nature (teaching; truth)"
+    explanation: "The Buddha's teaching and the law it describes, how things really are. In the Goenka tradition it is the law of nature. In the plural (dhammā) the word means phenomena, objects of mind."
+  ru:
+    reading: Дха́мма
+    translation: учение; закон природы, истина
+    explanation: Учение Бу́дды и сам закон, который оно описывает, — то, как всё есть на самом деле (у Гое́нки — «закон природы»). Во мн. ч. (dhammā) — явления, объекты ума.
+  parents:
+  - tiratana
+  children:
+  - dhamma-guṇa
+  - tividho saddhammo
+  see_also:
+  - dhammadāna
+  opposites: []
+  nid: 1795830964168
+  cid: 1795830964169
+  guid: 'ltz)>=<cw|'
+- term: dhamma-guṇa
+  en:
+    reading: dhámma-gúṇa
+    translation: "qualities of Dhamma"
+    explanation: "Six qualities from the canonical formula (AN 6.10), as chanted: the Dhamma is clearly expounded (svākkhāto), to be seen for oneself (sandiṭṭhiko), giving results here and now (akāliko), an invitation to come and see (ehipassiko), leading straight to the goal (opaneyyiko) and knowable by the wise, each for oneself (paccattaṃ veditabbo viññūhi)."
+  ru:
+    reading: дха́мма-гу́на
+    translation: качества Дха́ммы
+    explanation: 'Шесть качеств из канонической формулы (AN 6.10), которую читают в традиционной декламации: Дха́мма хорошо изложена (svākkhāto), видима здесь и сейчас (sandiṭṭhiko), вневременна (akāliko), приглашает проверить (ehipassiko), ведёт к цели (opaneyyiko), постигается мудрыми лично (paccattaṃ veditabbo viññūhi).'
+  parents:
+  - Dhamma
+  children:
+  - svākkhāto
+  - sandiṭṭhiko
+  - akāliko
+  - ehipassiko
+  - opaneyyiko
+  - paccattaṃ veditabbo viññūhi
+  see_also: []
+  opposites: []
+  nid: 1795830964170
+  cid: 1795830964171
+  guid: 'MCt*PU$pau'
+- term: svākkhāto
+  en:
+    reading: svākkhā́to
+    translation: "clearly expounded (well taught)"
+    explanation: "The Dhamma was proclaimed clearly and completely by the Blessed One (bhagavatā)."
+  ru:
+    reading: сваккха́то
+    translation: хорошо изложенная
+    explanation: Дха́мма ясно и полно провозглашена Благословенным (bhagavatā).
+  parents:
+  - dhamma-guṇa
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964172
+  cid: 1795830964173
+  guid: 'h//_@D58P3'
+- term: sandiṭṭhiko
+  en:
+    reading: sandíṭṭhiko
+    translation: "to be seen for oneself (directly visible)"
+    explanation: "The Dhamma bears fruit that can be checked directly, in this very life (diṭṭheva dhamme), through personal experience."
+  ru:
+    reading: санди́ттхико
+    translation: видимая здесь и сейчас
+    explanation: Её плоды проверяются непосредственно, в этой жизни (diṭṭheva dhamme), на собственном опыте.
+  parents:
+  - dhamma-guṇa
+  children: []
+  see_also:
+  - paccattaṃ veditabbo viññūhi
+  opposites: []
+  nid: 1795830964174
+  cid: 1795830964175
+  guid: 'ibvYagDXzW'
+- term: akāliko
+  en:
+    reading: akā́liko
+    translation: "giving results here and now (timeless)"
+    explanation: "The Dhamma gives results at once, not at some later time, and holds true in every age."
+  ru:
+    reading: ака́лико
+    translation: вневременная
+    explanation: Даёт плоды сразу, а не когда-то потом; верна во все времена.
+  parents:
+  - dhamma-guṇa
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964176
+  cid: 1795830964177
+  guid: 'v.DEVij~BH'
+- term: ehipassiko
+  en:
+    reading: ehipássiko
+    translation: "come and see"
+    explanation: "The Dhamma invites testing through experience instead of acceptance on faith."
+  ru:
+    reading: эхипа́ссико
+    translation: «приди и посмотри»
+    explanation: Приглашает проверить на опыте, а не принять на веру.
+  parents:
+  - dhamma-guṇa
+  children: []
+  see_also:
+  - saddhā
+  - Kālāma Sutta
+  opposites: []
+  nid: 1795830964178
+  cid: 1795830964179
+  guid: 'HVAV{Z.2m3'
+- term: opaneyyiko
+  en:
+    reading: opanéyyiko
+    translation: "leading straight to the goal (leading onward)"
+    explanation: "The Dhamma leads onward to liberation and is worth bringing close to oneself, that is, applying in practice."
+  ru:
+    reading: опане́йико
+    translation: ведущая к цели
+    explanation: Ведёт вперёд, к освобождению; её стоит «приблизить» к себе — применить.
+  parents:
+  - dhamma-guṇa
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964180
+  cid: 1795830964181
+  guid: 'NXs@ho=q6#'
+- term: paccattaṃ veditabbo viññūhi
+  en:
+    reading: paccáttaṃ veditábbo viññū́hi
+    translation: "knowable by the wise, each for oneself"
+    explanation: "The Dhamma is to be experienced by the wise, each for oneself; the experience of another does not liberate."
+  ru:
+    reading: пачча́ттам ведита́ббо винню́хи
+    translation: постигается мудрыми лично
+    explanation: Каждый должен пережить её сам; чужой опыт не освобождает.
+  parents:
+  - dhamma-guṇa
+  children: []
+  see_also:
+  - bhāvanāmayā paññā
+  - sandiṭṭhiko
+  opposites: []
+  nid: 1795830964182
+  cid: 1795830964183
+  guid: 'bwr<Z@ah@c'
+- term: tividho saddhammo
+  en:
+    reading: tívidho saddhámmo
+    translation: "threefold true Dhamma"
+    explanation: "The three aspects of the true Dhamma: theoretical study (pariyatti), practice (paṭipatti) and penetration (paṭivedha). This is a commentary scheme. In the Goenka tradition practice is stressed, because theory alone does not lead to liberation."
+  ru:
+    reading: ти́видхо саддха́ммо
+    translation: три аспекта истинной Дха́ммы
+    explanation: 'Изучение (pariyatti), практика (paṭipatti) и постижение (paṭivedha) — схема комментариев. Гое́нка делал акцент на практике: одна теория не освобождает.'
+  parents:
+  - Dhamma
+  children:
+  - pariyatti
+  - paṭipatti
+  - paṭivedha
+  see_also:
+  - tisso paññā
+  opposites: []
+  nid: 1795830964184
+  cid: 1795830964185
+  guid: 'fGC7m6bl~`'
+- term: pariyatti
+  en:
+    reading: pariyátti
+    translation: "theoretical study (scriptural study)"
+    explanation: "Theoretical knowledge of the teaching, gained by hearing talks and reading texts."
+  ru:
+    reading: пария́тти
+    translation: изучение
+    explanation: 'Теоретическое знание учения: слушание бесед, чтение текстов.'
+  parents:
+  - tividho saddhammo
+  children: []
+  see_also:
+  - sutamayā paññā
+  - saddhammassavana
+  opposites: []
+  nid: 1795830964186
+  cid: 1795830964187
+  guid: 'f9p{@ZpeRt'
+- term: paṭipatti
+  en:
+    reading: paṭipátti
+    translation: "practice"
+    explanation: "Application of the teaching through sīla, samādhi and paññā, in meditation and in daily life. In the Goenka tradition this practice, rather than ritual worship (pūjā), is the right way to honor the Buddha."
+  ru:
+    reading: патипа́тти
+    translation: практика
+    explanation: Применение учения — sīla, samādhi, paññā — в медитации и в жизни.
+  parents:
+  - tividho saddhammo
+  children: []
+  see_also:
+  - bhāvanā
+  - dhammānudhammappaṭipatti
+  - bhāvanāmayā paññā
+  opposites: []
+  nid: 1795830964188
+  cid: 1795830964189
+  guid: 'weOOTG<&Q;'
+- term: paṭivedha
+  en:
+    reading: paṭivédha
+    translation: "penetration"
+    explanation: "Direct penetration of the truth: the realization that is the fruit of practice, reaching as far as nibbāna."
+  ru:
+    reading: пативе́дха
+    translation: постижение
+    explanation: Прямое проникновение в истину — плоды практики вплоть до nibbāna.
+  parents:
+  - tividho saddhammo
+  children: []
+  see_also:
+  - magga-ñāṇa
+  opposites: []
+  nid: 1795830964190
+  cid: 1795830964191
+  guid: 'KV59s<;X4U'
+- term: Saṅgha
+  en:
+    reading: Sáṅgha
+    translation: "community"
+    explanation: "The community of monks and nuns (bhikkhu, bhikkhunī). In the highest sense, the community of noble disciples (ariya-saṅgha), the four pairs or eight persons (cattāri purisayugāni, aṭṭha purisapuggalā): all who have reached at least the path of stream entry (sotāpatti)."
+  ru:
+    reading: Са́нгха
+    translation: община
+    explanation: 'Община монахов и монахинь (bhikkhu, bhikkhunī). В высшем смысле — община благородных учеников (ariya-saṅgha), «четыре пары, восемь личностей»: все, кто достиг хотя бы пути вхождения в поток (sotāpatti).'
+  parents:
+  - tiratana
+  children:
+  - bhikkhu
+  - bhikkhunī
+  see_also:
+  - ariya-puggala
+  - kalyāṇamitta
+  - cattāri purisayugāni
+  - aṭṭha purisapuggalā
+  opposites: []
+  nid: 1795830964192
+  cid: 1795830964193
+  guid: 'cl4qEJLK8Y'
+- term: bhikkhu
+  en:
+    reading: bhíkkhu
+    translation: "monk (lit. “beggar”)"
+    explanation: "A fully ordained monk, literally one who asks for alms. The Buddha often addresses monks as bhikkhave, for example the group of five in SN 56.11."
+  ru:
+    reading: бхи́ккху
+    translation: монах
+    explanation: Полностью посвящённый монах; букв. «просящий подаяние». Бу́дда часто обращается к монахам «bhikkhave» — например, к пятерым в SN 56.11.
+  parents:
+  - Saṅgha
+  children: []
+  see_also:
+  - bhikkhunī
+  - Vinaya-piṭaka
+  opposites: []
+  nid: 1795830964194
+  cid: 1795830964195
+  guid: 'l`oX2ca7UX'
+- term: bhikkhunī
+  en:
+    reading: bhíkkhunī
+    translation: "nun"
+    explanation: "A fully ordained nun. DN 16 lists nuns together with monks (bhikkhu), laymen (upāsaka) and laywomen (upāsikā)."
+  ru:
+    reading: бхи́ккхуни
+    translation: монахиня
+    explanation: Полностью посвящённая монахиня. В DN 16 названа вместе с монахами (bhikkhu), мирянами (upāsaka) и мирянками (upāsikā).
+  parents:
+  - Saṅgha
+  children: []
+  see_also:
+  - bhikkhu
+  - Vinaya-piṭaka
+  opposites: []
+  nid: 1795830964196
+  cid: 1795830964197
+  guid: 'IMBN849dzQ'
+- term: tisikkhā
+  en:
+    reading: tisíkkhā
+    translation: "three trainings"
+    explanation: "Morality (sīla), then concentration (samādhi), then wisdom (paññā): the framework of the whole path. The canon calls them higher morality, higher mind and higher wisdom (adhisīla, adhicitta, adhipaññā; DN 33). On a Vipassana course the same order is followed: precepts, then ānāpāna, then vipassanā."
+  ru:
+    reading: тиси́ккха
+    translation: три тренировки
+    explanation: 'Нравственность (sīla) → сосредоточение (samādhi) → мудрость (paññā): каркас всего пути. В каноне — высшая нравственность, высший ум и высшая мудрость (adhisīla, adhicitta, adhipaññā; DN 33). Курс идёт в том же порядке: предписания, затем ānāpāna, затем vipassanā.'
+  parents:
+  - section: Foundations
+  children:
+  - sīla
+  - samādhi
+  - paññā
+  see_also:
+  - ariyo aṭṭhaṅgiko maggo
+  opposites: []
+  nid: 1795830964198
+  cid: 1795830964199
+  guid: 'Kc4Xm-X^ta'
+- term: sīla
+  en:
+    reading: sī́la
+    translation: "morality (ethical conduct)"
+    explanation: "Abstaining from deeds of body and speech that injure others or oneself. Without it the mind stays agitated and concentration (samādhi) stays unsteady."
+  ru:
+    reading: си́ла
+    translation: нравственность
+    explanation: Воздержание от поступков тела и речи, вредящих другим и себе. Без неё ум неспокоен, а сосредоточение (samādhi) неустойчиво.
+  parents:
+  - tisikkhā
+  - dasa pāramiyo
+  children:
+  - sammā-vācā
+  - sammā-kammanta
+  - sammā-ājīva
+  - sikkhāpada
+  - pañcasīla
+  - aṭṭhasīla
+  see_also:
+  - kusala
+  - sīla-visuddhi
+  - ariyo tuṇhībhāvo
+  - Vinaya-piṭaka
+  - indriyasaṃvara
+  - tīṇi puññakiriyavatthūni
+  - cattāri sotāpannassa aṅgāni
+  opposites: []
+  nid: 1795830964200
+  cid: 1795830964201
+  guid: 't:DP}&Ll?Z'
+- term: sammā-vācā
+  en:
+    reading: sámmā-vā́cā
+    translation: "right speech"
+    explanation: "Abstaining from lying (musāvāda), slander (pisuṇā vācā), harsh words (pharusā vācā) and idle chatter (samphappalāpa). It belongs to the sīla group of the path (MN 44)."
+  ru:
+    reading: са́мма-ва́ча
+    translation: правильная речь
+    explanation: Отказ от лжи (musāvāda), клеветы (pisuṇā vācā), грубых слов (pharusā vācā) и пустой болтовни (samphappalāpa). Группа sīla.
+  parents:
+  - ariyo aṭṭhaṅgiko maggo
+  - sīla
+  children: []
+  see_also:
+  - ariyo tuṇhībhāvo
+  - sacca
+  opposites: []
+  nid: 1795830964202
+  cid: 1795830964203
+  guid: 'uO|7Igwu!2'
+- term: sammā-kammanta
+  en:
+    reading: sámmā-kammánta
+    translation: "right action (right conduct)"
+    explanation: "Abstaining from killing (pāṇātipāta), stealing (adinnādāna) and sexual misconduct (kāmesu micchācāra). It belongs to the sīla group of the path (MN 44)."
+  ru:
+    reading: са́мма-камма́нта
+    translation: правильное действие
+    explanation: Отказ от убийства (pāṇātipāta), воровства (adinnādāna) и сексуальных проступков (kāmesu micchācāra). Группа sīla.
+  parents:
+  - ariyo aṭṭhaṅgiko maggo
+  - sīla
+  children: []
+  see_also:
+  - pañcasīla
+  opposites: []
+  nid: 1795830964204
+  cid: 1795830964205
+  guid: 'j,(lo:M&>:'
+- term: sammā-ājīva
+  en:
+    reading: sámmā-ājī́va
+    translation: "right livelihood"
+    explanation: "Earning a living without harming others: no trade in weapons, living beings, meat, intoxicants or poisons (AN 5.177). It belongs to the sīla group of the path (MN 44)."
+  ru:
+    reading: са́мма-аджи́ва
+    translation: правильный образ жизни
+    explanation: 'Заработок без вреда другим: без торговли оружием, живыми существами, мясом, опьяняющими веществами и ядами (AN 5.177). Группа sīla.'
+  parents:
+  - ariyo aṭṭhaṅgiko maggo
+  - sīla
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964206
+  cid: 1795830964207
+  guid: 'f!<0f)g>kS'
+- term: sikkhāpada
+  en:
+    reading: sikkhā́pada
+    translation: "rule of training"
+    explanation: "A single precept, a rule of training. Khuddakapāṭha 2 lists ten such rules, each ending with the formula veramaṇisikkhāpadaṃ samādiyāmi, meaning that the speaker takes on the rule of abstaining from the act named before it. On a Vipassana course five or eight such rules are taken (pañcasīla, aṭṭhasīla)."
+  ru:
+    reading: сиккха́пада
+    translation: предписание (правило тренировки)
+    explanation: Правило тренировки. В Khuddakapāṭha 2 десять предписаний, у каждого формула «…veramaṇisikkhāpadaṃ samādiyāmi» — «беру на себя правило воздерживаться от…». На курсе берут пять или восемь (pañcasīla, aṭṭhasīla).
+  parents:
+  - sīla
+  children: []
+  see_also:
+  - pañcasīla
+  - aṭṭhasīla
+  - Vinaya-piṭaka
+  opposites: []
+  nid: 1795830964208
+  cid: 1795830964209
+  guid: 'x=y1GtPFo'
+- term: pañcasīla
+  en:
+    reading: pañcasī́la
+    translation: "five precepts"
+    explanation: "The five rules of abstention (veramaṇī), one for each act: killing (pāṇātipāta), stealing (adinnādāna), sexual misconduct (kāmesu micchācāra), lying (musāvāda) and intoxicants (surā-meraya-majja). On a Vipassana course everyone keeps the third as complete abstention from sexual activity (abrahmacariyā), as in the eight precepts."
+  ru:
+    reading: панчаси́ла
+    translation: пять предписаний
+    explanation: Воздержание (veramaṇī) от убийства (pāṇātipāta), воровства (adinnādāna), сексуальных проступков (kāmesu micchācāra), лжи (musāvāda) и опьяняющих веществ (surā-meraya-majja). На курсе третье предписание понимается как полное воздержание (abrahmacariyā).
+  parents:
+  - sīla
+  children: []
+  see_also:
+  - aṭṭhasīla
+  - sammā-kammanta
+  - tiratana
+  - sīla-visuddhi
+  - sikkhāpada
+  opposites: []
+  nid: 1795830964210
+  cid: 1795830964211
+  guid: 'yzSo,1)-Ly'
+- term: aṭṭhasīla
+  en:
+    reading: aṭṭhasī́la
+    translation: "eight precepts"
+    explanation: "The five precepts with the third as complete abstention, plus abstaining from eating after noon (vikāla-bhojana), from entertainments or adornments (nacca-gīta…, mālā-gandha…) and from high or luxurious beds (uccāsayana-mahāsayana). On a Vipassana course old students formally take all eight, new students five, as they may have a light evening meal."
+  ru:
+    reading: аттхаси́ла
+    translation: восемь предписаний
+    explanation: 'Пять предписаний (третье — полное воздержание) и ещё три: не есть после полудня (vikāla-bhojana), избегать развлечений и украшений (nacca-gīta…, mālā-gandha…) и высоких роскошных постелей (uccāsayana-mahāsayana). На курсе «старые студенты» формально принимают все восемь, новые — пять: им разрешён лёгкий вечерний приём пищи.'
+  parents:
+  - sīla
+  children: []
+  see_also:
+  - pañcasīla
+  - sikkhāpada
+  opposites: []
+  nid: 1795830964212
+  cid: 1795830964213
+  guid: 'HdFe}*2@=.'
+- term: samādhi
+  en:
+    reading: samā́dhi
+    translation: "concentration (stability of mind)"
+    explanation: "One-pointedness (ekaggatā) and steadiness of the mind on a single object. In the Goenka tradition it is developed by observing the breath (ānāpāna)."
+  ru:
+    reading: сама́дхи
+    translation: сосредоточение
+    explanation: Собранность (ekaggatā) и устойчивость ума на одном объекте. На курсе развивается наблюдением дыхания (ānāpāna).
+  parents:
+  - tisikkhā
+  - pañcindriya
+  - satta bojjhaṅgā
+  - pañcabala
+  children:
+  - sammā-vāyāma
+  - sammā-sati
+  - sammā-samādhi
+  see_also:
+  - ānāpānasati
+  - ekaggatā
+  - samatha
+  - khaṇika samādhi
+  - upacāra samādhi
+  - citta-visuddhi
+  - nimitta
+  opposites: []
+  nid: 1795830964214
+  cid: 1795830964215
+  guid: 'lI_7Z3_g&v'
+- term: sammā-vāyāma
+  en:
+    reading: sámmā-vāyā́ma
+    translation: "right effort"
+    explanation: "The four right efforts (sammappadhāna): to prevent and remove the unwholesome (akusala), and to arouse and maintain the wholesome (kusala). It belongs to the samādhi group of the path (MN 44)."
+  ru:
+    reading: са́мма-вая́ма
+    translation: правильное усилие
+    explanation: 'Четыре усилия (sammappadhāna): не допускать и устранять неблагое (akusala), порождать и поддерживать благое (kusala). Группа samādhi.'
+  parents:
+  - ariyo aṭṭhaṅgiko maggo
+  - samādhi
+  children: []
+  see_also:
+  - viriya
+  - ātāpī
+  - sammappadhāna
+  opposites: []
+  nid: 1795830964216
+  cid: 1795830964217
+  guid: 'r9NH%qwZb_'
+- term: sammā-sati
+  en:
+    reading: sámmā-sáti
+    translation: "right awareness (right mindfulness)"
+    explanation: "Awareness of the body (kāya), of sensations (vedanā), of the mind (citta) and of mental contents (dhammā) as they are: the four satipaṭṭhānas. It belongs to the samādhi group of the path (MN 44)."
+  ru:
+    reading: са́мма-са́ти
+    translation: правильная осознанность
+    explanation: Осознавание тела (kāya), ощущений (vedanā), ума (citta) и дха́мм (dhammā) такими, как они есть, — четыре satipaṭṭhāna. Группа samādhi.
+  parents:
+  - ariyo aṭṭhaṅgiko maggo
+  - samādhi
+  children: []
+  see_also:
+  - sati
+  - satipaṭṭhāna
+  opposites: []
+  nid: 1795830964218
+  cid: 1795830964219
+  guid: 's4TaCk&z5E'
+- term: sammā-samādhi
+  en:
+    reading: sámmā-samā́dhi
+    translation: "right concentration"
+    explanation: "In the suttas it is the four jhānas; in the Goenka tradition it is concentration on the reality of the moment, without words or images, free of craving (rāga) and aversion (dosa). It belongs to the samādhi group of the path (MN 44)."
+  ru:
+    reading: са́мма-сама́дхи
+    translation: правильное сосредоточение
+    explanation: В су́ттах — четыре jhāna. У Гое́нки — сосредоточение на реальности момента, без слов и образов, без влечения (rāga) и отвращения (dosa). Группа samādhi.
+  parents:
+  - ariyo aṭṭhaṅgiko maggo
+  - samādhi
+  children: []
+  see_also:
+  - jhāna
+  - ekaggatā
+  opposites: []
+  nid: 1795830964220
+  cid: 1795830964221
+  guid: 'Il;Y`+u*N{'
+- term: paññā
+  en:
+    reading: páññā
+    translation: "wisdom"
+    explanation: "Understanding of reality through direct experience: impermanence (anicca), suffering (dukkha) and non-self (anattā). In the Goenka tradition it is developed by the practice of Vipassana. Wisdom from hearing and reflection (see tisso paññā) is only a step toward it."
+  ru:
+    reading: па́ння
+    translation: мудрость, понимание
+    explanation: 'Понимание реальности на собственном опыте: непостоянство (anicca), страдание (dukkha), безличность (anattā). Развивается в випа́ссане.'
+  parents:
+  - tisikkhā
+  - pañcindriya
+  - pañcabala
+  - dasa pāramiyo
+  children:
+  - sammā-diṭṭhi
+  - sammā-saṅkappa
+  - tisso paññā
+  see_also:
+  - vipassanā
+  - tilakkhaṇa
+  - amoha
+  - dhamma-vicaya
+  opposites:
+  - moha
+  nid: 1795830964222
+  cid: 1795830964223
+  guid: 'H2KAB_[Ijr'
+- term: sammā-diṭṭhi
+  en:
+    reading: sámmā-díṭṭhi
+    translation: "right understanding (right view)"
+    explanation: "Understanding the four noble truths (ariyasacca) and kamma, the principle of cause and effect. It belongs to the paññā group of the path (MN 44)."
+    glosses:
+      micchā-diṭṭhi: "wrong view"
+  ru:
+    reading: са́мма-ди́ттхи
+    translation: правильное воззрение
+    explanation: Понимание четырёх благородных истин (ariyasacca) и закона причины и следствия (kamma). Группа paññā.
+    glosses:
+      micchā-diṭṭhi: ложное воззрение
+  parents:
+  - ariyo aṭṭhaṅgiko maggo
+  - paññā
+  children: []
+  see_also:
+  - cattāri ariyasaccāni
+  - kamma
+  - diṭṭhi
+  opposites:
+  - term: micchā-diṭṭhi
+  nid: 1795830964224
+  cid: 1795830964225
+  guid: 'M;@|5*P`h<'
+- term: sammā-saṅkappa
+  en:
+    reading: sámmā-saṅkáppa
+    translation: "right thought (right intention)"
+    explanation: "Intentions of renunciation (nekkhamma), good will (abyāpāda) and harmlessness (avihiṃsā). It belongs to the paññā group of the path (MN 44)."
+  ru:
+    reading: са́мма-санка́ппа
+    translation: правильное намерение
+    explanation: Намерения отречения (nekkhamma), доброжелательности (abyāpāda) и ненасилия (avihiṃsā). Группа paññā.
+  parents:
+  - ariyo aṭṭhaṅgiko maggo
+  - paññā
+  children: []
+  see_also:
+  - nekkhamma
+  - mettā
+  - karuṇā
+  opposites: []
+  nid: 1795830964226
+  cid: 1795830964227
+  guid: 'jO{i?e)3uJ'
+- term: tisso paññā
+  en:
+    reading: tísso páññā
+    translation: "three kinds of wisdom"
+    explanation: "Received wisdom, from hearing (sutamayā); intellectual wisdom, from reflection (cintāmayā); and experiential wisdom, from personal experience (bhāvanāmayā). In DN 33 the order is cintāmayā, sutamayā, bhāvanāmayā. In the Goenka tradition only the third liberates."
+  ru:
+    reading: ти́ссо па́ння
+    translation: три вида мудрости
+    explanation: 'Мудрость услышанного (sutamayā), размышления (cintāmayā) и собственного опыта (bhāvanāmayā); в DN 33 порядок иной: cintāmayā, sutamayā, bhāvanāmayā. У Гое́нки акцент: освобождает только третья.'
+  parents:
+  - paññā
+  children:
+  - sutamayā paññā
+  - cintāmayā paññā
+  - bhāvanāmayā paññā
+  see_also:
+  - tividho saddhammo
+  opposites: []
+  nid: 1795830964228
+  cid: 1795830964229
+  guid: 'jUHbEQGvT}'
+- term: sutamayā paññā
+  en:
+    reading: sutámayā páññā
+    translation: "received wisdom (lit. “wisdom made of hearing”)"
+    explanation: "Knowledge received from others by hearing (suta), through talks and books. It can inspire and show the direction, but it remains borrowed."
+  ru:
+    reading: сута́мая па́ння
+    translation: мудрость услышанного
+    explanation: Знание, полученное от других (suta — «услышанное»), — из бесед и книг. Вдохновляет, но остаётся заимствованным.
+  parents:
+  - tisso paññā
+  children: []
+  see_also:
+  - pariyatti
+  - saddhammassavana
+  opposites: []
+  nid: 1795830964230
+  cid: 1795830964231
+  guid: 'yXV0FUQ<x-'
+- term: cintāmayā paññā
+  en:
+    reading: cintā́mayā páññā
+    translation: "intellectual wisdom (lit. “wisdom made of thought”)"
+    explanation: "Understanding gained by reflection (cintā): thinking a matter over and testing it with logic. In the Goenka tradition it is useful but risky when taken as the goal."
+  ru:
+    reading: чинта́мая па́ння
+    translation: мудрость размышления
+    explanation: 'Интеллектуальное понимание (cintā — «размышление»): обдумать, проверить логикой.'
+  parents:
+  - tisso paññā
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964232
+  cid: 1795830964233
+  guid: 'I|h;$cgm4P'
+- term: bhāvanāmayā paññā
+  en:
+    reading: bhāvanā́mayā páññā
+    translation: "experiential wisdom (lit. “wisdom made of development”)"
+    explanation: "Understanding born of personal practice (bhāvanā), the direct experience of impermanence (anicca). In the Goenka tradition only this kind liberates."
+  ru:
+    reading: бхавана́мая па́ння
+    translation: мудрость опыта (букв. «мудрость развития»)
+    explanation: 'Понимание, рождённое собственной практикой (bhāvanā), — прямое переживание непостоянства (anicca). У Гое́нки акцент: только она освобождает.'
+  parents:
+  - tisso paññā
+  children: []
+  see_also:
+  - vipassanā
+  - paṭipatti
+  - paccattaṃ veditabbo viññūhi
+  - bhāvanā
+  opposites: []
+  nid: 1795830964234
+  cid: 1795830964235
+  guid: 'r:E7bTz{Kb'
+- term: majjhimā paṭipadā
+  en:
+    reading: májjhimā paṭípadā
+    translation: "middle path (middle way)"
+    explanation: "The path between indulgence in sensual pleasure (kāmasukhallikānuyoga) and self-torment (attakilamathānuyoga), taught in the first sermon (SN 56.11). It is the Noble Eightfold Path itself."
+  ru:
+    reading: ма́джхима пати́пада
+    translation: срединный путь
+    explanation: Путь между потаканием чувственным удовольствиям (kāmasukhallikānuyoga) и самоистязанием (attakilamathānuyoga), провозглашённый в первой проповеди (SN 56.11); это и есть восьмеричный путь.
+  parents:
+  - section: Foundations
+  children: []
+  see_also:
+  - ariyo aṭṭhaṅgiko maggo
+  - cattāri ariyasaccāni
+  - Dhammacakkappavattana Sutta
+  opposites: []
+  nid: 1795830964236
+  cid: 1795830964237
+  guid: 'JMo/x~jmEc'
+- term: kusala
+  en:
+    reading: kúsala
+    translation: "wholesome (skillful)"
+    explanation: "States and actions rooted in the absence of greed (alobha), the absence of hatred (adosa) and the absence of delusion (amoha); they lead to happiness and liberation. Each wholesome moment has two or three of these roots, amoha only in states with knowledge."
+  ru:
+    reading: ку́сала
+    translation: благое, умелое
+    explanation: Состояния и поступки, укоренённые в нежадности (alobha), неотвращении (adosa) и незаблуждении (amoha); ведут к счастью и освобождению. В каждый благой момент действуют два или три из этих корней, незаблуждение — только в состояниях со знанием.
+  parents:
+  - section: Foundations
+  children: []
+  see_also:
+  - kusala-mūla
+  - sīla
+  opposites:
+  - akusala
+  nid: 1795830964238
+  cid: 1795830964239
+  guid: 'IqTECf:kxu'
+- term: akusala
+  en:
+    reading: akúsala
+    translation: "unwholesome (unskillful)"
+    explanation: "States and actions rooted in greed (lobha), in hatred (dosa) and in delusion (moha); they lead to suffering. Each unwholesome moment has only one or two of these roots."
+  ru:
+    reading: аку́сала
+    translation: неблагое, неумелое
+    explanation: Состояния и поступки, укоренённые в жадности (lobha), ненависти (dosa) и заблуждении (moha); ведут к страданию. В каждый неблагой момент действуют только один или два из этих корней.
+  parents:
+  - section: Foundations
+  children: []
+  see_also:
+  - akusala-mūla
+  - kilesa
+  - Kālāma Sutta
+  - ahirika
+  - anottappa
+  opposites:
+  - kusala
+  nid: 1795830964240
+  cid: 1795830964241
+  guid: 'mx?RzT)oem'
+- term: saraṇa
+  en:
+    reading: sáraṇa
+    translation: "refuge"
+    explanation: "Protection and support. According to Dhp 190–192, whoever has gone for refuge to Buddha, Dhamma and Saṅgha sees with wisdom the four noble truths, and that refuge frees one from all suffering."
+  ru:
+    reading: са́рана
+    translation: прибежище
+    explanation: Защита, опора. По Dhp 190–192, тот, кто принял прибежище в Бу́дде, Дха́мме и Са́нгхе, видит мудростью четыре благородные истины; такое прибежище освобождает от всякого страдания.
+  parents:
+  - section: Foundations
+  children: []
+  see_also:
+  - tisaraṇa
+  - tiratana
+  - cattāri ariyasaccāni
+  opposites: []
+  nid: 1795830964242
+  cid: 1795830964243
+  guid: 'g>E4H4(<~g'

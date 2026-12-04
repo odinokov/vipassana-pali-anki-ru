@@ -1,0 +1,785 @@
+# Vipassana: Pāli → English + Russian::6 Wholesome qualities: 36 cards. Source of the Anki deck; build.py reads this file.
+# Russian title: Благие качества
+#
+# One file per subdeck, one entry per card. The en: block is the English text, the ru: block the Russian text.
+# term, parents, children, see_also, opposites and the ids are shared by both languages and written once.
+# reading: the Pāli reading, stressed on the same vowel in en: and ru: (Latin in en:, Cyrillic in ru:).
+# translation, explanation: the text of the card; build.py makes the HTML. They stay '' in en: until they are written.
+# parents: a headword, or {section: <subdeck title>} = the root of that section; the order is the order of the tree paths.
+# opposites: a headword, or {term: ...} for an opposite that has no card (a free opposite); its text is in glosses:.
+# glosses: in en: and in ru:, only when the entry has free opposites: {free opposite term: text of the opposite}.
+# nid, cid, guid: the ids of the note and the card; keep them, Anki matches notes by them.
+# Tags are not stored: build.py derives them from the tree (subdeck, ancestors, headword).
+# Order of the entries = study order of this subdeck: a card stands after its parents, a child after its parent
+# in the order of "Includes". build.py stops if two cards have the same headword, a reference is unknown,
+# or a relation is one-sided (parents <-> children, see_also <-> see_also, opposites <-> opposites).
+# build.py numbers `due` in this order (study_order), subdecks in the order 1..9.
+
+- term: kusala-mūla
+  en:
+    reading: kúsala-mū́la
+    translation: "wholesome roots"
+    explanation: "The absence of greed (alobha), the absence of hatred (adosa) and the absence of delusion (amoha) are the three roots of all wholesome (kusala) states and actions. They show themselves as generosity (dāna), as selfless love and good will (mettā) and as wisdom (paññā). A wholesome moment has two or three roots, amoha only in states with knowledge."
+  ru:
+    reading: ку́сала-му́ла
+    translation: три корня благого
+    explanation: Нежадность (alobha), неотвращение (adosa) и незаблуждение (amoha) — корни всех благих (kusala) состояний и поступков. Проявляются как щедрость (dāna), доброжелательность (mettā) и мудрость (paññā). В каждый благой момент действуют два или три корня, незаблуждение — только в состояниях со знанием.
+  parents:
+  - section: Wholesome qualities
+  children:
+  - alobha
+  - adosa
+  - amoha
+  see_also:
+  - kusala
+  - dāna
+  opposites:
+  - akusala-mūla
+  nid: 1795830964500
+  cid: 1795830964501
+  guid: 'JeJkm;Q]fC'
+- term: alobha
+  en:
+    reading: alóbha
+    translation: "absence of greed"
+    explanation: "It is the first wholesome root: the absence of greed (lobha); it shows itself as generosity (dāna) and as renunciation (nekkhamma)."
+  ru:
+    reading: ало́бха
+    translation: нежадность
+    explanation: Отсутствие жадности (lobha); проявляется как щедрость (dāna) и отречение (nekkhamma). Первый корень благого.
+  parents:
+  - kusala-mūla
+  children: []
+  see_also:
+  - dāna
+  - nekkhamma
+  opposites:
+  - lobha
+  nid: 1795830964502
+  cid: 1795830964503
+  guid: 'kvH6_v7n]<'
+- term: adosa
+  en:
+    reading: adósa
+    translation: "absence of hatred"
+    explanation: "It is the second wholesome root: the absence of hatred (dosa); it shows itself as selfless love and good will (mettā) and as patience (khanti)."
+  ru:
+    reading: адо́са
+    translation: неотвращение
+    explanation: Отсутствие ненависти (dosa); проявляется как доброжелательность (mettā) и терпение (khanti). Второй корень благого.
+  parents:
+  - kusala-mūla
+  children: []
+  see_also:
+  - mettā
+  - khanti
+  opposites:
+  - dosa
+  nid: 1795830964504
+  cid: 1795830964505
+  guid: 'j-souPj}Ao'
+- term: amoha
+  en:
+    reading: amóha
+    translation: "absence of delusion"
+    explanation: "It is the third wholesome root: clear seeing of the nature of phenomena, essentially the same as wisdom (paññā)."
+  ru:
+    reading: амо́ха
+    translation: незаблуждение
+    explanation: Ясное видение природы явлений; по сути то же, что мудрость (paññā). Третий корень благого.
+  parents:
+  - kusala-mūla
+  children: []
+  see_also:
+  - paññā
+  opposites:
+  - moha
+  nid: 1795830964506
+  cid: 1795830964507
+  guid: 'Jm%>rDODSM'
+- term: dasa pāramiyo
+  en:
+    reading: dása pārámiyo
+    translation: "ten good mental qualities (ten perfections)"
+    explanation: "These are qualities that one builds up on the path to liberation. The list of ten comes from late texts (Buddhavaṃsa, the Jātaka commentary) and is absent from the early suttas. On a Vipassana course, all ten can be developed."
+  ru:
+    reading: да́са пара́мийо
+    translation: десять совершенств
+    explanation: Качества, которые накапливают на пути к освобождению. Список из десяти — из поздних текстов (Buddhavaṃsa, комментарий к Jātaka), в ранних су́ттах его нет. В традиции Гое́нки медитация (bhāvanā) и служение (dhamma-sevā) на курсе развивают их все.
+  parents:
+  - section: Wholesome qualities
+  children:
+  - dāna
+  - sīla
+  - nekkhamma
+  - paññā
+  - viriya
+  - khanti
+  - sacca
+  - adhiṭṭhāna
+  - mettā
+  - upekkhā
+  see_also:
+  - Jātaka
+  - tīṇi puññakiriyavatthūni
+  opposites: []
+  nid: 1795830964508
+  cid: 1795830964509
+  guid: 'lnHqe!j@@n'
+- term: dāna
+  en:
+    reading: dā́na
+    translation: "charity; generosity (lit. “giving”)"
+    explanation: "It is the first perfection (pāramī): voluntary giving with no expectation of return. In the Goenka tradition, courses are free of charge and run on donations from people who have already completed a course."
+  ru:
+    reading: да́на
+    translation: щедрость, даяние
+    explanation: Добровольное даяние без расчёта на воздаяние; первое совершенство (pāramī). Курсы Гое́нки бесплатны и существуют на пожертвования тех, кто уже прошёл курс.
+  parents:
+  - dasa pāramiyo
+  children:
+  - dhammadāna
+  see_also:
+  - kusala-mūla
+  - dhamma-sevaka
+  - alobha
+  - tīṇi puññakiriyavatthūni
+  opposites: []
+  nid: 1795830964510
+  cid: 1795830964511
+  guid: 'BvChO^NcD3'
+- term: dhammadāna
+  en:
+    reading: dhammadā́na
+    translation: "gift of Dhamma (gift of the teaching)"
+    explanation: "It is a gift of the teaching. Of the two gifts, the gift of material things (āmisadāna) and the gift of Dhamma, the second is the better (AN 2.141); in Dhp 354, the gift of Dhamma excels every other gift."
+    glosses:
+      āmisadāna: "gift of material things"
+  ru:
+    reading: дхаммада́на
+    translation: дар Дха́ммы
+    explanation: Дар учения. Из двух даров — вещественного (āmisadāna) и дара Дха́ммы — лучший второй (AN 2.141); «дар Дха́ммы превосходит все дары» (Dhp 354).
+    glosses:
+      āmisadāna: дар вещей (материальный дар)
+  parents:
+  - dāna
+  children: []
+  see_also:
+  - Dhamma
+  - kalyāṇamitta
+  - dhamma-sevaka
+  opposites:
+  - term: āmisadāna
+  nid: 1795830964512
+  cid: 1795830964513
+  guid: 'wxTXvYpb;S'
+- term: nekkhamma
+  en:
+    reading: nekkhámma
+    translation: "renunciation (lit. “going out”)"
+    explanation: "It is the third perfection (pāramī): the giving up of sensual pleasures (kāma); on a Vipassana course, one lives almost like a monk or nun, on what others offer. In DN 22, the first mental absorption (jhāna) is entered in seclusion (viveka) from sensual pleasures."
+  ru:
+    reading: неккха́мма
+    translation: отречение
+    explanation: 'Третье совершенство (pāramī): отказ от чувственных удовольствий (kāma); на курсе — простая, почти монашеская жизнь. В описании первой jhāna (DN 22) — уединение (viveka) от чувственных удовольствий.'
+  parents:
+  - dasa pāramiyo
+  children: []
+  see_also:
+  - sammā-saṅkappa
+  - alobha
+  opposites:
+  - kāmacchanda
+  nid: 1795830964514
+  cid: 1795830964515
+  guid: 'sM*]Bkn)H!'
+- term: khanti
+  en:
+    reading: khánti
+    translation: "tolerance; patience (forbearance)"
+    explanation: "It is the sixth perfection (pāramī): patient acceptance of hardship, pain and insults without irritation."
+  ru:
+    reading: кха́нти
+    translation: терпение
+    explanation: 'Шестое совершенство (pāramī): терпеливое принятие трудностей, боли и обид без раздражения.'
+  parents:
+  - dasa pāramiyo
+  children: []
+  see_also:
+  - upekkhā
+  - adosa
+  - kammassakatā
+  opposites: []
+  nid: 1795830964516
+  cid: 1795830964517
+  guid: 'sW7Ul:C-,*'
+- term: sacca
+  en:
+    reading: sácca
+    translation: "truthfulness"
+    explanation: "It is the seventh perfection (pāramī): faithfulness to truth in speech and in practice. The word sacca also means truth in the four noble truths (cattāri ariyasaccāni)."
+  ru:
+    reading: са́чча
+    translation: истина, правдивость
+    explanation: 'Седьмое совершенство (pāramī): верность истине в речи и в практике. То же слово — «истина» в cattāri ariyasaccāni.'
+  parents:
+  - dasa pāramiyo
+  children: []
+  see_also:
+  - sammā-vācā
+  - cattāri ariyasaccāni
+  opposites: []
+  nid: 1795830964518
+  cid: 1795830964519
+  guid: 'xA31Z3HDGw'
+- term: adhiṭṭhāna
+  en:
+    reading: adhiṭṭhā́na
+    translation: "strong determination (lit. “standing above”)"
+    explanation: "It is the eighth of the ten perfections (pāramī). On a Vipassana course, after the technique of Vipassana itself is introduced on day four, the three one-hour group sittings a day are sittings of strong determination: one tries not to open the eyes, unclasp the hands or change posture."
+  ru:
+    reading: адхиттха́на
+    translation: решимость
+    explanation: 'Восьмое из десяти совершенств (pāramī). На курсе после введения самой випа́ссаны (4-й день) три часа в день — три групповых сидения по часу — отданы «сильной решимости»: стараться не открывать глаз, не размыкать рук и не менять позу.'
+  parents:
+  - dasa pāramiyo
+  children: []
+  see_also:
+  - viriya
+  opposites: []
+  nid: 1795830964520
+  cid: 1795830964521
+  guid: 'yehZ_<a6LE'
+- term: brahmavihāra
+  en:
+    reading: brahmavihā́ra
+    translation: "sublime abode (divine dwelling)"
+    explanation: "The four sublime abodes, also called divine dwellings, are selfless love and good will, compassion, sympathetic joy and equanimity (mettā, karuṇā, muditā, upekkhā). They are boundless (appamaññā) and extend to all beings."
+  ru:
+    reading: брахмавиха́ра
+    translation: божественные обители (четыре безмерных)
+    explanation: '«Божественные обители»: доброжелательность (mettā), сострадание (karuṇā), сорадование (muditā), невозмутимость (upekkhā) — без границ (appamaññā), ко всем существам.'
+  parents:
+  - section: Wholesome qualities
+  children:
+  - mettā
+  - karuṇā
+  - muditā
+  - upekkhā
+  see_also:
+  - mettā-bhāvanā
+  opposites: []
+  nid: 1795830964522
+  cid: 1795830964523
+  guid: 'n/+S2o*B+a'
+- term: mettā
+  en:
+    reading: méttā
+    translation: "selfless love and good will"
+    explanation: "It is the selfless wish for all beings to be happy; it is also the first of the sublime abodes (brahmavihāra) and the ninth perfection (pāramī)."
+  ru:
+    reading: ме́тта
+    translation: доброжелательность
+    explanation: Бескорыстное желание счастья всем существам. Первая из безмерных (brahmavihāra) и девятое совершенство (pāramī).
+  parents:
+  - brahmavihāra
+  - dasa pāramiyo
+  children: []
+  see_also:
+  - mettā-bhāvanā
+  - Sabbe sattā bhavantu sukhitattā
+  - sammā-saṅkappa
+  - adosa
+  - Bhavatu sabba maṅgalaṃ
+  - dhamma-sevaka
+  opposites:
+  - dosa
+  - byāpāda
+  nid: 1795830964524
+  cid: 1795830964525
+  guid: 'K{HBxpHr+z'
+- term: karuṇā
+  en:
+    reading: káruṇā
+    translation: "compassion"
+    explanation: "It is the wish that beings become free from suffering (dukkha)."
+  ru:
+    reading: ка́руна
+    translation: сострадание
+    explanation: Желание, чтобы существа освободились от страдания (dukkha).
+  parents:
+  - brahmavihāra
+  children: []
+  see_also:
+  - sammā-saṅkappa
+  opposites: []
+  nid: 1795830964526
+  cid: 1795830964527
+  guid: 'P_~t!Uk)=9'
+- term: muditā
+  en:
+    reading: múditā
+    translation: "sympathetic joy (gladness at others' good fortune)"
+    explanation: "It is joy at the happiness and successes of others. According to the Visuddhimagga, ch. 9, its function is the absence of envy (issā) and its manifestation is the removal of discontent (arati)."
+    glosses:
+      issā: "envy"
+  ru:
+    reading: му́дита
+    translation: сорадование
+    explanation: Радость за счастье и успехи других. По Visuddhimagga (гл. 9) её функция — отсутствие зависти (issā), а проявление — устранение недовольства (arati).
+    glosses:
+      issā: зависть
+  parents:
+  - brahmavihāra
+  children: []
+  see_also:
+  - sādhu
+  opposites:
+  - term: issā
+  nid: 1795830964528
+  cid: 1795830964529
+  guid: 'riAW(nB,0>'
+- term: bodhipakkhiyā dhammā
+  en:
+    reading: bodhipákkhiyā dhámmā
+    translation: "factors leading to enlightenment (lit. “on the side of awakening”)"
+    explanation: "Before his passing the Buddha urged that seven groups be learned and developed (DN 16): four establishings of awareness, four right efforts, four roads to power, five faculties, five strengths, seven factors of enlightenment and the Noble Eightfold Path. The name is in the suttas (SN 48.51); the count of 37 was fixed in late texts (Visuddhimagga)."
+  ru:
+    reading: бодхипа́ккхия дха́мма
+    translation: 37 качеств, ведущих к пробуждению
+    explanation: 'Семь групп (4+4+4+5+5+7+8 = 37), которые Бу́дда перед уходом призвал усвоить и развивать (DN 16): основы осознанности (satipaṭṭhāna), правильные усилия (sammappadhāna), основы могущества (iddhipāda), способности (indriya), силы (bala), факторы пробуждения (bojjhaṅga) и благородный восьмеричный путь (magga). Название есть уже в су́ттах (SN 48.51), а счёт «37» закрепился в поздних текстах (Visuddhimagga).'
+  parents:
+  - section: Wholesome qualities
+  children:
+  - satipaṭṭhāna
+  - sammappadhāna
+  - iddhipāda
+  - pañcindriya
+  - pañcabala
+  - satta bojjhaṅgā
+  - ariyo aṭṭhaṅgiko maggo
+  see_also: []
+  opposites: []
+  nid: 1795830964530
+  cid: 1795830964531
+  guid: 'iy.-n!g{.0'
+- term: sammappadhāna
+  en:
+    reading: sammappadhā́na
+    translation: "four right efforts (proper striving)"
+    explanation: "They are the efforts of restraint, of abandoning, of development and of preservation, each with a concrete way in AN 4.14; they are the same as right effort (sammā-vāyāma). In general they mean not letting the unarisen unwholesome (akusala) arise, abandoning the arisen, arousing the unarisen wholesome (kusala) and maintaining the arisen (SN 45.8)."
+  ru:
+    reading: саммаппадха́на
+    translation: четыре правильных усилия
+    explanation: 'Усилия сдерживать, отбрасывать, развивать и сохранять, у каждого в AN 4.14 свой конкретный способ; они — то же, что правильное усилие (sammā-vāyāma). В целом: не давать возникнуть неблагому (akusala), отбрасывать возникшее, порождать ещё не возникшее благое (kusala) и поддерживать возникшее (SN 45.8).'
+  parents:
+  - bodhipakkhiyā dhammā
+  children:
+  - saṃvarappadhāna
+  - pahānappadhāna
+  - bhāvanāppadhāna
+  - anurakkhaṇāppadhāna
+  see_also:
+  - sammā-vāyāma
+  - viriya
+  opposites: []
+  nid: 1795830964532
+  cid: 1795830964533
+  guid: 'u*Cq9Q)5B-'
+- term: saṃvarappadhāna
+  en:
+    reading: saṃvarappadhā́na
+    translation: "effort of restraint"
+    explanation: "It means not letting the unwholesome (akusala) arise, above all by guarding the six sense doors (indriyasaṃvara)."
+  ru:
+    reading: самвараппадха́на
+    translation: усилие сдерживания
+    explanation: Не давать возникнуть неблагому (akusala) — прежде всего охраняя врата чувств (indriyasaṃvara).
+  parents:
+  - sammappadhāna
+  children:
+  - indriyasaṃvara
+  see_also: []
+  opposites: []
+  nid: 1795830964534
+  cid: 1795830964535
+  guid: 'vF<U9^TX@A'
+- term: indriyasaṃvara
+  en:
+    reading: indriyasáṃvara
+    translation: "guarding the six sense doors (sense restraint)"
+    explanation: "It is restraint of the senses: on seeing a form with the eye, and likewise with the other senses, one does not grasp at the sign (nimitta) or the details (anubyañjana). AN 4.14 teaches it as the effort of restraint (saṃvarappadhāna); it is also taught in MN 27 and DN 2."
+  ru:
+    reading: индрияса́мвара
+    translation: обуздание чувств (охрана врат чувств)
+    explanation: 'Сдерживание чувств: увидев форму глазом (так же и другими чувствами), не хвататься за знак (nimitta) и подробности (anubyañjana). AN 4.14 (saṃvarappadhāna), MN 27, DN 2.'
+  parents:
+  - saṃvarappadhāna
+  children: []
+  see_also:
+  - nimitta
+  - saḷāyatana
+  - sīla
+  opposites: []
+  nid: 1795830964536
+  cid: 1795830964537
+  guid: 'cxZ5RMeGkI'
+- term: pahānappadhāna
+  en:
+    reading: pahānappadhā́na
+    translation: "effort of abandoning"
+    explanation: "It means not tolerating the unwholesome (akusala) that has already arisen, but abandoning it: sensual, malicious and harmful thoughts."
+  ru:
+    reading: паханаппадха́на
+    translation: усилие отбрасывания
+    explanation: Не терпеть и отбрасывать уже возникшее неблагое (akusala) — чувственные, злобные и вредоносные мысли.
+  parents:
+  - sammappadhāna
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964538
+  cid: 1795830964539
+  guid: 'mR6PZy.(;j'
+- term: bhāvanāppadhāna
+  en:
+    reading: bhāvanāppadhā́na
+    translation: "effort of development"
+    explanation: "It means developing the wholesome (kusala) that has not yet arisen, above all the factors of enlightenment (bojjhaṅga)."
+  ru:
+    reading: бхаванаппадха́на
+    translation: усилие развития
+    explanation: Развивать ещё не возникшее благое (kusala) — прежде всего факторы пробуждения (bojjhaṅga).
+  parents:
+  - sammappadhāna
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964540
+  cid: 1795830964541
+  guid: 'NRQfn!o;zj'
+- term: anurakkhaṇāppadhāna
+  en:
+    reading: anurakkhaṇāppadhā́na
+    translation: "effort of preservation"
+    explanation: "It means protecting and strengthening the wholesome (kusala) that has already arisen, for example the sign of concentration (samādhi-nimitta)."
+  ru:
+    reading: анураккханаппадха́на
+    translation: усилие сохранения
+    explanation: Беречь и укреплять уже возникшее благое (kusala) — например, «знак» сосредоточения (samādhi-nimitta).
+  parents:
+  - sammappadhāna
+  children: []
+  see_also:
+  - nimitta
+  opposites: []
+  nid: 1795830964542
+  cid: 1795830964543
+  guid: 'Jo^,^+Ly0['
+- term: iddhipāda
+  en:
+    reading: iddhipā́da
+    translation: "road to power (basis of success)"
+    explanation: "Success in practice rests on four qualities: desire to act (chanda), effort (viriya), mind (citta) and investigation (vīmaṃsā). Each basis is concentration (samādhi) rooted in its quality, together with active effort (SN 51.13)."
+  ru:
+    reading: иддхипа́да
+    translation: четыре основы могущества (успеха)
+    explanation: 'Качества, на которые опирается успех в практике: стремление (chanda), усилие (viriya), ум (citta) и исследование (vīmaṃsā). Каждая основа — сосредоточение (samādhi), укоренённое в своём качестве, вместе с деятельным усилием (SN 51.13).'
+  parents:
+  - bodhipakkhiyā dhammā
+  children:
+  - chanda
+  - viriya
+  - citta
+  - vīmaṃsā
+  see_also: []
+  opposites: []
+  nid: 1795830964544
+  cid: 1795830964545
+  guid: 'oXVaW5zhwJ'
+- term: chanda
+  en:
+    reading: chánda
+    translation: "desire to act; wish; impulse"
+    explanation: "As the first road to power, chanda is a wholesome wish to reach a goal, not to be confused with sense desire (kāmacchanda)."
+  ru:
+    reading: чха́нда
+    translation: стремление, желание действовать
+    explanation: Как первая основа могущества, chanda — благое желание достичь цели; не путать с чувственным желанием (kāmacchanda).
+  parents:
+  - iddhipāda
+  children: []
+  see_also:
+  - kāmacchanda
+  opposites: []
+  nid: 1795830964546
+  cid: 1795830964547
+  guid: 'uQ3@~GB~-c'
+- term: vīmaṃsā
+  en:
+    reading: vīmáṃsā
+    translation: "investigation; discernment"
+    explanation: "It is inquiring investigation and testing in experience; it is the fourth road to power and close to investigation of Dhamma (dhamma-vicaya)."
+  ru:
+    reading: вима́мса
+    translation: исследование
+    explanation: Пытливое исследование и проверка на опыте; четвёртая основа могущества. Близко к исследованию дха́мм (dhamma-vicaya).
+  parents:
+  - iddhipāda
+  children: []
+  see_also:
+  - dhamma-vicaya
+  opposites: []
+  nid: 1795830964548
+  cid: 1795830964549
+  guid: 'BDt9:bNia|'
+- term: pañcindriya
+  en:
+    reading: pañcíndriya
+    translation: "five faculties"
+    explanation: "The faculties are balanced in pairs: faith (saddhā) by wisdom (paññā) and effort (viriya) by concentration (samādhi); awareness (sati) is always needed (Visuddhimagga, ch. 4)."
+  ru:
+    reading: панчи́ндрия
+    translation: пять способностей
+    explanation: 'Способности уравновешивают попарно: веру (saddhā) — мудростью (paññā), усилие (viriya) — сосредоточением (samādhi); осознанность (sati) нужна всегда (Visuddhimagga, гл. 4).'
+  parents:
+  - bodhipakkhiyā dhammā
+  children:
+  - saddhā
+  - viriya
+  - sati
+  - samādhi
+  - paññā
+  see_also:
+  - pañcabala
+  opposites: []
+  nid: 1795830964550
+  cid: 1795830964551
+  guid: 'eC2p]>au[0'
+- term: pañcabala
+  en:
+    reading: pañcábala
+    translation: "five strengths (five powers)"
+    explanation: "They are the same five qualities as the faculties (indriya); SN 48.43 likens them to two streams of one river. The commentaries see two aspects, not two stages: as faculties they govern their field; as strengths they are unshaken by lack of faith (assaddhiya), laziness (kosajja), heedlessness (pamāda), agitation (uddhacca) and ignorance (avijjā)."
+  ru:
+    reading: панча́бала
+    translation: пять сил
+    explanation: 'Те же пять качеств, что и способности (indriya): в SN 48.43 их сравнивают с двумя рукавами одной реки. По комментариям, это два аспекта, а не две ступени: как способности они управляют своей областью, как силы — не колеблются противоположностями (вера — неверием (assaddhiya), усилие — ленью (kosajja), осознанность — небрежностью (pamāda), сосредоточение — беспокойством (uddhacca), мудрость — неведением (avijjā)).'
+  parents:
+  - bodhipakkhiyā dhammā
+  children:
+  - saddhā
+  - viriya
+  - sati
+  - samādhi
+  - paññā
+  see_also:
+  - pañcindriya
+  opposites: []
+  nid: 1795830964552
+  cid: 1795830964553
+  guid: 'ybx^>642@3'
+- term: saddhā
+  en:
+    reading: sáddhā
+    translation: "faith (trust; confidence)"
+    explanation: "It is trust based on understanding and experience, not blind faith. Wisdom (paññā) balances it."
+    glosses:
+      assaddhiya: "lack of faith"
+  ru:
+    reading: са́ддха
+    translation: вера, доверие
+    explanation: Доверие, основанное на понимании и опыте, а не слепая вера. Уравновешивается мудростью (paññā).
+    glosses:
+      assaddhiya: неверие
+  parents:
+  - pañcindriya
+  - pañcabala
+  children: []
+  see_also:
+  - ehipassiko
+  opposites:
+  - term: assaddhiya
+  - vicikicchā
+  nid: 1795830964554
+  cid: 1795830964555
+  guid: 'guag3CPvZ1'
+- term: satta bojjhaṅgā
+  en:
+    reading: sátta bojjháṅgā
+    translation: "seven factors of enlightenment (seven parts of awakening)"
+    explanation: "They are qualities that ripen on the way to awakening (bodhi) and help one to attain it; the five hindrances (nīvaraṇa), by contrast, obstruct mental development."
+  ru:
+    reading: са́тта боджха́нга
+    translation: семь факторов пробуждения
+    explanation: Качества, созревающие на пути к пробуждению (bodhi) и помогающие его достичь; пять препятствий (nīvaraṇa), напротив, мешают развитию ума.
+  parents:
+  - bodhipakkhiyā dhammā
+  children:
+  - sati
+  - dhamma-vicaya
+  - viriya
+  - pīti
+  - passaddhi
+  - samādhi
+  - upekkhā
+  see_also:
+  - nīvaraṇa
+  - dhammānupassanā
+  - yoniso manasikāra
+  opposites: []
+  nid: 1795830964556
+  cid: 1795830964557
+  guid: 'gu[=%rhlBU'
+- term: sati
+  en:
+    reading: sáti
+    translation: "awareness"
+    explanation: "The word literally means recollection: it is the presence of the mind in what is happening now. In practice it is inseparable from clear comprehension (sampajañña). In the refrain of MN 10 and DN 22, awareness is kept up only as far as knowing and recollecting require (ñāṇamattāya paṭissatimattāya)."
+  ru:
+    reading: са́ти
+    translation: осознанность
+    explanation: 'Букв. «памятование»: присутствие ума при том, что происходит сейчас. В практике неотделима от ясного понимания (sampajañña).'
+  parents:
+  - pañcindriya
+  - satta bojjhaṅgā
+  - pañcabala
+  children: []
+  see_also:
+  - sammā-sati
+  - satipaṭṭhāna
+  - sampajañña
+  - manasikāra
+  - ātāpī
+  - iriyāpatha
+  - kāyagatāsati
+  opposites: []
+  nid: 1795830964558
+  cid: 1795830964559
+  guid: 'o:(TB8*Bku'
+- term: dhamma-vicaya
+  en:
+    reading: dhámma-vícaya
+    translation: "investigation of Dhamma (examining phenomena)"
+    explanation: "It is discerning phenomena and their nature: wholesome (kusala) or unwholesome (akusala), impermanent (anicca); it is the second factor of enlightenment."
+  ru:
+    reading: дха́мма-ви́чая
+    translation: исследование дха́мм
+    explanation: 'Различение явлений и их природы: благое (kusala) или неблагое (akusala), непостоянное (anicca). Второй фактор пробуждения.'
+  parents:
+  - satta bojjhaṅgā
+  children: []
+  see_also:
+  - paññā
+  - yoniso manasikāra
+  - vīmaṃsā
+  opposites: []
+  nid: 1795830964560
+  cid: 1795830964561
+  guid: '8x}.:}dk2'
+- term: viriya
+  en:
+    reading: víriya
+    translation: "effort (energy; vigor)"
+    explanation: "It is courageous, persistent effort in practice. Concentration (samādhi) balances it."
+  ru:
+    reading: ви́рия
+    translation: усилие, энергия
+    explanation: Мужественное, настойчивое усилие в практике. Уравновешивается сосредоточением (samādhi).
+  parents:
+  - pañcindriya
+  - satta bojjhaṅgā
+  - pañcabala
+  - iddhipāda
+  - dasa pāramiyo
+  children: []
+  see_also:
+  - sammā-vāyāma
+  - ātāpī
+  - adhiṭṭhāna
+  - sammappadhāna
+  opposites:
+  - thīna-middha
+  nid: 1795830964562
+  cid: 1795830964563
+  guid: 'z3scjk}s|:'
+- term: pīti
+  en:
+    reading: pī́ti
+    translation: "rapture; bliss (joyful delight)"
+    explanation: "It is joyful uplift, sometimes with waves and tingling in the body. It is a mental factor, distinct from sukha, the pleasant sensation; it is the fourth factor of enlightenment and a factor of mental absorption (jhāna). Like any experience, it is impermanent (anicca): nothing in it can be clung to."
+  ru:
+    reading: пи́ти
+    translation: восторг, радость
+    explanation: 'Радостное воодушевление, порой с волнами и покалыванием в теле. Ментальный фактор, отличный от sukha, приятного ощущения; четвёртый фактор пробуждения и фактор jhāna. Как и любое переживание, непостоянно (anicca): цепляться не за что.'
+  parents:
+  - satta bojjhaṅgā
+  - jhāna
+  children: []
+  see_also:
+  - sukha
+  opposites: []
+  nid: 1795830964564
+  cid: 1795830964565
+  guid: 'isr+#VV%A?'
+- term: passaddhi
+  en:
+    reading: passáddhi
+    translation: "tranquility (serenity)"
+    explanation: "It is the calm of the mental factors (kāya-passaddhi) and of the mind (citta-passaddhi), and the quieting of agitation (uddhacca); it is the fifth factor of enlightenment."
+  ru:
+    reading: пасса́ддхи
+    translation: умиротворённость
+    explanation: Спокойствие ментальных факторов (kāya-passaddhi) и ума (citta-passaddhi), утихание беспокойства (uddhacca); пятый фактор пробуждения.
+  parents:
+  - satta bojjhaṅgā
+  children: []
+  see_also: []
+  opposites:
+  - uddhacca-kukkucca
+  nid: 1795830964566
+  cid: 1795830964567
+  guid: 'IR>/*&Rr@H'
+- term: upekkhā
+  en:
+    reading: upékkhā
+    translation: "equanimity (lit. “looking on”)"
+    explanation: "It is a balanced mind that reacts with neither craving (rāga) nor aversion (dosa). In the Goenka tradition, it is the key: observing any sensation (vedanā) without reacting."
+  ru:
+    reading: упе́ккха
+    translation: невозмутимость
+    explanation: 'Ровный ум, не реагирующий ни влечением (rāga), ни отвращением (dosa). В практике Гое́нки — ключ: наблюдать любое ощущение (vedanā) без реакции.'
+  parents:
+  - satta bojjhaṅgā
+  - brahmavihāra
+  - dasa pāramiyo
+  children: []
+  see_also:
+  - vedanā
+  - saṅkhārupekkhā-ñāṇa
+  - khanti
+  opposites: []
+  nid: 1795830964568
+  cid: 1795830964569
+  guid: 'oM(~;g@vOf'
+- term: tīṇi puññakiriyavatthūni
+  en:
+    reading: tī́ṇi puññakiriyavatthū́ni
+    translation: "three bases of merit-making"
+    explanation: "They are the three bases of good deeds that bring merit (puñña): giving (dānamaya), morality (sīlamaya) and mental development (bhāvanāmaya). All three are named in AN 8.36, Itivuttaka 60 and DN 33."
+  ru:
+    reading: ти́ни пуннякирияваттху́ни
+    translation: три основания заслуги
+    explanation: 'Три основы добрых дел, приносящих заслугу (puñña): даяние (dānamaya), нравственность (sīlamaya) и развитие ума (bhāvanāmaya) — AN 8.36, Itivuttaka 60, DN 33.'
+  parents:
+  - section: Wholesome qualities
+  children: []
+  see_also:
+  - dāna
+  - sīla
+  - bhāvanā
+  - dasa pāramiyo
+  opposites: []
+  nid: 1795830964570
+  cid: 1795830964571
+  guid: 'uD)<_QLfP['

@@ -1,0 +1,516 @@
+# Sourced glossary of subdeck 6 (Wholesome qualities): one entry per card of dict/6-Wholesome-qualities.yaml.
+# It is the citation record of the English card text. It is not a build input: build.py never reads it.
+# Rules: STYLE.md. Sources: sources.yaml. Renderings are in own words; no text is copied from any source.
+# `en` is the translation line; it is composed from `tradition` and `literal`. `facts` lists each fact claim of the explanation with its source item; it is empty when the explanation makes none.
+# `options` (status choice): A and B; the top level repeats A. A source item may carry `printed_as`: the Pāli spelling the book prints, when it differs from the term (that form is accepted).
+
+section: {en: Wholesome qualities, src: names-p4, loc: §2}
+
+entries:
+- term: kusala-mūla
+  nid: 1795830964500
+  en: wholesome roots
+  tradition: null
+  literal: wholesome roots
+  sources:
+  - {src: dpd, loc: s.v. kusalamūla, for: literal, id: 22645}
+  status: ok
+  note: No local book prints the compound, so the line is own wording that follows the core word kusala and pairs with akusala-mūla.
+  facts:
+  - claim: A wholesome moment has two or three roots
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 57, for: fact, pdf: 80}
+  - claim: Amoha is present only in states with knowledge
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 57, for: fact, pdf: 80}
+  - claim: There are three wholesome roots
+    sources:
+    - {src: sc, loc: DN 33, for: fact}
+- term: alobha
+  nid: 1795830964502
+  en: absence of greed
+  tradition: null
+  literal: absence of greed
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 12, for: sense, pdf: 35}
+  - {src: vri-ledi-manuals, loc: p. 32, for: sense, pdf: 55}
+  - {src: dpd, loc: s.v. alobha, for: literal, id: 9253}
+  status: ok
+  note: 'Only the Manuals give an English word, disinterestedness, which goes to this note. The three roots now read as one set: absence of greed, hatred and delusion.'
+  facts: []
+- term: adosa
+  nid: 1795830964504
+  en: absence of hatred
+  tradition: null
+  literal: absence of hatred
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 12, for: sense, pdf: 35}
+  - {src: vri-ledi-manuals, loc: p. 56, for: sense, pdf: 79}
+  - {src: dpd, loc: s.v. adosa 1.1, for: literal, id: 2956}
+  status: ok
+  note: The Manuals print amity for the second root, which goes to this note. The Russian line says non-aversion, a close synonym of no hatred.
+  facts: []
+- term: amoha
+  nid: 1795830964506
+  en: absence of delusion
+  tradition: null
+  literal: absence of delusion
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 31, for: sense, pdf: 54}
+  - {src: vri-ledi-manuals, loc: p. 12, for: sense, pdf: 35}
+  - {src: dpd, loc: s.v. amoha 1, for: literal, id: 8603}
+  status: ok
+  note: The Manuals use intelligence in the triad, which goes to this note; elsewhere they say reason or wisdom, and wisdom is kept for paññā.
+  facts: []
+- term: dasa pāramiyo
+  nid: 1795830964508
+  en: ten good mental qualities (ten perfections)
+  tradition: ten good mental qualities
+  literal: ten perfections
+  sources:
+  - {src: goenka-ds, loc: p. 48, for: tradition, pdf: 60}
+  - {src: dpd, loc: s.v. dasa 1.1, for: literal, id: 32001}
+  - {src: dpd, loc: s.v. pāramī, for: literal, id: 45751}
+  status: ok
+  note: Goenka calls the pāramī good mental qualities that one perfects, and the book prints no shorter English for the word. DPD gives perfection for the second part and ten for the first.
+  facts:
+  - claim: all ten pāramī can be developed on a Vipassana course
+    sources:
+    - {src: goenka-ds, loc: p. 49, for: fact, pdf: 61}
+- term: dāna
+  nid: 1795830964510
+  en: charity; generosity (lit. “giving”)
+  tradition: charity; generosity
+  literal: giving
+  sources:
+  - {src: goenka-ds, loc: p. 84, for: tradition, pdf: 96}
+  - {src: dpd, loc: s.v. dāna 1.1, for: literal, id: 32253}
+  status: ok
+  note: The Discourse Summaries glossary lists both words with donation; the literal sense is giving.
+  facts:
+  - claim: courses are free and run on donations of past students
+    sources:
+    - {src: vri-ubakhin-journal, loc: p. 2, for: fact, pdf: 16}
+    - {src: vri-gotama, loc: pdf p. 56, for: fact, pdf: 56}
+- term: dhammadāna
+  nid: 1795830964512
+  en: gift of Dhamma (gift of the teaching)
+  tradition: gift of Dhamma
+  literal: gift of the teaching
+  sources:
+  - {src: goenka-ds, loc: p. 70, for: sense, pdf: 82, printed_as: Dhamma-dānaṃ}
+  - {src: goenka-ds, loc: p. 71, for: tradition, pdf: 83}
+  - {src: dpd, loc: s.v. dhammadāna, for: literal, id: 34727}
+  status: ok
+  note: The Pāli appears in a verse on one page and its English translation on the next, so both pages are cited.
+  facts: []
+- term: nekkhamma
+  nid: 1795830964514
+  en: renunciation (lit. “going out”)
+  tradition: renunciation
+  literal: going out
+  sources:
+  - {src: goenka-ds, loc: p. 49, for: tradition, pdf: 61}
+  - {src: goenka-ds, loc: p. 86, for: tradition, pdf: 98}
+  - {src: dpd, loc: s.v. nekkhamma, for: literal, id: 38708}
+  status: ok
+  note: Goenka names it as the first of the ten qualities, with the sense of leaving household life.
+  facts:
+  - claim: on a course one lives on what others give, as monks do
+    sources:
+    - {src: goenka-ds, loc: p. 49, for: fact, pdf: 61}
+  - claim: first absorption is entered secluded from sensual pleasures
+    sources:
+    - {src: sc, loc: DN 22, for: fact}
+- term: khanti
+  nid: 1795830964516
+  en: tolerance; patience (forbearance)
+  tradition: tolerance; patience
+  literal: forbearance
+  sources:
+  - {src: goenka-ds, loc: p. 49, for: tradition, pdf: 61}
+  - {src: vri-ubakhin-journal, loc: p. 236, for: tradition, pdf: 250}
+  - {src: dpd, loc: s.v. khanti 1, for: literal, id: 23420}
+  status: ok
+  note: Goenka prints tolerance; the Ubakhin journal prints patience, the word of the Russian line, so both senses are kept.
+  facts: []
+- term: sacca
+  nid: 1795830964518
+  en: truthfulness
+  tradition: truthfulness
+  literal: truth
+  in_compounds: truth
+  sources:
+  - {src: goenka-ds, loc: p. 86, for: tradition, pdf: 98}
+  - {src: vri-ubakhin-journal, loc: p. 294, for: tradition, pdf: 308}
+  - {src: hart-aol, loc: p. 149, for: sense, pdf: 154}
+  - {src: goenka-ds, loc: p. 82, for: sense, pdf: 94}
+  - {src: dpd, loc: s.v. sacca 2, for: literal, id: 57122}
+  status: ok
+  note: The pāramī card is truthfulness, as the Goenka glossary lists the ten pāramī; the compounds keep truth, the plain sense used for the four noble truths. The books give ariya sacca as Noble Truth.
+  facts: []
+- term: adhiṭṭhāna
+  nid: 1795830964520
+  en: strong determination (lit. “standing above”)
+  tradition: strong determination
+  literal: standing above
+  sources:
+  - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  - {src: vri-ubakhin-journal, loc: p. 69, for: tradition, pdf: 83}
+  - {src: goenka-ssd, loc: p. 30, for: sense, pdf: 48}
+  - {src: dpd, loc: s.v. adhiṭṭhāna 3, for: literal, id: 3208}
+  status: ok
+  note: Goenka prints strong determination in the glossary and the Ubakhin journal repeats it. The literal image is standing firmly on a resolve.
+  facts:
+  - claim: from day four, three one-hour sittings without moving eyes, hands, legs
+    sources:
+    - {src: goenka-ds, loc: p. 50, for: fact, pdf: 62}
+    - {src: goenka-ds, loc: p. 5, for: fact, pdf: 17}
+    - {src: hart-aol, loc: p. 7, for: fact, pdf: 13}
+- term: brahmavihāra
+  nid: 1795830964522
+  en: sublime abode (divine dwelling)
+  tradition: sublime abode
+  literal: divine dwelling
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 12, for: tradition, pdf: 35}
+  - {src: goenka-ds, loc: p. 83, for: sense, pdf: 95}
+  - {src: dpd, loc: s.v. brahmavihāra 1, for: literal, id: 49018}
+  status: ok
+  note: The Manuals print sublime abode on the page that names the four, and the Goenka glossary adds the divine state of mind. The Russian line also names the four boundless states, which the Manuals call the four sublime states.
+  facts: []
+- term: mettā
+  nid: 1795830964524
+  en: selfless love and good will
+  tradition: selfless love and good will
+  literal: good will; friendliness
+  in_compounds: good will
+  sources:
+  - {src: hart-aol, loc: p. 151, for: tradition, pdf: 156}
+  - {src: goenka-ds, loc: p. 85, for: tradition, pdf: 97}
+  - {src: dpd, loc: s.v. mettā, for: literal, id: 53212}
+  status: ok
+  note: Both glossaries describe it as a quality of a pure mind; the glossary page writes good will, so the line follows the page. For mettā-bhāvanā the books say cultivation of mettā, so the part may also stay in Pāli.
+  facts: []
+- term: karuṇā
+  nid: 1795830964526
+  en: compassion
+  tradition: compassion
+  literal: compassion
+  sources:
+  - {src: goenka-ds, loc: p. 83, for: tradition, pdf: 95}
+  - {src: vri-ledi-manuals, loc: p. 12, for: tradition, pdf: 35}
+  - {src: dpd, loc: s.v. karuṇā, for: literal, id: 20529}
+  status: ok
+  note: Both Goenka and the Manuals print compassion; DPD adds the sense of sympathy toward the unfortunate.
+  facts: []
+- term: muditā
+  nid: 1795830964528
+  en: sympathetic joy (gladness at others' good fortune)
+  tradition: sympathetic joy
+  literal: gladness at others' good fortune
+  sources:
+  - {src: hart-aol, loc: p. 120, for: tradition, pdf: 125}
+  - {src: vri-gotama, loc: p. 28, for: sense, pdf: 33}
+  - {src: dpd, loc: s.v. muditā, for: literal, id: 52955}
+  status: ok
+  note: Hart and the Gotama book use sympathetic joy for the third of the four. The Manuals also print altruistic joy and appreciation.
+  facts: []
+- term: bodhipakkhiyā dhammā
+  nid: 1795830964530
+  en: factors leading to enlightenment (lit. “on the side of awakening”)
+  tradition: factors leading to enlightenment
+  literal: on the side of awakening
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 152, for: tradition, pdf: 175}
+  - {src: vri-ledi-manuals, loc: p. 163, for: sense, pdf: 186, printed_as: bodhipakkhiya-dhammā}
+  - {src: dpd, loc: s.v. bodhipakkhiya, for: literal, id: 48671}
+  status: ok
+  note: The Manuals title the work with this English and count thirty-seven of them; the Russian line adds the number.
+  facts: []
+- term: sammappadhāna
+  nid: 1795830964532
+  en: four right efforts (proper striving)
+  tradition: four right efforts
+  literal: proper striving
+  sources:
+  - {src: hart-aol, loc: p. 70, for: tradition, pdf: 75}
+  - {src: vri-ledi-manuals, loc: p. 157, for: sense, pdf: 180}
+  - {src: dpd, loc: s.v. sammappadhāna 1, for: literal, id: 60766}
+  status: ok
+  note: Hart lists the four efforts without the Pāli word, and the Manuals print the Pāli with right exertion.
+  facts:
+  - claim: Right effort prevents, abandons, arouses and maintains qualities
+    sources:
+    - {src: sc, loc: SN 45.8, for: fact}
+  - claim: AN 4.14 gives each effort a concrete way
+    sources:
+    - {src: sc, loc: AN 4.14, for: fact}
+- term: saṃvarappadhāna
+  nid: 1795830964534
+  en: effort of restraint
+  tradition: null
+  literal: effort of restraint
+  sources:
+  - {src: dpd, loc: s.v. saṃvarappadhāna, for: literal, id: 61895}
+  status: ok
+  note: No book prints the Pāli, so the line is own wording of its two parts. Hart describes the first of the four right efforts as preventing unwholesome states from arising, which is the restraining effort, but the phrase is too long to use as a rendering.
+  facts: []
+- term: indriyasaṃvara
+  nid: 1795830964536
+  en: guarding the six sense doors (sense restraint)
+  tradition: guarding the six sense doors
+  literal: sense restraint
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 160, for: tradition, pdf: 183}
+  - {src: dpd, loc: s.v. indriyasaṃvara, for: literal, id: 13760}
+  status: ok
+  note: The Manual of Dhamma lists this among the fifteen practices of good conduct and explains it as watching over the six sense doors; the Russian line says the same. Sense restraint is the DPD sense; no local book prints it.
+  facts: []
+- term: pahānappadhāna
+  nid: 1795830964538
+  en: effort of abandoning
+  tradition: null
+  literal: effort of abandoning
+  sources:
+  - {src: dpd, loc: s.v. pahānappadhāna, for: literal, id: 45082}
+  status: ok
+  note: No book of the tradition prints this term or an English rendering of it; the wording is ours, from the parts effort and abandoning.
+  facts: []
+- term: bhāvanāppadhāna
+  nid: 1795830964540
+  en: effort of development
+  tradition: null
+  literal: effort of development
+  sources:
+  - {src: dpd, loc: s.v. bhāvanāppadhāna, for: literal, id: 49805}
+  status: ok
+  note: No book of the tradition prints this term; the first part is bhāvanā, which has the core rendering development in compounds, so the card follows the pattern effort of ....
+  facts: []
+- term: anurakkhaṇāppadhāna
+  nid: 1795830964542
+  en: effort of preservation
+  tradition: null
+  literal: effort of preservation
+  sources:
+  - {src: dpd, loc: s.v. anurakkhaṇāppadhāna, for: literal, id: 5115}
+  status: ok
+  note: No book of the tradition prints this term; the wording is ours, from the parts effort and keeping safe.
+  facts: []
+- term: iddhipāda
+  nid: 1795830964544
+  en: road to power (basis of success)
+  tradition: road to power
+  literal: basis of success
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 101, for: tradition, pdf: 115}
+  - {src: dpd, loc: s.v. iddhipāda 1, for: literal, id: 13657}
+  status: ok
+  note: The Journal prints road to power beside the Pāli for each of the four. The number four is in the Russian line only.
+  facts:
+  - claim: Each basis is concentration rooted in its quality, with active effort
+    sources:
+    - {src: sc, loc: SN 51.13, for: fact}
+- term: chanda
+  nid: 1795830964546
+  en: desire to act; wish; impulse
+  tradition: null
+  literal: desire to act; wish; impulse
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 11, for: sense, pdf: 34}
+  - {src: dpd, loc: s.v. chanda 1, for: literal, id: 27392}
+  status: ok
+  note: The Manuals gloss it as desire-to-do, a mental factor, which goes to this note; the sutta edition says will and the Journal wish for other uses. The line fits the Russian meaning.
+  facts: []
+- term: vīmaṃsā
+  nid: 1795830964548
+  en: investigation; discernment
+  tradition: null
+  literal: investigation; discernment
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 180, for: sense, pdf: 203, printed_as: vīmaṃsa}
+  - {src: dpd, loc: s.v. vīmaṃsā 1, for: literal, id: 69888}
+  status: ok
+  note: The Manuals discuss the fourth basis of power as wisdom that sees suffering clearly, and print knowledge or wisdom for the Pāli; wisdom stays with paññā, so the card says investigation; discernment and the wording is ours.
+  facts: []
+- term: pañcindriya
+  nid: 1795830964550
+  en: five faculties
+  tradition: five faculties
+  literal: five faculties
+  sources:
+  - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  - {src: dpd, loc: s.v. pañcindriyāni 1, for: literal, id: 39943}
+  status: ok
+  note: The Goenka glossary names the five faculties as the less developed form of the five powers; the Pāli compound is not printed on that page.
+  facts: []
+- term: pañcabala
+  nid: 1795830964552
+  en: five strengths (five powers)
+  tradition: five strengths
+  literal: five powers
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 187, for: tradition, pdf: 210}
+  - {src: dpd, loc: s.v. pañcabalāni, for: literal, id: 39834}
+  status: ok
+  note: The Manuals call the five balas the five strengths; the Pāli compound is not printed, only five balas. The Goenka glossary says five mental strengths for the lead book.
+  facts: []
+- term: saddhā
+  nid: 1795830964554
+  en: faith (trust; confidence)
+  tradition: faith
+  literal: trust; confidence
+  sources:
+  - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  - {src: goenka-ssd, loc: p. 7, for: tradition, pdf: 25}
+  - {src: vri-ledi-manuals, loc: p. 12, for: tradition, pdf: 35}
+  - {src: dpd, loc: s.v. saddhā 1, for: literal, id: 58069}
+  status: ok
+  note: All three books print faith beside the Pāli; DPD adds trust and confidence, which fit the Russian line.
+  facts: []
+- term: satta bojjhaṅgā
+  nid: 1795830964556
+  en: seven factors of enlightenment (seven parts of awakening)
+  tradition: seven factors of enlightenment
+  literal: seven parts of awakening
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Bojjhaṅgapabbaṃ, for: tradition}
+  - {src: goenka-ds, loc: p. 87, for: tradition, pdf: 99}
+  - {src: dpd, loc: s.v. sattabojjhaṅgā, for: literal, id: 57738}
+  status: ok
+  note: The Mahāsatipaṭṭhāna edition prints the English in the section heading and its first lines; the Pāli there is the inflected form.
+  facts:
+  - claim: The awakening factors help one attain awakening
+    sources:
+    - {src: goenka-ds, loc: p. 83, for: fact, pdf: 95}
+  - claim: The hindrances obstruct mental development
+    sources:
+    - {src: goenka-ds, loc: p. 85, for: fact, pdf: 97}
+    - {src: goenka-ssd, loc: p. 60, for: fact, pdf: 78}
+- term: sati
+  nid: 1795830964558
+  en: awareness
+  tradition: awareness
+  literal: mindfulness; remembering
+  in_compounds: awareness
+  sources:
+  - {src: vri-mahasati, loc: n. 2, for: tradition}
+  - {src: hart-aol, loc: p. 152, for: tradition, pdf: 157}
+  - {src: goenka-ds, loc: p. 87, for: tradition, pdf: 99}
+  - {src: dpd, loc: s.v. sati 1.2, for: literal, id: 57616}
+  status: ok
+  note: All three leads use awareness, and the mahasati endnote says mindfulness is the usual alternative; sammā-sati is right awareness in hart-aol and goenka-ds.
+  facts:
+  - claim: awareness is kept only as far as knowing and recollecting require
+    sources:
+    - {src: sc, loc: MN 10, for: fact}
+    - {src: sc, loc: DN 22, for: fact}
+- term: dhamma-vicaya
+  nid: 1795830964560
+  en: investigation of Dhamma (examining phenomena)
+  tradition: investigation of Dhamma
+  literal: examining phenomena
+  sources:
+  - {src: vri-mahasati, loc: n. 21, for: tradition, printed_as: dhammavicaya}
+  - {src: dpd, loc: s.v. dhammavicaya, for: literal, id: 34910}
+  status: ok
+  note: The endnote renders it so and says it must become direct experience of sensations; Dhamma stays untranslated as in the core rendering.
+  facts: []
+- term: viriya
+  nid: 1795830964562
+  en: effort (energy; vigor)
+  tradition: effort
+  literal: energy; vigor
+  sources:
+  - {src: goenka-ssd, loc: p. 7, for: tradition, pdf: 25}
+  - {src: goenka-ds, loc: p. 49, for: tradition, pdf: 61}
+  - {src: dpd, loc: s.v. viriya, for: literal, id: 68921}
+  status: ok
+  note: Both Goenka books print effort beside the Pāli; DPD adds energy, which the Russian line also gives.
+  facts: []
+- term: pīti
+  nid: 1795830964564
+  en: rapture; bliss (joyful delight)
+  tradition: rapture; bliss
+  literal: joyful delight
+  sources:
+  - {src: vri-mahasati, loc: n. 22, for: tradition}
+  - {src: goenka-ds, loc: p. 83, for: tradition, pdf: 95}
+  - {src: dpd, loc: s.v. pīti 1.1, for: literal, id: 46392}
+  status: ok
+  note: The endnote of the Mahāsatipaṭṭhāna edition prints rapture and says the word is hard to translate; the Goenka glossary prints bliss beside the Pāli. Both fit the Russian line.
+  facts:
+  - claim: Pīti is a mental factor distinct from pleasant sensation
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 11, for: fact, pdf: 34}
+    - {src: vri-ledi-manuals, loc: p. 57, for: fact, pdf: 80}
+    - {src: goenka-ssd, loc: p. 75, for: fact, pdf: 93}
+    - {src: goenka-ssd, loc: p. 73, for: fact, pdf: 91}
+- term: passaddhi
+  nid: 1795830964566
+  en: tranquility (serenity)
+  tradition: tranquility
+  literal: serenity
+  sources:
+  - {src: goenka-ds, loc: p. 83, for: tradition, pdf: 95}
+  - {src: vri-mahasati, loc: n. 23, for: tradition}
+  - {src: goenka-ssd, loc: p. 113, for: sense, pdf: 131}
+  - {src: dpd, loc: s.v. passaddhi, for: literal, id: 44749}
+  status: ok
+  note: Both lead pages print the double-l spelling of the word beside the Pāli; the card uses the American spelling. Serenity is the DPD sense and is printed in no local book. The Goenka word list (p. 113) also gives calm, which goes to this note and stays with samatha.
+  facts:
+  - claim: Kāya-passaddhi is calm of mental factors, citta-passaddhi of mind
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 12, for: fact, pdf: 35}
+    - {src: vri-ledi-manuals, loc: p. 192, for: fact, pdf: 215}
+- term: upekkhā
+  nid: 1795830964568
+  en: equanimity (lit. “looking on”)
+  tradition: equanimity
+  literal: looking on
+  sources:
+  - {src: hart-aol, loc: p. 152, for: tradition, pdf: 157}
+  - {src: goenka-ds, loc: p. 89, for: tradition, pdf: 101}
+  - {src: dpd, loc: s.v. upekkhā, for: literal, id: 16449}
+  status: ok
+  note: Hart and the Goenka glossary give equanimity; the literal part is the sense of the word parts.
+  facts:
+  - claim: equanimity is essential; observe sensations without reacting
+    sources:
+    - {src: goenka-ds, loc: p. 58, for: fact, pdf: 70}
+    - {src: hart-aol, loc: p. 92, for: fact, pdf: 97}
+- term: tīṇi puññakiriyavatthūni
+  nid: 1795830964570
+  en: three bases of merit-making
+  tradition: null
+  literal: three bases of merit-making
+  sources:
+  - {src: dpd, loc: s.v. tīṇi, for: literal, id: 30913}
+  - {src: dpd, loc: s.v. puññakiriyavatthu, for: literal, id: 46525}
+  status: ok
+  note: No book of the tradition prints this term; the wording is ours from the parts three and grounds of merit-making.
+  facts: []
+
+glosses:
+- card: dhammadāna
+  opposite: āmisadāna
+  en: gift of material things
+  sources:
+  - {src: dpd, loc: s.v. āmisadāna, for: literal, id: 12129}
+  status: ok
+  note: No book of the tradition prints this opposite; the wording is ours from the Russian gloss and DPD.
+- card: muditā
+  opposite: issā
+  en: envy
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 11, for: tradition, pdf: 34}
+  - {src: dpd, loc: s.v. issā, for: literal, id: 13914}
+  status: ok
+  note: The Manuals print envy beside the Pāli, as the Russian gloss says.
+- card: saddhā
+  opposite: assaddhiya
+  en: lack of faith
+  sources:
+  - {src: dpd, loc: s.v. assaddhiya, for: literal, id: 9964}
+  status: ok
+  note: No book of the tradition prints this opposite; the wording is ours from DPD and the Russian gloss.

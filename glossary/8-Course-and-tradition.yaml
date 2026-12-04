@@ -1,0 +1,187 @@
+# Sourced glossary of subdeck 8 (Course and tradition): one entry per card of dict/8-Course-and-tradition.yaml.
+# It is the citation record of the English card text. It is not a build input: build.py never reads it.
+# Rules: STYLE.md. Sources: sources.yaml. Renderings are in own words; no text is copied from any source.
+# `en` is the translation line; it is composed from `tradition` and `literal`. `facts` lists each fact claim of the explanation with its source item; it is empty when the explanation makes none.
+# `options` (status choice): A and B; the top level repeats A. A source item may carry `printed_as`: the Pāli spelling the book prints, when it differs from the term (that form is accepted).
+
+section: {en: Course and tradition, src: names-p4, loc: §2}
+
+entries:
+- term: tisaraṇa
+  nid: 1795830964674
+  en: Triple Refuge (three refuges)
+  tradition: Triple Refuge
+  literal: three refuges
+  sources:
+  - {src: goenka-ds, loc: p. 87, for: tradition, pdf: 99, printed_as: Ti-saraṇā}
+  - {src: vri-ubakhin-journal, loc: p. 296, for: tradition, pdf: 310}
+  - {src: dpd, loc: s.v. tisaraṇa, for: literal, id: 80361}
+  status: ok
+  note: Both glossaries use this phrase for taking shelter in the three jewels; the Ledi manuals print the Pāli without an English rendering. Triple and three differ in wording, so the bracket stays.
+  facts:
+  - claim: Students begin the ten days by taking the three refuges
+    sources:
+    - {src: goenka-ds, loc: p. 52, for: fact, pdf: 64}
+- term: Namo tassa bhagavato arahato sammā-sambuddhassa
+  nid: 1795830964676
+  en: homage to the blessed, worthy, fully awakened one
+  tradition: null
+  literal: homage to the blessed, worthy, fully awakened one
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 209, for: sense, pdf: 232, printed_as: Namo tassa bhagavato arahato sammā sambuddhassa}
+  - {src: goenka-ds, loc: pdf p. 12, for: sense, pdf: 12}
+  - {src: dpd, loc: s.v. namo, for: literal, id: 35805}
+  - {src: dpd, loc: s.v. bhagavato 2, for: literal, id: 49137}
+  - {src: dpd, loc: s.v. arahant, for: literal, id: 8928}
+  - {src: dpd, loc: s.v. sammā 1, for: literal, id: 60788}
+  - {src: dpd, loc: s.v. sambuddha 1, for: literal, id: 60590}
+  status: ok
+  note: The Ledi manuals render the line in a long phrase that exceeds five words, so no tradition English is used and the wording is own. The Ledi rendering of arahato as purified is another wording of the Russian worthy, not a conflict. The Goenka chant English is longer than five words and says liberated for arahato; the card keeps worthy because the Russian card says it. Over 40 characters because it covers the whole formula.
+  facts: []
+- term: sādhu
+  nid: 1795830964678
+  en: well done; well said (good)
+  tradition: well done; well said
+  literal: good
+  sources:
+  - {src: goenka-ds, loc: p. 86, for: tradition, pdf: 98}
+  - {src: vri-ubakhin-journal, loc: p. 23, for: tradition, pdf: 37}
+  - {src: vri-ubakhin-journal, loc: p. 294, for: tradition, pdf: 308}
+  - {src: dpd, loc: s.v. sādhu 1, for: literal, id: 62220}
+  status: ok
+  note: The Goenka glossary gives both renderings as an expression of approval, and the Journal prints well said beside the repeated exclamation.
+  facts: []
+- term: Bhavatu sabba maṅgalaṃ
+  nid: 1795830964680
+  en: may all beings be happy (may every blessing be)
+  tradition: may all beings be happy
+  literal: may every blessing be
+  sources:
+  - {src: goenka-ds, loc: p. 83, for: tradition, pdf: 95}
+  - {src: vri-ubakhin-journal, loc: p. 126, for: tradition, pdf: 140}
+  - {src: dpd, loc: s.v. bhavati 1, for: literal, id: 49534}
+  - {src: dpd, loc: s.v. sabba 1, for: literal, id: 58771}
+  - {src: dpd, loc: s.v. maṅgala 1, for: literal, id: 50587}
+  status: ok
+  note: The glossary gives the traditional phrase as a good will wish and adds its own literal reading about happiness. The Russian line follows the literal reading; the wishing sense is the same, so no conflict. Over 40 characters.
+  facts: []
+- term: Sabbe sattā bhavantu sukhitattā
+  nid: 1795830964682
+  en: may all beings be happy (may all beings be happy in themselves)
+  tradition: may all beings be happy
+  literal: may all beings be happy in themselves
+  sources:
+  - {src: vridhamma-goodwill, loc: sec. Good Will for All, for: tradition, printed_as: Sabbe sattā bhavantu sukhītattā}
+  - {src: dpd, loc: s.v. sukhitatta, for: literal, id: 63564}
+  - {src: dpd, loc: s.v. satta 2.1, for: literal, id: 57676}
+  status: ok
+  note: No local book prints this line (the Goenka books give the English wish only under the other blessing). The web essay prints the Pāli with a long i in the last word; the web page has no pdf page, so pdf is null.
+  facts: []
+- term: Aniccā vata saṅkhārā
+  nid: 1795830964684
+  en: impermanent truly are conditioned things (formations are impermanent)
+  tradition: impermanent truly are conditioned things
+  literal: formations are impermanent
+  sources:
+  - {src: hart-aol, loc: p. 105, for: tradition, pdf: 110}
+  - {src: goenka-ds, loc: p. 74, for: sense, pdf: 86}
+  - {src: dpd, loc: s.v. anicca 1, for: literal, id: 4127}
+  - {src: dpd, loc: s.v. vata 1.2, for: literal, id: 65967}
+  - {src: dpd, loc: s.v. saṅkhāra 4, for: literal, id: 56771}
+  status: ok
+  note: Hart prints the English of this verse line beside a quoted sage, without the Pāli; Goenka prints the Pāli verse for day eight. Over 40 characters (69 of 72 allowed).
+  facts: []
+- term: ariyo tuṇhībhāvo
+  nid: 1795830964686
+  en: noble silence
+  tradition: noble silence
+  literal: noble silence
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 249, for: tradition, pdf: 263}
+  - {src: vri-ubakhin-journal, loc: p. 217, for: tradition, pdf: 231}
+  - {src: dpd, loc: s.v. tuṇhībhāva, for: literal, id: 30991}
+  status: ok
+  note: The Journal prints the English course rule without the Pāli. DPD gives noble plus silence state, so the literal equals the tradition wording.
+  facts:
+  - claim: On a Vipassana course, students observe noble silence throughout
+    sources:
+    - {src: vri-ubakhin-journal, loc: p. 217, for: fact, pdf: 231}
+  - claim: Students talk only with the teacher and the course management
+    sources:
+    - {src: hart-aol, loc: p. 6, for: fact, pdf: 12}
+- term: ācariya
+  nid: 1795830964688
+  en: teacher
+  tradition: teacher
+  literal: teacher
+  sources:
+  - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  - {src: vri-ubakhin-journal, loc: p. 28, for: tradition, pdf: 42}
+  - {src: dpd, loc: s.v. ācariya 1, for: literal, id: 11288}
+  status: ok
+  note: The Goenka glossary adds guide as a second word; the Journal prints it as teacher of Dhamma and Vipassana. Guide belongs to the sister card kalyāṇamitta, so only teacher is kept here. Page 82 is inferred from the sequence.
+  facts:
+  - claim: Goenka appointed assistant teachers who help conduct courses
+    sources:
+    - {src: vri-gotama, loc: p. 33, for: fact, pdf: 38}
+- term: dhamma-sevaka
+  nid: 1795830964690
+  en: Dhamma worker (Dhamma servant)
+  tradition: Dhamma worker
+  literal: Dhamma servant
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 2, for: tradition, pdf: 16}
+  - {src: vri-ubakhin-journal, loc: p. 256, for: tradition, pdf: 270}
+  - {src: dpd, loc: s.v. sevaka 1, for: literal, id: 65030}
+  status: ok
+  note: The Journal prints the English for the volunteers at courses without the Pāli, and elsewhere calls them servants of the Dhamma. Dhamma stays untranslated as in the core rendering.
+  facts:
+  - claim: Dhamma workers serve courses on a volunteer basis
+    sources:
+    - {src: vri-ubakhin-journal, loc: p. 2, for: fact, pdf: 16}
+- term: kalyāṇamitta
+  nid: 1795830964692
+  en: spiritual guide (good friend)
+  tradition: spiritual guide
+  literal: good friend
+  sources:
+  - {src: goenka-ds, loc: p. 84, for: tradition, pdf: 96}
+  - {src: vri-ubakhin-journal, loc: p. 292, for: tradition, pdf: 306}
+  - {src: dpd, loc: s.v. kalyāṇamitta 2, for: literal, id: 20666}
+  status: ok
+  note: The glossaries give the literal sense as friend to one's welfare and the working sense as guide toward liberation. The Journal also calls this person a good friend who inspires one on the path.
+  facts: []
+- term: Theravāda
+  nid: 1795830964694
+  en: teaching of the elders
+  tradition: teaching of the elders
+  literal: teaching of the elders
+  sources:
+  - {src: hart-aol, loc: p. 153, for: tradition, pdf: 158}
+  - {src: goenka-ds, loc: p. 88, for: tradition, pdf: 100}
+  - {src: dpd, loc: s.v. theravāda 2, for: literal, id: 31636}
+  status: ok
+  note: Both glossaries give this as the literal meaning, which agrees with the Russian line and DPD; the Pāli word thera means an elder and vāda means a teaching.
+  facts: []
+- term: paramparā
+  nid: 1795830964696
+  en: chain of teachers (lineage; succession)
+  tradition: chain of teachers
+  literal: lineage; succession
+  sources:
+  - {src: vri-gotama, loc: p. 35, for: tradition, pdf: 40}
+  - {src: vri-ubakhin-journal, loc: p. 7, for: tradition, pdf: 21}
+  - {src: dpd, loc: s.v. paramparā, for: literal, id: 43016}
+  status: ok
+  note: The books print chain of teachers without the Pāli word, so the English is a printed rendering of the referent, not of the headword; English without the Pāli is accepted for this row. DPD gives lineage and succession.
+  facts:
+  - claim: 'Lineage: Ledi Sayadaw, Saya Thetgyi, U Ba Khin, Goenka'
+    sources:
+    - {src: vri-gotama, loc: p. 35, for: fact, pdf: 40}
+    - {src: goenka-ssd, loc: pdf p. 9, for: fact, pdf: 9}
+  - claim: The Goenka tradition traces its teachers back to the Buddha
+    sources:
+    - {src: goenka-ssd, loc: pdf p. 9, for: fact, pdf: 9}
+    - {src: hart-aol, loc: pdf p. 6, for: fact, pdf: 6}
+
+glosses: []

@@ -1,0 +1,1074 @@
+# Vipassana: Pāli → English + Russian::7 Insight: 51 cards. Source of the Anki deck; build.py reads this file.
+# Russian title: Прозрение
+#
+# One file per subdeck, one entry per card. The en: block is the English text, the ru: block the Russian text.
+# term, parents, children, see_also, opposites and the ids are shared by both languages and written once.
+# reading: the Pāli reading, stressed on the same vowel in en: and ru: (Latin in en:, Cyrillic in ru:).
+# translation, explanation: the text of the card; build.py makes the HTML. They stay '' in en: until they are written.
+# parents: a headword, or {section: <subdeck title>} = the root of that section; the order is the order of the tree paths.
+# opposites: a headword, or {term: ...} for an opposite that has no card (a free opposite); its text is in glosses:.
+# glosses: in en: and in ru:, only when the entry has free opposites: {free opposite term: text of the opposite}.
+# nid, cid, guid: the ids of the note and the card; keep them, Anki matches notes by them.
+# Tags are not stored: build.py derives them from the tree (subdeck, ancestors, headword).
+# Order of the entries = study order of this subdeck: a card stands after its parents, a child after its parent
+# in the order of "Includes". build.py stops if two cards have the same headword, a reference is unknown,
+# or a relation is one-sided (parents <-> children, see_also <-> see_also, opposites <-> opposites).
+# build.py numbers `due` in this order (study_order), subdecks in the order 1..9.
+
+- term: vipassanā-ñāṇa
+  en:
+    reading: vipássanā-ñā́ṇa
+    translation: "insight knowledge"
+    explanation: "They are the stages through which insight passes; the common scheme based on the Visuddhimagga counts sixteen of them."
+  ru:
+    reading: випа́ссана-нья́на
+    translation: знания прозрения
+    explanation: Ступени, через которые проходит прозрение; в распространённой схеме по Visuddhimagga — 16 ступеней.
+  parents:
+  - section: Insight
+  children:
+  - nāmarūpa-pariccheda-ñāṇa
+  - paccaya-pariggaha-ñāṇa
+  - sammasana-ñāṇa
+  - udayabbaya-ñāṇa
+  - bhaṅga-ñāṇa
+  - bhaya-ñāṇa
+  - ādīnava-ñāṇa
+  - nibbidā-ñāṇa
+  - muñcitukamyatā-ñāṇa
+  - paṭisaṅkhā-ñāṇa
+  - saṅkhārupekkhā-ñāṇa
+  - anuloma-ñāṇa
+  - gotrabhū-ñāṇa
+  - magga-ñāṇa
+  - phala-ñāṇa
+  - paccavekkhaṇa-ñāṇa
+  see_also:
+  - vipassanā
+  - satta visuddhiyo
+  - Visuddhimagga
+  opposites: []
+  nid: 1795830964572
+  cid: 1795830964573
+  guid: 'K=[[3G0y8K'
+- term: gotrabhū-ñāṇa
+  en:
+    reading: gótrabhū-ñā́ṇa
+    translation: "knowledge of change of lineage"
+    explanation: "It is the thirteenth stage of insight: the change from the lineage of ordinary people (puthujjana) to that of the noble ones (ariya); nibbāna becomes its object for the first time."
+  ru:
+    reading: го́трабху-нья́на
+    translation: знание смены рода
+    explanation: '13-я ступень: переход из «рода» обычных людей (puthujjana) в род благородных (ariya); nibbāna впервые становится объектом.'
+  parents:
+  - vipassanā-ñāṇa
+  children: []
+  see_also:
+  - ariya-puggala
+  opposites: []
+  nid: 1795830964574
+  cid: 1795830964575
+  guid: 'j[^cs$*>|m'
+- term: phala-ñāṇa
+  en:
+    reading: phála-ñā́ṇa
+    translation: "knowledge of the fruits"
+    explanation: "It is the fifteenth stage of insight: the fruit of the path, which follows it at once; the experience of nibbāna."
+  ru:
+    reading: пха́ла-нья́на
+    translation: знание плода
+    explanation: '15-я ступень: плод пути, следующий сразу за ним; переживание nibbāna.'
+  parents:
+  - vipassanā-ñāṇa
+  children: []
+  see_also:
+  - nibbāna
+  - sotāpatti
+  - lokuttara
+  - aṭṭha purisapuggalā
+  opposites: []
+  nid: 1795830964576
+  cid: 1795830964577
+  guid: 'vA74~[]Lml'
+- term: paccavekkhaṇa-ñāṇa
+  en:
+    reading: paccavékkhaṇa-ñā́ṇa
+    translation: "reviewing knowledge"
+    explanation: "It is the sixteenth stage of insight: a review of the path (magga), the fruit (phala), nibbāna and the defilements (kilesa) abandoned and, except for a liberated being (arahant), those remaining."
+  ru:
+    reading: паччаве́ккхана-нья́на
+    translation: знание обзора
+    explanation: '16-я ступень: обзор пути (magga), плода (phala), nibbāna, оставленных и — кроме арха́та (arahant) — оставшихся загрязнений (kilesa).'
+  parents:
+  - vipassanā-ñāṇa
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964578
+  cid: 1795830964579
+  guid: 'eWROja;zTu'
+- term: ariya-puggala
+  en:
+    reading: áriya-púggala
+    translation: "noble person"
+    explanation: "There are four stages of awakening; counted together with the moments of the path leading to each, they make four pairs and eight persons (cattāri purisayugāni aṭṭha purisapuggalā)."
+  ru:
+    reading: а́рия-пу́ггала
+    translation: благородные личности
+    explanation: Четыре ступени пробуждения; вместе с моментами пути к каждой — «четыре пары, восемь личностей» (cattāri purisayugāni aṭṭha purisapuggalā).
+  parents:
+  - section: Insight
+  children:
+  - sotāpanna
+  - sakadāgāmī
+  - anāgāmī
+  - arahant
+  see_also:
+  - Saṅgha
+  - saṃyojana
+  - gotrabhū-ñāṇa
+  - cattāri purisayugāni
+  - aṭṭha purisapuggalā
+  opposites: []
+  nid: 1795830964580
+  cid: 1795830964581
+  guid: 'xWxx|{hU5|'
+- term: sotāpanna
+  en:
+    reading: sotāpánna
+    translation: "stream-enterer (one who entered the stream)"
+    explanation: "A stream-enterer has abandoned the first three fetters: belief in a self (sakkāya-diṭṭhi), doubt (vicikicchā) and the attachment to rites and rituals (sīlabbata-parāmāsa). The stream-enterer is freed within at most seven lives (sattakkhattuparama); AN 3.87 distinguishes three kinds of stream-enterer."
+  ru:
+    reading: сотапа́нна
+    translation: вошедший в поток
+    explanation: 'Отбросил первые три оковы: воззрение о личности (sakkāya-diṭṭhi), сомнение (vicikicchā), цепляние за обряды (sīlabbata-parāmāsa). Освободится не более чем через семь жизней (sattakkhattuparama); AN 3.87 различает три вида вошедших в поток.'
+  parents:
+  - ariya-puggala
+  children:
+  - sattakkhattuparama
+  - kolaṅkola
+  - ekabījī
+  see_also:
+  - sakkāya-diṭṭhi
+  - sīlabbata-parāmāsa
+  - sotāpatti
+  - dhamma-cakkhu
+  - cattāri sotāpannassa aṅgāni
+  - cattāri purisayugāni
+  opposites: []
+  nid: 1795830964582
+  cid: 1795830964583
+  guid: 'I>wStaMGK5'
+- term: sattakkhattuparama
+  en:
+    reading: sattakkhattupárama
+    translation: "reborn at most seven times"
+    explanation: "It is a stream-enterer who has at most seven births left among gods and humans (AN 3.87, sattakkhattuparamo) and then makes an end of suffering; in AN 3.86, a stream-enterer is one whose three fetters have ended."
+  ru:
+    reading: саттаккхаттупа́рама
+    translation: не более семи рождений
+    explanation: 'Вошедший в поток (AN 3.86: «с истощением трёх оков»), которому осталось не более семи рождений среди богов и людей (AN 3.87: sattakkhattuparamo); затем он кладёт конец страданию.'
+  parents:
+  - sotāpanna
+  children: []
+  see_also:
+  - kolaṅkola
+  - ekabījī
+  - saṃyojana
+  opposites: []
+  nid: 1795830964584
+  cid: 1795830964585
+  guid: 'i_Bso^*+<>'
+- term: kolaṅkola
+  en:
+    reading: kolaṅkóla
+    translation: "reborn from family to family"
+    explanation: "It is a stream-enterer who has two or three families left to be born into (dve vā tīṇi vā kulāni) and then makes an end of suffering (AN 3.87). The word literally means from family to family (kolaṃ + kola)."
+  ru:
+    reading: коланко́ла
+    translation: из семьи в семью
+    explanation: Вошедший в поток, которому осталось родиться в двух-трёх семьях (dve vā tīṇi vā kulāni), а затем — конец страдания (AN 3.87). Букв. «из семьи в семью» (kolaṃ + kola).
+  parents:
+  - sotāpanna
+  children: []
+  see_also:
+  - sattakkhattuparama
+  - ekabījī
+  - saṃsāra
+  opposites: []
+  nid: 1795830964586
+  cid: 1795830964587
+  guid: 'J2GOMJY?/T'
+- term: ekabījī
+  en:
+    reading: ekabī́jī
+    translation: "one more life"
+    explanation: "It is a stream-enterer who still has one human birth to come (ekaṃyeva mānusakaṃ bhavaṃ) and then makes an end of suffering (AN 3.87). The word literally means one who has one seed."
+  ru:
+    reading: экаби́джи
+    translation: одно рождение («одно семя»)
+    explanation: Вошедший в поток, у которого остаётся одно человеческое рождение (ekaṃyeva mānusakaṃ bhavaṃ), затем — конец страдания (AN 3.87). Букв. «имеющий одно семя».
+  parents:
+  - sotāpanna
+  children: []
+  see_also:
+  - sattakkhattuparama
+  - kolaṅkola
+  - jāti
+  opposites: []
+  nid: 1795830964588
+  cid: 1795830964589
+  guid: 'Ln?n)c2$2a'
+- term: sakadāgāmī
+  en:
+    reading: sakadāgā́mī
+    translation: "once-returner (one who returns once)"
+    explanation: "A once-returner has abandoned the first three fetters and weakened craving, hatred and delusion (rāga, dosa, moha; AN 3.87); according to the commentaries, kāmarāga and paṭigha are weakened. A once-returner comes back to this world only once."
+  ru:
+    reading: сакадага́ми
+    translation: однажды возвращающийся
+    explanation: Отбросил первые три оковы и ослабил страсть, ненависть и заблуждение (rāga, dosa, moha; AN 3.87); по комментариям — kāmarāga и paṭigha; вернётся в этот мир лишь раз.
+  parents:
+  - ariya-puggala
+  children: []
+  see_also:
+  - kāmarāga
+  - paṭigha
+  opposites: []
+  nid: 1795830964590
+  cid: 1795830964591
+  guid: 'x)E6epCj>~'
+- term: anāgāmī
+  en:
+    reading: anāgā́mī
+    translation: "non-returner (one who does not come back)"
+    explanation: "A non-returner has ended the five lower fetters and completely abandoned passion for sensual pleasure (kāmarāga) and repugnance (paṭigha). Reborn spontaneously in another world, a non-returner attains final nibbāna there and does not come back to the world of sensual desires (kāma-loka)."
+  ru:
+    reading: анага́ми
+    translation: невозвращающийся
+    explanation: Покончил с пятью низшими оковами и полностью отбросил чувственную страсть (kāmarāga) и отторжение (paṭigha). Рождается самопроизвольно в другом мире, там достигает окончательной нибба́ны и не возвращается в мир чувственных желаний (kāma-loka).
+  parents:
+  - ariya-puggala
+  children: []
+  see_also:
+  - kāmarāga
+  - paṭigha
+  - pañcorambhāgiyāni saṃyojanāni
+  opposites: []
+  nid: 1795830964592
+  cid: 1795830964593
+  guid: 'O~>!&alV>X'
+- term: arahant
+  en:
+    reading: árahant
+    translation: "liberated being (lit. “worthy one”)"
+    explanation: "A liberated being has abandoned all ten fetters (saṃyojana); the liberation is complete."
+  ru:
+    reading: а́рахант
+    translation: достойный, арха́т
+    explanation: Отбросил все десять оков (saṃyojana); полностью освобождён.
+  parents:
+  - ariya-puggala
+  children: []
+  see_also:
+  - Buddha
+  - nibbāna
+  - āsava
+  - saupādisesā nibbānadhātu
+  - anupādisesā nibbānadhātu
+  - pañcuddhambhāgiyāni saṃyojanāni
+  - cattāri purisayugāni
+  opposites: []
+  nid: 1795830964594
+  cid: 1795830964595
+  guid: 'z}wPPJpY3<'
+- term: satta visuddhiyo
+  en:
+    reading: sátta visúddhiyo
+    translation: "seven purifications"
+    explanation: "They are the stages of the path from morality to awakening; in MN 24, they are compared with seven relay chariots. The Visuddhimagga builds its commentary scheme on them and assigns the insight knowledges (vipassanā-ñāṇa) to them."
+  ru:
+    reading: са́тта вису́ддхийо
+    translation: семь очищений
+    explanation: Ступени пути от нравственности до пробуждения; в MN 24 их сравнивают с семью сменными колесницами. На них построена Visuddhimagga; она же распределяет по ним знания прозрения (vipassanā-ñāṇa).
+  parents:
+  - section: Insight
+  children:
+  - sīla-visuddhi
+  - citta-visuddhi
+  - diṭṭhi-visuddhi
+  - kaṅkhāvitaraṇa-visuddhi
+  - maggāmagga-ñāṇadassana-visuddhi
+  - paṭipadā-ñāṇadassana-visuddhi
+  - ñāṇadassana-visuddhi
+  see_also:
+  - vipassanā-ñāṇa
+  - Visuddhimagga
+  opposites: []
+  nid: 1795830964596
+  cid: 1795830964597
+  guid: 'A0wa*ncctw'
+- term: sīla-visuddhi
+  en:
+    reading: sī́la-visúddhi
+    translation: "purification of virtue (purification of morality)"
+    explanation: "It is the first purification: pure morality (sīla) is the support for everything that follows."
+  ru:
+    reading: си́ла-вису́ддхи
+    translation: очищение нравственности
+    explanation: '1-е очищение: чистая нравственность (sīla) — опора для всего дальнейшего.'
+  parents:
+  - satta visuddhiyo
+  children: []
+  see_also:
+  - sīla
+  - pañcasīla
+  opposites: []
+  nid: 1795830964598
+  cid: 1795830964599
+  guid: 'ucAG~gC(i&'
+- term: citta-visuddhi
+  en:
+    reading: cítta-visúddhi
+    translation: "purification of mind"
+    explanation: "It is the second purification: a mind free of hindrances (nīvaraṇa) through concentration (samādhi). According to the Visuddhimagga, it is access concentration (upacāra samādhi) and attainment concentration (appanā samādhi); the Mahasi tradition also counts momentary concentration (khaṇika samādhi) here."
+  ru:
+    reading: чи́тта-вису́ддхи
+    translation: очищение ума
+    explanation: '2-е очищение: ум, свободный от препятствий (nīvaraṇa) благодаря сосредоточению (samādhi). По Visuddhimagga это upacāra samādhi и appanā samādhi; khaṇika samādhi сюда относит традиция Маха́си.'
+  parents:
+  - satta visuddhiyo
+  children:
+  - khaṇika samādhi
+  - upacāra samādhi
+  - appanā samādhi
+  see_also:
+  - samādhi
+  - nīvaraṇa
+  opposites: []
+  nid: 1795830964600
+  cid: 1795830964601
+  guid: 'n?:|Oc()Em'
+- term: khaṇika samādhi
+  en:
+    reading: kháṇika samā́dhi
+    translation: "momentary concentration"
+    explanation: "A term of the commentaries: the mind is collected from moment to moment, following changing objects. It is considered enough for insight without jhāna, the path of one who practices insight only (sukkha-vipassaka; sukkha means dry); the Mahasi tradition relies on this. In the Goenka tradition, it is enough preparation to begin Vipassana."
+  ru:
+    reading: кха́ника сама́дхи
+    translation: мгновенное сосредоточение
+    explanation: 'Термин комментариев: ум собран от момента к моменту, следуя за меняющимися объектами. Считается достаточным для прозрения без jhāna — путь практикующего только прозрение (sukkha-vipassaka; sukkha — «сухой»); на это опирается традиция Маха́си.'
+  parents:
+  - citta-visuddhi
+  children: []
+  see_also:
+  - vipassanā
+  - samādhi
+  opposites: []
+  nid: 1795830964602
+  cid: 1795830964603
+  guid: 'MZN~jAN.2['
+- term: upacāra samādhi
+  en:
+    reading: upacā́ra samā́dhi
+    translation: "access concentration (neighborhood concentration)"
+    explanation: "A term of the commentaries: the hindrances (nīvaraṇa) are suppressed and the mind is close to absorption; it is a reliable basis for insight (vipassanā)."
+  ru:
+    reading: упача́ра сама́дхи
+    translation: сосредоточение доступа
+    explanation: 'Термин комментариев: помехи (nīvaraṇa) подавлены, ум близок к поглощению; надёжная основа для випа́ссаны.'
+  parents:
+  - citta-visuddhi
+  children: []
+  see_also:
+  - samādhi
+  - nīvaraṇa
+  opposites: []
+  nid: 1795830964604
+  cid: 1795830964605
+  guid: 'L)He.qF8fW'
+- term: appanā samādhi
+  en:
+    reading: áppanā samā́dhi
+    translation: "attainment concentration (absorption concentration)"
+    explanation: "A term of the commentaries: it is the level of jhāna, at which the mind is absorbed and, through the jhāna factor one-pointedness (ekaggatā), stays steadily on its object."
+  ru:
+    reading: а́ппана сама́дхи
+    translation: сосредоточение поглощения
+    explanation: 'Термин комментариев: уровень jhāna, ум поглощён и благодаря фактору jhāna — однонаправленности (ekaggatā) — устойчиво держится на объекте.'
+  parents:
+  - citta-visuddhi
+  children: []
+  see_also:
+  - jhāna
+  - samatha
+  - rūpajjhāna
+  opposites: []
+  nid: 1795830964606
+  cid: 1795830964607
+  guid: 'O@e|=6zGi:'
+- term: diṭṭhi-visuddhi
+  en:
+    reading: díṭṭhi-visúddhi
+    translation: "purification of view"
+    explanation: "It is the third purification: mind and matter (nāmarūpa) are seen as processes without a self (anattā)."
+  ru:
+    reading: ди́ттхи-вису́ддхи
+    translation: очищение воззрения
+    explanation: '3-е очищение: ум и материя (nāmarūpa) видятся как процессы без «я» (anattā).'
+  parents:
+  - satta visuddhiyo
+  children:
+  - nāmarūpa-pariccheda-ñāṇa
+  see_also:
+  - sakkāya-diṭṭhi
+  opposites: []
+  nid: 1795830964608
+  cid: 1795830964609
+  guid: 'f|S6h*-zV`'
+- term: nāmarūpa-pariccheda-ñāṇa
+  en:
+    reading: nāmarū́pa-paricchéda-ñā́ṇa
+    translation: "knowledge of the distinction of mind and matter"
+    explanation: "It is the first stage of insight: mind and matter (nāmarūpa) are seen as separate processes, not as a single self."
+  ru:
+    reading: намару́па-париччхе́да-нья́на
+    translation: знание различения ума и материи
+    explanation: '1-я ступень: ум и материя (nāmarūpa) видятся как отдельные процессы, а не как единое «я».'
+  parents:
+  - vipassanā-ñāṇa
+  - diṭṭhi-visuddhi
+  children: []
+  see_also:
+  - nāmarūpa
+  opposites: []
+  nid: 1795830964610
+  cid: 1795830964611
+  guid: 'v])S+t7*KK'
+- term: kaṅkhāvitaraṇa-visuddhi
+  en:
+    reading: kaṅkhāvitáraṇa-visúddhi
+    translation: "purification by overcoming doubt (purification by crossing over doubt)"
+    explanation: "It is the fourth purification: understanding the causes and conditions of mind and matter overcomes doubt (vicikicchā) about the past, present and future. The latent tendency to doubt is removed only at stream entry (sotāpatti)."
+  ru:
+    reading: канкхавита́рана-вису́ддхи
+    translation: очищение преодолением сомнений
+    explanation: '4-е очищение: понимание причин и условий ума и материи преодолевает сомнения (vicikicchā) о прошлом, настоящем и будущем. Скрытая склонность к сомнению исчезает лишь при вхождении в поток (sotāpatti).'
+  parents:
+  - satta visuddhiyo
+  children:
+  - paccaya-pariggaha-ñāṇa
+  see_also:
+  - vicikicchā
+  - paṭicca-samuppāda
+  opposites: []
+  nid: 1795830964612
+  cid: 1795830964613
+  guid: 'nBMVRo$l1&'
+- term: paccaya-pariggaha-ñāṇa
+  en:
+    reading: páccaya-paríggaha-ñā́ṇa
+    translation: "knowledge of the discernment of conditions"
+    explanation: "It is the second stage of insight: the causes and conditions from which mind and matter arise are seen, in the past, present and future (paccaya means condition)."
+  ru:
+    reading: па́ччая-пари́ггаха-нья́на
+    translation: знание обусловленности
+    explanation: '2-я ступень: видны причины и условия, из которых возникают ум и материя, — в прошлом, настоящем и будущем (paccaya — «условие»).'
+  parents:
+  - vipassanā-ñāṇa
+  - kaṅkhāvitaraṇa-visuddhi
+  children: []
+  see_also:
+  - paṭicca-samuppāda
+  opposites: []
+  nid: 1795830964614
+  cid: 1795830964615
+  guid: 'O)+OzpemA)'
+- term: maggāmagga-ñāṇadassana-visuddhi
+  en:
+    reading: maggāmágga-ñāṇadássana-visúddhi
+    translation: "purification through knowledge and vision of path and not-path"
+    explanation: "It is the fifth purification: the ability to tell the path from traps, the imperfections of insight (vipassanupakkilesa) in the early phase of udayabbaya-ñāṇa."
+  ru:
+    reading: маггама́гга-ньянада́ссана-вису́ддхи
+    translation: очищение знанием и видением пути и не-пути
+    explanation: '5-е очищение: умение отличать путь от ловушек — несовершенств прозрения (vipassanupakkilesa) ранней стадии udayabbaya-ñāṇa.'
+  parents:
+  - satta visuddhiyo
+  children:
+  - sammasana-ñāṇa
+  - udayabbaya-ñāṇa
+  - vipassanupakkilesa
+  see_also: []
+  opposites: []
+  nid: 1795830964616
+  cid: 1795830964617
+  guid: 'w)u!43FogE'
+- term: sammasana-ñāṇa
+  en:
+    reading: sammásana-ñā́ṇa
+    translation: "knowledge of comprehension"
+    explanation: "It is the third stage of insight: phenomena are comprehended through the three characteristics (tilakkhaṇa). According to the Visuddhimagga, it opens the fifth purification; in Mahasi Sayadaw's scheme, it stands under the fourth purification."
+  ru:
+    reading: самма́сана-нья́на
+    translation: знание осмысления
+    explanation: '3-я ступень: явления осмысляются через три характеристики (tilakkhaṇa). По Visuddhimagga открывает 5-е очищение; у Маха́си стоит под 4-м.'
+  parents:
+  - vipassanā-ñāṇa
+  - maggāmagga-ñāṇadassana-visuddhi
+  children: []
+  see_also:
+  - tilakkhaṇa
+  opposites: []
+  nid: 1795830964618
+  cid: 1795830964619
+  guid: 'eJUJGt8slq'
+- term: vipassanupakkilesa
+  en:
+    reading: vipassanupakkilésa
+    translation: "imperfections of insight"
+    explanation: "Ten traps of early udayabbaya-ñāṇa (Paṭisambhidāmagga, Visuddhimagga): light (obhāsa), knowledge (ñāṇa), rapture (pīti), tranquility (passaddhi), happiness (sukha), conviction (adhimokkha), effort (paggaha), awareness (upaṭṭhāna), equanimity (upekkhā) and subtle longing for them (nikanti). The nine are not bad in themselves; nikanti defiles."
+  ru:
+    reading: випассанупаккиле́са
+    translation: несовершенства прозрения
+    explanation: 'Десять ловушек ранней стадии udayabbaya-ñāṇa (по Paṭisambhidāmagga и Visuddhimagga): свет (obhāsa), знание (ñāṇa), восторг (pīti), умиротворённость (passaddhi), блаженство (sukha), убеждённость (adhimokkha), усилие (paggaha), осознанность (upaṭṭhāna), невозмутимость (upekkhā) и тонкое влечение к ним (nikanti). Сами по себе девять из них не плохи — загрязняет nikanti.'
+  parents:
+  - maggāmagga-ñāṇadassana-visuddhi
+  children: []
+  see_also:
+  - udayabbaya-ñāṇa
+  opposites: []
+  nid: 1795830964620
+  cid: 1795830964621
+  guid: 'r>%LO=>yN5'
+- term: paṭipadā-ñāṇadassana-visuddhi
+  en:
+    reading: paṭípadā-ñāṇadássana-visúddhi
+    translation: "purification through knowledge and vision of the path of practice"
+    explanation: "It is the sixth purification: nine knowledges, from the mature phase of udayabbaya-ñāṇa to anuloma-ñāṇa."
+  ru:
+    reading: пати́пада-ньянада́ссана-вису́ддхи
+    translation: очищение знанием и видением хода практики
+    explanation: '6-е очищение: девять знаний — от зрелого udayabbaya-ñāṇa до anuloma-ñāṇa.'
+  parents:
+  - satta visuddhiyo
+  children:
+  - udayabbaya-ñāṇa
+  - bhaṅga-ñāṇa
+  - bhaya-ñāṇa
+  - ādīnava-ñāṇa
+  - nibbidā-ñāṇa
+  - muñcitukamyatā-ñāṇa
+  - paṭisaṅkhā-ñāṇa
+  - saṅkhārupekkhā-ñāṇa
+  - anuloma-ñāṇa
+  see_also: []
+  opposites: []
+  nid: 1795830964622
+  cid: 1795830964623
+  guid: 'y#/*^^&t2J'
+- term: udayabbaya-ñāṇa
+  en:
+    reading: udayábbaya-ñā́ṇa
+    translation: "knowledge of arising and passing away"
+    explanation: "It is the fourth stage of insight: arising and passing away are seen clearly. In the early phase (the fifth purification, according to the Visuddhimagga), the imperfections of insight (vipassanupakkilesa) occur: light (obhāsa), rapture (pīti) and tranquility (passaddhi); they must not be clung to. The mature phase belongs to the sixth purification."
+  ru:
+    reading: удая́ббая-нья́на
+    translation: знание возникновения и исчезновения
+    explanation: '4-я ступень: ясно видно возникновение и исчезновение. В ранней фазе (по Visuddhimagga — 5-е очищение) бывают свет (obhāsa), восторг (pīti), умиротворённость (passaddhi) — «несовершенства прозрения» (vipassanupakkilesa), за которые нельзя цепляться; зрелая фаза относится к 6-му очищению.'
+  parents:
+  - vipassanā-ñāṇa
+  - maggāmagga-ñāṇadassana-visuddhi
+  - paṭipadā-ñāṇadassana-visuddhi
+  children: []
+  see_also:
+  - udayabbaya
+  - vipassanupakkilesa
+  opposites: []
+  nid: 1795830964624
+  cid: 1795830964625
+  guid: 'y#8#6T;hq('
+- term: bhaṅga-ñāṇa
+  en:
+    reading: bháṅga-ñā́ṇa
+    translation: "knowledge of dissolution"
+    explanation: "It is the fifth stage of insight: only the disappearance of phenomena is noticed; in the Goenka tradition, the solidity of the body dissolves."
+  ru:
+    reading: бха́нга-нья́на
+    translation: знание растворения
+    explanation: '5-я ступень: заметно лишь исчезновение явлений; у Гое́нки — плотность тела растворяется.'
+  parents:
+  - vipassanā-ñāṇa
+  - paṭipadā-ñāṇadassana-visuddhi
+  children: []
+  see_also:
+  - bhaṅga
+  opposites: []
+  nid: 1795830964626
+  cid: 1795830964627
+  guid: 'sq}::6;bA/'
+- term: bhaya-ñāṇa
+  en:
+    reading: bháya-ñā́ṇa
+    translation: "knowledge of things as fearful (knowledge of fear)"
+    explanation: "It is the sixth stage of insight: everything that disappears is seen as frightening."
+  ru:
+    reading: бха́я-нья́на
+    translation: знание ужаса
+    explanation: '6-я ступень: всё исчезающее видится пугающим.'
+  parents:
+  - vipassanā-ñāṇa
+  - paṭipadā-ñāṇadassana-visuddhi
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964628
+  cid: 1795830964629
+  guid: 'r@eeiRiNGE'
+- term: ādīnava-ñāṇa
+  en:
+    reading: ādī́nava-ñā́ṇa
+    translation: "knowledge of things as dangerous (knowledge of danger)"
+    explanation: "It is the seventh stage of insight: flaw and danger are seen in conditioned phenomena (saṅkhārā)."
+  ru:
+    reading: ади́нава-нья́на
+    translation: знание опасности
+    explanation: '7-я ступень: в обусловленных явлениях (saṅkhārā) виден изъян и опасность.'
+  parents:
+  - vipassanā-ñāṇa
+  - paṭipadā-ñāṇadassana-visuddhi
+  children: []
+  see_also:
+  - dukkha
+  opposites: []
+  nid: 1795830964630
+  cid: 1795830964631
+  guid: 'c&5m9Qy<%V'
+- term: nibbidā-ñāṇa
+  en:
+    reading: níbbidā-ñā́ṇa
+    translation: "knowledge of disenchantment"
+    explanation: "It is the eighth stage of insight: one grows weary of all conditioned phenomena (saṅkhārā) and disillusioned with them."
+  ru:
+    reading: ни́ббида-нья́на
+    translation: знание разочарования
+    explanation: '8-я ступень: пресыщение и отрезвление по отношению ко всему обусловленному (saṅkhārā).'
+  parents:
+  - vipassanā-ñāṇa
+  - paṭipadā-ñāṇadassana-visuddhi
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964632
+  cid: 1795830964633
+  guid: 'i:>SR>J)E7'
+- term: muñcitukamyatā-ñāṇa
+  en:
+    reading: muñcitukámyatā-ñā́ṇa
+    translation: "knowledge of the desire for release"
+    explanation: "It is the ninth stage of insight: a strong urge to break out of the cycle of formations (saṅkhārā)."
+  ru:
+    reading: мунчитука́мьята-нья́на
+    translation: знание желания освободиться
+    explanation: '9-я ступень: сильное стремление вырваться из круговорота формирований (saṅkhārā).'
+  parents:
+  - vipassanā-ñāṇa
+  - paṭipadā-ñāṇadassana-visuddhi
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964634
+  cid: 1795830964635
+  guid: 'po,&kTi)!Y'
+- term: paṭisaṅkhā-ñāṇa
+  en:
+    reading: paṭisáṅkhā-ñā́ṇa
+    translation: "knowledge of reflection"
+    explanation: "It is the tenth stage of insight: phenomena are examined again through the three characteristics (tilakkhaṇa); the stage is often hard."
+  ru:
+    reading: патиса́нкха-нья́на
+    translation: знание повторного рассмотрения
+    explanation: '10-я ступень: явления снова исследуются через три характеристики (tilakkhaṇa); часто бывает тяжёлой.'
+  parents:
+  - vipassanā-ñāṇa
+  - paṭipadā-ñāṇadassana-visuddhi
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964636
+  cid: 1795830964637
+  guid: 'DL}o69~2rk'
+- term: saṅkhārupekkhā-ñāṇa
+  en:
+    reading: saṅkhārupékkhā-ñā́ṇa
+    translation: "knowledge of equanimity toward formations"
+    explanation: "It is the eleventh stage of insight: an even, easy observation without craving (rāga) or aversion (dosa)."
+  ru:
+    reading: санкхарупе́ккха-нья́на
+    translation: знание невозмутимости в отношении формирований
+    explanation: '11-я ступень: ровное, лёгкое наблюдение без влечения (rāga) и отвращения (dosa).'
+  parents:
+  - vipassanā-ñāṇa
+  - paṭipadā-ñāṇadassana-visuddhi
+  children: []
+  see_also:
+  - upekkhā
+  opposites: []
+  nid: 1795830964638
+  cid: 1795830964639
+  guid: 'N9ma*FR_`H'
+- term: anuloma-ñāṇa
+  en:
+    reading: anulóma-ñā́ṇa
+    translation: "knowledge of conformity"
+    explanation: "It is the twelfth stage of insight: insight in accord with the earlier knowledges and with the truths (sacca); gotrabhū and the path (magga) come after it."
+  ru:
+    reading: ануло́ма-нья́на
+    translation: знание соответствия
+    explanation: '12-я ступень: прозрение, согласное с предыдущими знаниями и с истинами (sacca); за ним следуют gotrabhū и путь (magga).'
+  parents:
+  - vipassanā-ñāṇa
+  - paṭipadā-ñāṇadassana-visuddhi
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964640
+  cid: 1795830964641
+  guid: 'PeM{qpLu{G'
+- term: ñāṇadassana-visuddhi
+  en:
+    reading: ñāṇadássana-visúddhi
+    translation: "purification by knowledge and vision"
+    explanation: "It is the seventh purification: the supramundane knowledge of the path (magga-ñāṇa). Knowledge of change of lineage (gotrabhū-ñāṇa) stands on the threshold of the path knowledge; the fruit (phala-ñāṇa) and reviewing knowledge follow it."
+  ru:
+    reading: ньянада́ссана-вису́ддхи
+    translation: очищение знанием и видением
+    explanation: '7-е очищение: знание надмирского пути (magga-ñāṇa). Знание смены рода (gotrabhū-ñāṇa) стоит на пороге, а плод (phala-ñāṇa) и обзор следуют за ним.'
+  parents:
+  - satta visuddhiyo
+  children:
+  - magga-ñāṇa
+  see_also:
+  - lokuttara
+  - nibbāna
+  opposites: []
+  nid: 1795830964642
+  cid: 1795830964643
+  guid: 's&PxJfxKDQ'
+- term: magga-ñāṇa
+  en:
+    reading: mágga-ñā́ṇa
+    translation: "knowledge of the path"
+    explanation: "It is the fourteenth stage of insight: the moment when the fetters (saṃyojana) are cut off."
+  ru:
+    reading: ма́гга-нья́на
+    translation: знание пути
+    explanation: '14-я ступень: момент, когда оковы (saṃyojana) отсекаются.'
+  parents:
+  - vipassanā-ñāṇa
+  - ñāṇadassana-visuddhi
+  children: []
+  see_also:
+  - saṃyojana
+  - nibbāna
+  - sotāpatti
+  - lokuttara
+  - paṭivedha
+  - aṭṭha purisapuggalā
+  opposites: []
+  nid: 1795830964644
+  cid: 1795830964645
+  guid: 'FhoXE~aszj'
+- term: sotāpatti
+  en:
+    reading: sotāpátti
+    translation: "stream entry"
+    explanation: "First stage of awakening: at the path (magga) moment the first three fetters (saṃyojana) fall away and nibbāna is experienced; the fruit (phala) follows at once. The stream is the Noble Eightfold Path (SN 55.5). A stream-enterer shows unshakeable confidence (aveccappasāda) in Buddha, Dhamma and Saṅgha and flawless morality (ariyakantāni sīlāni)."
+  ru:
+    reading: сотапа́тти
+    translation: вхождение в поток
+    explanation: 'Первая ступень пробуждения: в мгновение пути (magga) отпадают первые три оковы (saṃyojana) и переживается нибба́на (nibbāna); плод (phala) следует сразу за ним. «Поток» — благородный восьмеричный путь (SN 55.5). Признаки вошедшего: непоколебимое доверие (aveccappasāda) к Бу́дде, Дха́мме и Са́нгхе и безупречная нравственность (ariyakantāni sīlāni).'
+  parents:
+  - section: Insight
+  children:
+  - sotāpattiyaṅga
+  - cattāri sotāpannassa aṅgāni
+  see_also:
+  - sotāpanna
+  - dhamma-cakkhu
+  - magga-ñāṇa
+  - phala-ñāṇa
+  - lokuttara
+  - ariyo aṭṭhaṅgiko maggo
+  opposites: []
+  nid: 1795830964646
+  cid: 1795830964647
+  guid: 'g.r`pVuqjm'
+- term: sotāpattiyaṅga
+  en:
+    reading: sotāpattiyáṅga
+    translation: "factor of stream entry"
+    explanation: "In SN 55.5, the term names four conditions for stream entry: association with good people, hearing the true Dhamma, wise attention and practice in accord with the Dhamma. In other suttas of SN 55, it names the four qualities of a stream-enterer, listed in DN 33 as cattāri sotāpannassa aṅgāni."
+  ru:
+    reading: сотапаттия́нга
+    translation: четыре фактора вхождения в поток
+    explanation: 'Условия, ведущие к вхождению в поток (SN 55.5): общение с благими людьми (sappurisa-saṃseva), слушание истинной Дха́ммы (saddhammassavana), мудрое внимание (yoniso manasikāra) и практика в согласии с Дха́ммой (dhammānudhammappaṭipatti). В других су́ттах SN 55 тем же словом названы четыре качества вошедшего в поток (в DN 33 — cattāri sotāpannassa aṅgāni).'
+  parents:
+  - sotāpatti
+  children:
+  - sappurisa-saṃseva
+  - saddhammassavana
+  - yoniso manasikāra
+  - dhammānudhammappaṭipatti
+  see_also:
+  - cattāri sotāpannassa aṅgāni
+  opposites: []
+  nid: 1795830964648
+  cid: 1795830964649
+  guid: 'Qk]X)};YVd'
+- term: sappurisa-saṃseva
+  en:
+    reading: sappúrisa-saṃséva
+    translation: "association with good people"
+    explanation: "It is the first factor of stream entry: closeness to those who know and practice the Dhamma—to a spiritual guide (kalyāṇamitta)."
+  ru:
+    reading: саппу́риса-самсе́ва
+    translation: общение с благими людьми
+    explanation: 'Первый фактор вхождения в поток: близость к тем, кто знает и практикует Дха́мму, — к благому другу (kalyāṇamitta).'
+  parents:
+  - sotāpattiyaṅga
+  children: []
+  see_also:
+  - kalyāṇamitta
+  opposites: []
+  nid: 1795830964650
+  cid: 1795830964651
+  guid: 'gJ/$UMD~h='
+- term: saddhammassavana
+  en:
+    reading: saddhammassávana
+    translation: "hearing the true Dhamma"
+    explanation: "It is the second factor of stream entry: hearing the teaching, which on a Vipassana course means the evening Dhamma talks; it is the basis of received wisdom (sutamayā paññā)."
+  ru:
+    reading: саддхаммасса́вана
+    translation: слушание истинной Дха́ммы
+    explanation: 'Второй фактор: слушать учение — на курсе это вечерние беседы; основа мудрости услышанного (sutamayā paññā).'
+  parents:
+  - sotāpattiyaṅga
+  children: []
+  see_also:
+  - sutamayā paññā
+  - pariyatti
+  opposites: []
+  nid: 1795830964652
+  cid: 1795830964653
+  guid: 'uA}o`l@Xd@'
+- term: dhammānudhammappaṭipatti
+  en:
+    reading: dhammānudhammappaṭipátti
+    translation: "practice in accord with the Dhamma"
+    explanation: "It is the fourth factor of stream entry: living and practicing as the Dhamma teaches, from morality (sīla) to insight (vipassanā)."
+  ru:
+    reading: дхамманудхаммаппатипа́тти
+    translation: практика в согласии с Дха́ммой
+    explanation: 'Четвёртый фактор: жить и практиковать так, как учит Дха́мма, — от нравственности (sīla) до прозрения (vipassanā).'
+  parents:
+  - sotāpattiyaṅga
+  children: []
+  see_also:
+  - paṭipatti
+  opposites: []
+  nid: 1795830964654
+  cid: 1795830964655
+  guid: 'x#>MIs<-39'
+- term: cattāri sotāpannassa aṅgāni
+  en:
+    reading: cattā́ri sotāpannássa aṅgā́ni
+    translation: "four qualities of a stream-enterer"
+    explanation: "In DN 33, they are unshakeable confidence (aveccappasāda) in Buddha, Dhamma and Saṅgha and morality dear to the noble ones (ariyakantāni sīlāni). There they differ from the four conditions for stream entry (sotāpattiyaṅga); in other suttas, the qualities themselves carry the same name."
+  ru:
+    reading: чатта́ри сотапанна́сса анга́ни
+    translation: четыре качества вошедшего в поток
+    explanation: 'DN 33: непоколебимое доверие (aveccappasāda) к Бу́дде, Дха́мме и Са́нгхе и нравственность, дорогая благородным (ariyakantāni sīlāni). Там они отличаются от четырёх условий вхождения в поток (sotāpattiyaṅga); в других су́ттах эти качества сами названы тем же словом.'
+  parents:
+  - sotāpatti
+  children: []
+  see_also:
+  - sotāpanna
+  - sotāpattiyaṅga
+  - tiratana
+  - sīla
+  opposites: []
+  nid: 1795830964656
+  cid: 1795830964657
+  guid: 'n4U,Sq?ld|'
+- term: dhamma-cakkhu
+  en:
+    reading: dhámma-cákkhu
+    translation: "Dhamma eye"
+    explanation: "It is the insight with which one enters the stream: whatever is subject to arising is subject to cessation as well (yaṃ kiñci samudayadhammaṃ, sabbaṃ taṃ nirodhadhammaṃ). SN 56.11 describes in this way the awakening of Koṇḍañña, the first stream-enterer."
+  ru:
+    reading: дха́мма-ча́ккху
+    translation: око Дха́ммы
+    explanation: 'Прозрение, с которым входят в поток: всё, чему свойственно возникать, свойственно и прекращаться (yaṃ kiñci samudayadhammaṃ, sabbaṃ taṃ nirodhadhammaṃ). Так в SN 56.11 описано пробуждение Конда́ньи (Koṇḍañña) — первого вошедшего в поток.'
+  parents:
+  - section: Insight
+  children: []
+  see_also:
+  - anicca
+  - sotāpanna
+  - sotāpatti
+  - Dhammacakkappavattana Sutta
+  opposites: []
+  nid: 1795830964658
+  cid: 1795830964659
+  guid: 'sW;%`dUX+E'
+- term: vimokkha-mukha
+  en:
+    reading: vimókkha-múkha
+    translation: "three gateways to liberation"
+    explanation: "Contemplation of impermanence (anicca) leads to signless liberation, contemplation of unsatisfactoriness (dukkha) to undirected liberation, and contemplation of non-self (anattā) to the liberation of emptiness (Visuddhimagga, ch. 21)."
+  ru:
+    reading: вимо́ккха-му́кха
+    translation: три двери освобождения
+    explanation: Созерцание непостоянства (anicca) ведёт к беспризнаковому освобождению, неудовлетворительности (dukkha) — к ненаправленному, безличности (anattā) — к пустотному (Visuddhimagga, гл. 21).
+  parents:
+  - section: Insight
+  children:
+  - suññatā
+  - animitta
+  - appaṇihita
+  see_also:
+  - tilakkhaṇa
+  - nibbāna
+  opposites: []
+  nid: 1795830964660
+  cid: 1795830964661
+  guid: 'I,yVRPRRRK'
+- term: suññatā
+  en:
+    reading: súññatā
+    translation: "emptiness"
+    explanation: "Phenomena are empty of a self and of what belongs to a self. It is the gateway to liberation through contemplation of non-self (anattā)."
+  ru:
+    reading: су́ннята
+    translation: пустотность
+    explanation: Явления пусты от «я» и принадлежащего «я». Дверь освобождения через созерцание безличности (anattā).
+  parents:
+  - vimokkha-mukha
+  children: []
+  see_also:
+  - anattā
+  opposites: []
+  nid: 1795830964662
+  cid: 1795830964663
+  guid: 'Ht%>{+]m@2'
+- term: animitta
+  en:
+    reading: animítta
+    translation: "signless"
+    explanation: "It is liberation without the sign (nimitta) of permanence: the gateway through contemplation of impermanence (anicca)."
+  ru:
+    reading: аними́тта
+    translation: беспризнаковое
+    explanation: 'Освобождение без «знака» (nimitta) постоянства: дверь через созерцание непостоянства (anicca).'
+  parents:
+  - vimokkha-mukha
+  children: []
+  see_also:
+  - anicca
+  - nimitta
+  opposites: []
+  nid: 1795830964664
+  cid: 1795830964665
+  guid: 'N(ooibr&x9'
+- term: appaṇihita
+  en:
+    reading: appaṇíhita
+    translation: "desireless (undirected)"
+    explanation: "It is liberation without striving for anything conditioned: the gateway through contemplation of unsatisfactoriness (dukkha)."
+  ru:
+    reading: аппани́хита
+    translation: ненаправленное
+    explanation: 'Освобождение без стремления к чему-либо обусловленному: дверь через созерцание неудовлетворительности (dukkha).'
+  parents:
+  - vimokkha-mukha
+  children: []
+  see_also:
+  - dukkha
+  opposites: []
+  nid: 1795830964666
+  cid: 1795830964667
+  guid: 'g4DZ`&^[<_'
+- term: lokuttara
+  en:
+    reading: lokúttara
+    translation: "supramundane (beyond the world)"
+    explanation: "It lies beyond the sensual, form and formless worlds. According to the Abhidhamma, there are nine supramundane dhammas: four paths (magga), four fruits (phala) and nibbāna. Everything before the path, including those insight knowledges (vipassanā-ñāṇa) that prepare it, is mundane."
+    glosses:
+      lokiya: "mundane"
+  ru:
+    reading: локу́ттара
+    translation: надмирское
+    explanation: 'Выходящее за пределы трёх миров: чувственного, тонкоматериального и нематериального. По Абхидха́мме это девять надмирских дха́мм: четыре пути (magga), четыре плода (phala) и нибба́на. Всё до пути, включая те из знаний прозрения, что подготавливают путь, — мирское.'
+    glosses:
+      lokiya: мирское
+  parents:
+  - section: Insight
+  children: []
+  see_also:
+  - nibbāna
+  - magga-ñāṇa
+  - phala-ñāṇa
+  - asaṅkhata
+  - ñāṇadassana-visuddhi
+  - sotāpatti
+  opposites:
+  - term: lokiya
+  nid: 1795830964668
+  cid: 1795830964669
+  guid: 'u=PyZqd{w='
+- term: cattāri purisayugāni
+  en:
+    reading: cattā́ri purisayugā́ni
+    translation: "four pairs of men (four pairs of persons)"
+    explanation: "There are four pairs of noble disciples: at each of the four stages, one is on the way to the fruit (paṭipanno) and one has reached it. This comes from the formula of the Saṅgha in DN 33. Together, they make the eight persons (aṭṭha purisapuggalā)."
+  ru:
+    reading: чатта́ри пурисаюга́ни
+    translation: четыре пары
+    explanation: 'Четыре пары благородных учеников: на каждой из четырёх ступеней — идущий к плоду (paṭipanno) и достигший его; из формулы Са́нгхи (DN 33). Вместе — «восемь личностей» (aṭṭha purisapuggalā).'
+  parents:
+  - section: Insight
+  children: []
+  see_also:
+  - ariya-puggala
+  - aṭṭha purisapuggalā
+  - Saṅgha
+  - sotāpanna
+  - arahant
+  opposites: []
+  nid: 1795830964670
+  cid: 1795830964671
+  guid: 'sGIYg?H$8&'
+- term: aṭṭha purisapuggalā
+  en:
+    reading: áṭṭha purisapúggalā
+    translation: "eight kinds of individuals (eight persons)"
+    explanation: "There are eight noble persons: four who are on the way to the fruit (on the path, magga) and four who have reached the fruit (phala); they are the same four pairs (cattāri purisayugāni). This is how DN 33 describes the noble Saṅgha."
+  ru:
+    reading: а́ттха пурисапу́ггала
+    translation: восемь личностей
+    explanation: 'Восемь благородных личностей: четверо идущих к плоду (на пути, magga) и четверо достигших плода (phala) — те же четыре пары (cattāri purisayugāni). Так в DN 33 описана благородная Са́нгха.'
+  parents:
+  - section: Insight
+  children: []
+  see_also:
+  - cattāri purisayugāni
+  - ariya-puggala
+  - Saṅgha
+  - magga-ñāṇa
+  - phala-ñāṇa
+  opposites: []
+  nid: 1795830964672
+  cid: 1795830964673
+  guid: 'D4]^|vTm/l'

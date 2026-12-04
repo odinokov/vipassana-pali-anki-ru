@@ -1,0 +1,464 @@
+# Sourced glossary of subdeck 5 (Defilements): one entry per card of dict/5-Defilements.yaml.
+# It is the citation record of the English card text. It is not a build input: build.py never reads it.
+# Rules: STYLE.md. Sources: sources.yaml. Renderings are in own words; no text is copied from any source.
+# `en` is the translation line; it is composed from `tradition` and `literal`. `facts` lists each fact claim of the explanation with its source item; it is empty when the explanation makes none.
+# `options` (status choice): A and B; the top level repeats A. A source item may carry `printed_as`: the Pāli spelling the book prints, when it differs from the term (that form is accepted).
+
+section: {en: Defilements, src: names-p4, loc: §2}
+
+entries:
+- term: kilesa
+  nid: 1795830964442
+  en: mental defilement (impurity; unwholesome mental state)
+  tradition: mental defilement
+  literal: impurity; unwholesome mental state
+  sources:
+  - {src: goenka-ds, loc: p. 84, for: tradition, pdf: 96}
+  - {src: vri-ubakhin-journal, loc: p. 71, for: tradition, pdf: 85}
+  - {src: dpd, loc: s.v. kilesa 1, for: literal, id: 21877}
+  status: ok
+  note: Hart has no entry of its own; the Goenka glossary and the Journal render it as mental defilements. The bracket follows DPD.
+  facts: []
+- term: akusala-mūla
+  nid: 1795830964444
+  en: unwholesome roots
+  tradition: null
+  literal: unwholesome roots
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 11, for: sense, pdf: 34, printed_as: Akusalamūla}
+  - {src: dpd, loc: s.v. akusalamūla, for: literal, id: 257}
+  status: ok
+  note: Own wording after DPD. The Manuals print main immoral roots beside the Pāli, which goes to this note; the number three is in the Russian line only. The card pairs with kusala-mūla.
+  facts:
+  - claim: There are three unwholesome roots
+    sources:
+    - {src: sc, loc: DN 33, for: fact}
+  - claim: An unwholesome moment has only one or two roots
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 55, for: fact, pdf: 78}
+    - {src: vri-ledi-manuals, loc: p. 56, for: fact, pdf: 79}
+- term: lobha
+  nid: 1795830964446
+  en: greed (wanting, covetousness)
+  tradition: greed
+  literal: wanting, covetousness
+  sources:
+  - {src: vri-gotama, loc: p. 19, for: tradition, pdf: 24}
+  - {src: goenka-ds, loc: p. 84, for: sense, pdf: 96}
+  - {src: dpd, loc: s.v. lobha, for: literal, id: 56100}
+  status: ok
+  note: Gotama prints greed beside the Pāli; the Goenka glossary prints craving, which goes to this note and stays with taṇhā and rāga.
+  facts:
+  - claim: pleasant sensation leads to craving
+    sources:
+    - {src: vri-ubakhin-journal, loc: p. 120, for: fact, pdf: 134}
+  - claim: lobha means craving, synonym of rāga
+    sources:
+    - {src: goenka-ds, loc: p. 84, for: fact, pdf: 96}
+- term: dosa
+  nid: 1795830964448
+  en: aversion; hatred (ill will)
+  tradition: aversion; hatred
+  literal: ill will
+  sources:
+  - {src: vri-mahasati, loc: sec. Cittānupassanā, for: tradition}
+  - {src: goenka-ds, loc: p. 84, for: tradition, pdf: 96}
+  - {src: goenka-ds, loc: p. 4, for: tradition, pdf: 16}
+  - {src: vri-gotama, loc: p. 19, for: tradition, pdf: 24}
+  - {src: dpd, loc: s.v. dosa 1.1, for: literal, id: 34211}
+  status: ok
+  note: The mahasati edition renders the mind with dosa as the mind with aversion; the Goenka books add hatred, which matches the second Russian word.
+  facts:
+  - claim: unpleasant sensation leads to aversion
+    sources:
+    - {src: vri-ubakhin-journal, loc: p. 120, for: fact, pdf: 134}
+    - {src: goenka-ds, loc: p. 84, for: fact, pdf: 96}
+- term: moha
+  nid: 1795830964450
+  en: delusion (confusion)
+  tradition: delusion
+  literal: confusion
+  sources:
+  - {src: vri-mahasati, loc: sec. Cittānupassanā, for: tradition}
+  - {src: goenka-ds, loc: p. 85, for: tradition, pdf: 97}
+  - {src: vri-gotama, loc: p. 19, for: tradition, pdf: 24}
+  - {src: dpd, loc: s.v. moha 1, for: literal, id: 53383}
+  status: ok
+  note: The mahasati edition renders the mind with moha as the mind with delusion. The Goenka glossary pairs it with ignorance as a second word.
+  facts: []
+- term: ahirika
+  nid: 1795830964452
+  en: shamelessness (lack of conscience)
+  tradition: shamelessness
+  literal: lack of conscience
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 10, for: tradition, pdf: 33}
+  - {src: vri-ledi-manuals, loc: p. 11, for: tradition, pdf: 34}
+  - {src: dpd, loc: s.v. ahirika 2, for: literal, id: 10904}
+  status: ok
+  note: Only the Manuals print the term, and they give shamelessness. The free opposite hirī is glossed below.
+  facts: []
+- term: anottappa
+  nid: 1795830964454
+  en: recklessness (no dread of wrongdoing)
+  tradition: recklessness
+  literal: no dread of wrongdoing
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 10, for: tradition, pdf: 33}
+  - {src: vri-ledi-manuals, loc: p. 11, for: tradition, pdf: 34}
+  - {src: dpd, loc: s.v. anottappa, for: literal, id: 5588}
+  status: ok
+  note: The Manuals give recklessness for the term and moral dread for its opposite ottappa. The literal part follows the DPD sense of fearlessness toward wrongdoing.
+  facts: []
+- term: rāga
+  nid: 1795830964456
+  en: craving (passion, attachment)
+  tradition: craving
+  literal: passion, attachment
+  in_compounds: passion
+  sources:
+  - {src: vri-mahasati, loc: sec. Cittānupassanā, for: tradition}
+  - {src: goenka-ds, loc: p. 86, for: tradition, pdf: 98}
+  - {src: dpd, loc: s.v. rāga 1.1, for: literal, id: 54789}
+  status: ok
+  note: The mahasati edition renders the mind with rāga as the mind with craving and the Goenka glossary gives craving, which stays the card. The four compounds use passion, the DPD sense; the Manuals also say sensual passion.
+  facts:
+  - claim: pleasant sensation leads to craving
+    sources:
+    - {src: vri-ubakhin-journal, loc: p. 120, for: fact, pdf: 134}
+    - {src: goenka-ds, loc: p. 86, for: fact, pdf: 98}
+- term: anusaya
+  nid: 1795830964458
+  en: dormant mental impurity (latent tendency)
+  tradition: dormant mental impurity
+  literal: latent tendency
+  sources:
+  - {src: hart-aol, loc: p. 149, for: tradition, pdf: 154}
+  - {src: dpd, loc: s.v. anusaya, for: literal, id: 5217}
+  status: ok
+  note: Hart glosses it as the unconscious mind and as dormant impurity; the Goenka books say latent defilement only for the pair anusaya kilesa. The Russian latent tendencies is the same idea.
+  facts:
+  - claim: Craving, repugnance, ignorance underlie pleasant, painful, neutral sensation
+    sources:
+    - {src: sc, loc: MN 44, for: fact}
+  - claim: They do not underlie these sensations in every case
+    sources:
+    - {src: sc, loc: MN 44, for: fact}
+- term: diṭṭhi
+  nid: 1795830964460
+  en: view
+  tradition: null
+  literal: view
+  in_compounds: view
+  sources:
+  - {src: dpd, loc: s.v. diṭṭhi 1, for: literal, id: 32479}
+  status: ok
+  note: No local book renders the bare word; view is the DPD sense and fits every compound, and it was chosen over understanding.
+  facts: []
+- term: bhavarāga
+  nid: 1795830964462
+  en: passion for becoming
+  tradition: null
+  literal: passion for becoming
+  sources:
+  - {src: dpd, loc: s.v. bhavarāga, for: literal, id: 49579}
+  status: ok
+  note: Own wording after DPD. No local book prints the Pāli. The Journal glossary only lists the two fetters of craving for the material and immaterial worlds, which is not this word alone; the part bhava follows the core rendering.
+  facts:
+  - claim: desire for continued existence is the sixth of seven underlying tendencies
+    sources:
+    - {src: sc, loc: AN 7.11, for: fact}
+  - claim: developed perception of impermanence ends desire for sensual pleasure, form, rebirth
+    sources:
+    - {src: sc, loc: SN 22.102, for: fact}
+- term: āsava
+  nid: 1795830964464
+  en: mental impurity (outflow)
+  tradition: mental impurity
+  literal: outflow
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 221, for: tradition, pdf: 244}
+  - {src: dpd, loc: s.v. āsava 1.2, for: literal, id: 12812}
+  status: ok
+  note: The Manuals gloss it as a mental impurity; the Russian line adds the deep-rooted nuance. The literal image of flowing out is the Russian quoted word.
+  facts:
+  - claim: 'three defilements named: sensuality, continued existence, ignorance'
+    sources:
+    - {src: sc, loc: DN 33, for: fact}
+- term: nīvaraṇa
+  nid: 1795830964466
+  en: hindrance (covering, obstacle)
+  tradition: hindrance
+  literal: covering, obstacle
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Nīvaraṇapabbaṃ, for: tradition}
+  - {src: goenka-ds, loc: p. 85, for: tradition, pdf: 97}
+  - {src: dpd, loc: s.v. nīvaraṇa 1, for: literal, id: 38615}
+  status: ok
+  note: The mahasati edition renders the five as hindrances, as does the Goenka glossary. The Russian line carries the number five, which is not a conflict; the literal part gives the covering and blocking image of the DPD.
+  facts:
+  - claim: There are five hindrances
+    sources:
+    - {src: sc, loc: MN 10, for: fact}
+    - {src: goenka-ds, loc: p. 85, for: fact, pdf: 97}
+  - claim: 'One knows a hindrance: present, arising, given up, not recurring'
+    sources:
+    - {src: sc, loc: MN 10, for: fact}
+    - {src: goenka-ssd, loc: p. 61, for: fact, pdf: 79}
+- term: kāmacchanda
+  nid: 1795830964468
+  en: sense desire (wish for sensual pleasure)
+  tradition: sense desire
+  literal: wish for sensual pleasure
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Nīvaraṇapabbaṃ, for: tradition}
+  - {src: goenka-ssd, loc: p. 111, for: tradition, pdf: 129}
+  - {src: dpd, loc: s.v. kāmacchanda, for: literal, id: 20982}
+  status: ok
+  note: The mahasati edition renders it as sense desire; the Goenka glossary of the Discourses agrees. The Goenka-ds glossary says craving instead, a wider word kept for taṇhā.
+  facts: []
+- term: byāpāda
+  nid: 1795830964470
+  en: aversion (ill will; malevolence)
+  tradition: aversion
+  literal: ill will; malevolence
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Nīvaraṇapabbaṃ, for: tradition}
+  - {src: vri-ledi-manuals, loc: p. 11, for: sense, pdf: 34}
+  - {src: dpd, loc: s.v. byāpāda, for: literal, id: 48843}
+  status: ok
+  note: The mahasati edition renders the hindrance as aversion, the same word as for dosa; the Manuals print the hyphenated ill-will beside the Pāli, which is the Russian sense. DPD adds malevolence.
+  facts: []
+- term: thīna-middha
+  nid: 1795830964472
+  en: sloth and torpor (dullness and drowsiness)
+  tradition: sloth and torpor
+  literal: dullness and drowsiness
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Nīvaraṇapabbaṃ, for: tradition}
+  - {src: vri-ubakhin-journal, loc: p. 70, for: tradition, pdf: 84}
+  - {src: dpd, loc: s.v. thīnamiddha, for: literal, id: 31516}
+  status: ok
+  note: Both the mahasati edition and the Journal give sloth and torpor. The Russian line says weakness and sleepiness, which is a close synonym.
+  facts: []
+- term: thīna
+  nid: 1795830964751
+  en: sloth (dullness)
+  tradition: sloth
+  literal: dullness
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 10, for: tradition, pdf: 33}
+  - {src: dpd, loc: s.v. thīna 1, for: literal, id: 31514}
+  status: ok
+  note: The Manuals list thīna as sloth among the immoral mental properties; DPD gives dullness first. This card was added after the first card list.
+  facts:
+  - claim: Thīna is slothfulness, dullness of the mind
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 11, for: fact, pdf: 34}
+    - {src: dpd, loc: s.v. thīna 1, for: fact}
+  - claim: Thīna with middha is the third hindrance
+    sources:
+    - {src: goenka-ds, loc: p. 85, for: fact, pdf: 97}
+  - claim: 'Commentary: thīna is sickness of mind, middha of mental factors'
+    sources:
+    - {src: dpd, loc: s.v. thīna 1, for: fact}
+- term: uddhacca-kukkucca
+  nid: 1795830964474
+  en: agitation and remorse (restlessness and uneasiness)
+  tradition: agitation and remorse
+  literal: restlessness and uneasiness
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Nīvaraṇapabbaṃ, for: tradition}
+  - {src: dpd, loc: s.v. uddhaccakukkucca, for: literal, id: 15178}
+  status: ok
+  note: The mahasati edition gives agitation and remorse; the part uddhacca keeps the core rendering agitation.
+  facts: []
+- term: saṃyojana
+  nid: 1795830964476
+  en: fetter; bondage (lit. “binding together”)
+  tradition: fetter; bondage
+  literal: binding together
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Āyatanapabbaṃ, for: tradition}
+  - {src: goenka-ssd, loc: p. 116, for: tradition, pdf: 134}
+  - {src: dpd, loc: s.v. saṃyojana 1, for: literal, id: 61682}
+  status: ok
+  note: The mahasati edition renders it as bondage and the Goenka glossary as bond or fetter, which is the Russian shackle. The number ten belongs to the list of ten, not to the word.
+  facts:
+  - claim: AN 10.13 names kāmacchanda and byāpāda as fourth and fifth lower fetters
+    sources:
+    - {src: sc, loc: AN 10.13, for: fact}
+  - claim: There are ten fetters
+    sources:
+    - {src: sc, loc: AN 10.13, for: fact}
+- term: sakkāya-diṭṭhi
+  nid: 1795830964478
+  en: belief in a self; view of an existing body
+  tradition: null
+  literal: belief in a self; view of an existing body
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 87, for: sense, pdf: 110}
+  - {src: dpd, loc: s.v. sakkāyadiṭṭhi, for: literal, id: 56433}
+  - {src: dpd, loc: s.v. sakkāya, for: literal, id: 56431}
+  status: ok
+  note: Own wording after DPD. The Manuals print personality belief, which goes to this note. The part diṭṭhi has the core rendering view.
+  facts: []
+- term: vicikicchā
+  nid: 1795830964480
+  en: doubt (uncertainty)
+  tradition: doubt
+  literal: uncertainty
+  sources:
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Nīvaraṇapabbaṃ, for: tradition}
+  - {src: goenka-ssd, loc: p. 62, for: tradition, pdf: 80}
+  - {src: dpd, loc: s.v. vicikicchā, for: literal, id: 67454}
+  status: ok
+  note: The mahasati edition and the Goenka Discourses book both give doubt; the latter adds skepticism.
+  facts: []
+- term: sīlabbata-parāmāsa
+  nid: 1795830964482
+  en: attachment to rites and rituals (lit. “clinging to rites and rules”)
+  tradition: attachment to rites and rituals
+  literal: clinging to rites and rules
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 296, for: tradition, pdf: 310}
+  - {src: vri-ledi-manuals, loc: p. 116, for: sense, pdf: 139, printed_as: sīlabbataparāmāsa}
+  - {src: dpd, loc: s.v. sīlabbataparāmāsa, for: literal, id: 63181}
+  status: ok
+  note: The Journal glossary names the third of the first three fetters as attachment to rites and rituals but does not print the Pāli there; the Manuals print the Pāli with a long phrase on p. 116.
+  facts: []
+- term: kāmarāga
+  nid: 1795830964484
+  en: passion for sensual pleasure
+  tradition: null
+  literal: passion for sensual pleasure
+  sources:
+  - {src: dpd, loc: s.v. kāmarāga, for: literal, id: 21040}
+  status: ok
+  note: Own wording after DPD. No local book prints this word. In the list of five lower fetters the Manuals use kāmacchanda and the Journal glossary says passion, so only the dictionary supports the English.
+  facts:
+  - claim: AN 10.13 lists kāmacchanda in the fourth place of the lower fetters
+    sources:
+    - {src: sc, loc: AN 10.13, for: fact}
+- term: paṭigha
+  nid: 1795830964486
+  en: repugnance (repulsion; striking back)
+  tradition: repugnance
+  literal: repulsion; striking back
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 11, for: tradition, pdf: 34}
+  - {src: dpd, loc: s.v. paṭigha 1, for: literal, id: 40343}
+  status: ok
+  note: The Manuals name it as a second name of dosa and print the one English word repugnance there, broken across two lines of the page; the bracket holds the DPD senses.
+  facts:
+  - claim: AN 10.13 lists byāpāda in the fifth place of the lower fetters
+    sources:
+    - {src: sc, loc: AN 10.13, for: fact}
+- term: rūparāga
+  nid: 1795830964488
+  en: passion for form-realm existence
+  tradition: null
+  literal: passion for form-realm existence
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 116, for: sense, pdf: 139}
+  - {src: dpd, loc: s.v. rūparāga 1, for: literal, id: 55229}
+  status: ok
+  note: Own wording after DPD. The Manuals gloss it by a long phrase about the wish to be reborn in the form world, too long to use as a term. The Journal glossary has a similar long phrase without the Pāli.
+  facts: []
+- term: arūparāga
+  nid: 1795830964490
+  en: passion for formless-realm existence
+  tradition: null
+  literal: passion for formless-realm existence
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 116, for: sense, pdf: 139}
+  - {src: dpd, loc: s.v. arūparāga, for: literal, id: 9086}
+  status: ok
+  note: Own wording after DPD. The Manuals gloss it by a long phrase about the wish to be reborn in the formless world, too long to use as a term, so the English is the literal one.
+  facts: []
+- term: māna
+  nid: 1795830964492
+  en: conceit; pride (comparing oneself)
+  tradition: conceit; pride
+  literal: comparing oneself
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 10, for: tradition, pdf: 33}
+  - {src: vri-ledi-manuals, loc: p. 116, for: tradition, pdf: 139}
+  - {src: vri-ubakhin-journal, loc: p. 76, for: tradition, pdf: 90}
+  - {src: dpd, loc: s.v. māna 1.1, for: literal, id: 52256}
+  status: ok
+  note: The Manuals give conceit in the list of mental properties and pride in the list of fetters; the Journal has conceit. The Russian self-opinion is the same idea.
+  facts:
+  - claim: The I-am conceit lingers after the five lower fetters
+    sources:
+    - {src: sc, loc: SN 22.89, for: fact}
+- term: uddhacca
+  nid: 1795830964494
+  en: agitation
+  tradition: agitation
+  literal: agitation, restlessness
+  in_compounds: agitation
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 10, for: tradition, pdf: 33}
+  - {src: vri-mahasati, loc: sec. Dhammānupassanā – Nīvaraṇapabbaṃ, for: tradition}
+  - {src: goenka-ds, loc: p. 85, for: tradition, pdf: 97}
+  - {src: dpd, loc: s.v. uddhacca, for: literal, id: 15175}
+  status: ok
+  note: The Manuals print agitation beside uddhacca alone; the sutta edition and the Goenka glossary print it for uddhacca-kukkucca. hart-aol is silent, and the Russian restlessness is a near synonym.
+  facts: []
+- term: pañcorambhāgiyāni saṃyojanāni
+  nid: 1795830964496
+  en: five lower fetters
+  tradition: null
+  literal: five lower fetters
+  sources:
+  - {src: dpd, loc: s.v. pañcorambhāgiya, for: literal, id: 39956}
+  - {src: dpd, loc: s.v. saṃyojana 1, for: literal, id: 61682}
+  status: ok
+  note: Own wording after DPD. The Manuals print downward-tending-fetters beside the Pāli adjective, which goes to this note; the whole phrase is not printed, so that page is not cited. The phrase is not a DPD headword, so its two parts are cited.
+  facts:
+  - claim: five lower fetters listed, sense desire and ill will last
+    sources:
+    - {src: sc, loc: AN 10.13, for: fact}
+  - claim: 'three fetters ended: stream-enterer; five lower ended: non-returner'
+    sources:
+    - {src: sc, loc: AN 3.86, for: fact}
+  - claim: A liberated being has ended the five lower fetters
+    sources:
+    - {src: vri-ubakhin-journal, loc: p. 46, for: fact, pdf: 60}
+    - {src: vri-ubakhin-journal, loc: p. 290, for: fact, pdf: 304}
+- term: pañcuddhambhāgiyāni saṃyojanāni
+  nid: 1795830964498
+  en: five higher fetters
+  tradition: null
+  literal: five higher fetters
+  sources:
+  - {src: dpd, loc: s.v. pañcuddhambhāgiya, for: literal, id: 39949}
+  - {src: dpd, loc: s.v. saṃyojana 1, for: literal, id: 61682}
+  status: ok
+  note: Own wording after DPD. The Manuals print upward-tending-fetters beside the Pāli adjective, which goes to this note; the whole phrase is not printed, so that page is not cited. The phrase is not a DPD headword, so its two parts are cited.
+  facts:
+  - claim: five higher fetters listed
+    sources:
+    - {src: sc, loc: AN 10.13, for: fact}
+  - claim: non-returner has ended five lower fetters only
+    sources:
+    - {src: sc, loc: AN 3.86, for: fact}
+
+glosses:
+- card: ahirika
+  opposite: hirī
+  en: moral shame
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 160, for: tradition, pdf: 183, printed_as: Hiri}
+  - {src: dpd, loc: s.v. hirī, for: literal, id: 71288}
+  status: ok
+  note: The Manuals list it among the five moral powers as moral shame and elsewhere as modesty; the Russian gloss shame before wrongdoing and conscience agrees.
+- card: anottappa
+  opposite: ottappa
+  en: moral dread
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 160, for: tradition, pdf: 183}
+  - {src: dpd, loc: s.v. ottappa, for: literal, id: 18553}
+  status: ok
+  note: The Manuals print moral dread in the list of powers; discretion in the list of mental properties is left out because the word means tact in English. The Russian gloss is fear of wrongdoing.

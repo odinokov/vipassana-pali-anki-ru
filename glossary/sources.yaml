@@ -1,0 +1,135 @@
+# Sources of the glossary. `local: true` means a copy of the source is kept outside this repository, for page locators.
+# The `license` value records the notice of the source in own words. No source text is stored here.
+
+- id: hart-aol
+  kind: tradition
+  author: William Hart
+  title: 'The Art of Living: Vipassana Meditation as Taught by S. N. Goenka'
+  publisher: Pariyatti (first published by Harper & Row)
+  year: 1987
+  edition: e-book PDF, ISBN 978-1-928706-73-1; locators use the printed page numbers
+  url: https://store.pariyatti.org/products/3196
+  accessed: '2026-11-28'
+  license: copyright William Hart 1987, all rights reserved; free PDF for reading, not printable
+  local: true
+- id: goenka-ds
+  kind: tradition
+  author: S. N. Goenka
+  title: The Discourse Summaries
+  publisher: Vipassana Research Institute
+  year: 1987
+  edition: VRI edition E04, reprint September 2016, ISBN 81-7414-023-9
+  url: https://www.vridhamma.org/free-books
+  accessed: '2026-11-28'
+  license: copyright VRI, all rights reserved; free PDF for personal use, share the download information not the file
+  local: true
+- id: goenka-ssd
+  kind: tradition
+  author: S. N. Goenka
+  title: Satipatthana Sutta Discourses
+  publisher: Pariyatti Publishing (Vipassana Research Publications)
+  year: 2015
+  edition: 2nd edition 2015 (first edition 1998), ISBN 978-1-938754-90-6 (print); private copy, PDF of 145 pages; locators use the printed page numbers
+  url: https://store.pariyatti.org/satipatthana-sutta-discourses-ebook-2nd-edition-vipassana
+  accessed: '2026-11-28'
+  license: copyright 1998 VRI, all rights reserved; a private copy is used for page locators only
+  local: true
+- id: vri-mahasati
+  kind: tradition
+  author: Vipassana Research Institute (translation and notes)
+  title: Mahasatipatthana Sutta, the Great Discourse on the Establishing of Awareness (Pali in Roman script with English)
+  publisher: Vipassana Research Institute (tipitaka.org)
+  year: null
+  edition: online HTML edition, parallel Pali-English table with 30 endnotes; the print/PDF edition (Pariyatti, ISBN 978-1-938754-18-0) is not downloaded; locators are section names and note numbers
+  url: http://www.tipitaka.org/stp-pali-eng-parallel.html
+  accessed: '2026-11-28'
+  license: 'free to read on the VRI site; the page carries no copyright or terms notice (VRI books elsewhere: all rights reserved, personal use)'
+  local: true
+- id: vri-gotama
+  kind: tradition
+  author: Vipassana Research Institute
+  title: 'Gotama the Buddha: His Life and Teaching'
+  publisher: Vipassana Research Institute
+  year: 2011
+  edition: third revised edition 2011 (reprint 2012), ISBN 978-81-7414-128-6
+  url: https://www.vridhamma.org/free-books
+  accessed: '2026-11-28'
+  license: copyright VRI, all rights reserved; free PDF for personal use
+  local: true
+- id: vri-ledi-manuals
+  kind: tradition
+  author: Ledi Sayadaw (English translations by several translators, VRI edition)
+  title: The Manuals of Dhamma
+  publisher: Vipassana Research Institute
+  year: 1999
+  edition: first edition 1999, reprint 2011, ISBN 978-81-7414-202-9
+  url: https://www.vridhamma.org/free-books
+  accessed: '2026-11-28'
+  license: copyright VRI, all rights reserved; free PDF for personal use
+  local: true
+- id: vri-ubakhin-journal
+  kind: tradition
+  author: Vipassana Research Institute (ed.)
+  title: Sayagyi U Ba Khin Journal
+  publisher: Vipassana Research Institute
+  year: 1991
+  edition: first edition 1991, reprint August 2014, ISBN 81-7414-133-2
+  url: https://www.vridhamma.org/free-books
+  accessed: '2026-11-28'
+  license: copyright VRI, all rights reserved; free PDF for personal use
+  local: true
+- id: dpd
+  kind: dictionary
+  author: Bodhirasa Bhikkhu
+  title: Digital Pāḷi Dictionary
+  publisher: Digital Pāḷi Dictionary project
+  year: 2026
+  edition: v0.4.20261124
+  url: https://www.dpdict.net/
+  accessed: '2026-11-28'
+  license: CC BY-NC-SA 4.0
+  local: true
+- id: sc
+  kind: canon
+  author: SuttaCentral
+  title: SuttaCentral sc-data, sutta structure trees (no translation text)
+  publisher: SuttaCentral
+  year: 2026
+  edition: sc-data main, commit 04ac36fffb (2026-11-26)
+  url: https://suttacentral.net/
+  accessed: '2026-11-28'
+  license: 'structure files: CC0 per the repository LICENSE'
+  local: true
+- id: vridhamma-goodwill
+  kind: tradition
+  author: S. N. Goenka (an extract adapted for the newsletter)
+  title: Good Will for All
+  publisher: Vipassana Research Institute
+  year: 2008
+  edition: Vipassana Newsletter, vol. 18 no. 7, 18 July 2008; web page, located by its heading
+  url: https://www.vridhamma.org/node/2376
+  accessed: '2026-11-28'
+  license: all rights reserved by the Vipassana Research Institute (page footer, 2010); used for locators only
+  local: true
+- id: vridhamma-tipitaka
+  kind: tradition
+  author: Vipassana Research Institute
+  title: Tipitaka Project, vridhamma.org
+  publisher: Vipassana Research Institute
+  year: null
+  edition: web page of the Tipitaka Project (no date on the page); sections located by their headings; the canonical link of the page reads Tipitaka-Propject, the short link is /node/913
+  url: https://www.vridhamma.org/Tipitaka-Project
+  accessed: '2026-11-28'
+  license: all rights reserved by the Vipassana Research Institute (page footer, 2010); used for locators only
+  local: true
+- id: names-p4
+  kind: project
+  author: the deck author
+  title: Subdeck titles of this deck, 2026-11-27
+  publisher: this project
+  year: 2026
+  edition: subdeck title list
+  url: null
+  accessed: '2026-11-28'
+  license: project text, same terms as this repository
+  local: false

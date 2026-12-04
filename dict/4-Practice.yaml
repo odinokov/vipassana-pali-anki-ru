@@ -1,0 +1,590 @@
+# Vipassana: Pāli → English + Russian::4 Practice: 27 cards. Source of the Anki deck; build.py reads this file.
+# Russian title: Практика
+#
+# One file per subdeck, one entry per card. The en: block is the English text, the ru: block the Russian text.
+# term, parents, children, see_also, opposites and the ids are shared by both languages and written once.
+# reading: the Pāli reading, stressed on the same vowel in en: and ru: (Latin in en:, Cyrillic in ru:).
+# translation, explanation: the text of the card; build.py makes the HTML. They stay '' in en: until they are written.
+# parents: a headword, or {section: <subdeck title>} = the root of that section; the order is the order of the tree paths.
+# opposites: a headword, or {term: ...} for an opposite that has no card (a free opposite); its text is in glosses:.
+# glosses: in en: and in ru:, only when the entry has free opposites: {free opposite term: text of the opposite}.
+# nid, cid, guid: the ids of the note and the card; keep them, Anki matches notes by them.
+# Tags are not stored: build.py derives them from the tree (subdeck, ancestors, headword).
+# Order of the entries = study order of this subdeck: a card stands after its parents, a child after its parent
+# in the order of "Includes". build.py stops if two cards have the same headword, a reference is unknown,
+# or a relation is one-sided (parents <-> children, see_also <-> see_also, opposites <-> opposites).
+# build.py numbers `due` in this order (study_order), subdecks in the order 1..9.
+
+- term: bhāvanā
+  en:
+    reading: bhā́vanā
+    translation: "mental development; meditation"
+    explanation: "The word literally means cultivating. It has two directions: samatha (calm) and vipassanā (insight)."
+  ru:
+    reading: бха́вана
+    translation: развитие ума, медитация
+    explanation: 'Букв. «взращивание». Два направления: samatha (успокоение) и vipassanā (прозрение).'
+  parents:
+  - section: Practice
+  children:
+  - samatha
+  - vipassanā
+  see_also:
+  - paṭipatti
+  - bhāvanāmayā paññā
+  - tīṇi puññakiriyavatthūni
+  opposites: []
+  nid: 1795830964388
+  cid: 1795830964389
+  guid: 'bH=!.%uuzm'
+- term: samatha
+  en:
+    reading: sámatha
+    translation: "calm (quieting of the mind)"
+    explanation: "It is meditation of calm: concentration (samādhi) on a single object. According to the commentaries, it suppresses mental defilements (kilesa) only for a time; it leads to mental absorption (jhāna) but does not liberate by itself."
+  ru:
+    reading: са́матха
+    translation: успокоение
+    explanation: 'Медитация безмятежности: сосредоточение (samādhi) на одном объекте. По комментариям, подавляет загрязнения (kilesa) лишь на время; ведёт к jhāna, но само по себе не освобождает.'
+  parents:
+  - bhāvanā
+  children:
+  - ānāpānasati
+  - mettā-bhāvanā
+  - jhāna
+  see_also:
+  - samādhi
+  - appanā samādhi
+  - rūpajjhāna
+  opposites: []
+  nid: 1795830964390
+  cid: 1795830964391
+  guid: 'sqqt_2{jLq'
+- term: mettā-bhāvanā
+  en:
+    reading: méttā-bhā́vanā
+    translation: "systematic cultivation of mettā (development of good will)"
+    explanation: "It is extending selfless love and good will (mettā) to all beings (sabbe sattā). On a Vipassana course it is introduced on day 10."
+  ru:
+    reading: ме́тта-бха́вана
+    translation: развитие доброжелательности
+    explanation: Распространение доброжелательности (mettā) на всех существ (sabbe sattā). На курсе Гое́нки вводится на 10-й день; в ежедневной практике им завершают каждое сидение.
+  parents:
+  - samatha
+  children: []
+  see_also:
+  - mettā
+  - Sabbe sattā bhavantu sukhitattā
+  - brahmavihāra
+  opposites: []
+  nid: 1795830964392
+  cid: 1795830964393
+  guid: 'H{w(nd*C>~'
+- term: jhāna
+  en:
+    reading: jhā́na
+    translation: "mental absorption (deep meditative state)"
+    explanation: "Deep states of concentration; the suttas teach four jhānas (later called rūpajjhāna) that define right concentration. The first, born of seclusion (viveka), has five factors: vitakka, vicāra, pīti, sukha, ekaggatā. The second drops the first two, the third pīti; in the fourth sukha yields to equanimity (upekkhā)."
+  ru:
+    reading: джха́на
+    translation: медитативное поглощение
+    explanation: 'Глубокие состояния сосредоточения (samādhi); в су́ттах — четыре jhāna (позднее название — rūpajjhāna) и определение sammā-samādhi. В традиции Гое́нки сосредоточение — не цель, а лишь опора. В списке ниже — пять факторов первой jhāna: во второй отпадают vitakka и vicāra, в третьей — pīti, в четвёртой sukha сменяется невозмутимостью (upekkhā).'
+  parents:
+  - samatha
+  children:
+  - vitakka
+  - vicāra
+  - pīti
+  - sukha
+  - ekaggatā
+  see_also:
+  - sammā-samādhi
+  - appanā samādhi
+  - rūpajjhāna
+  opposites: []
+  nid: 1795830964394
+  cid: 1795830964395
+  guid: 'trty=m!uyC'
+- term: vitakka
+  en:
+    reading: vitákka
+    translation: "initial application (aiming the mind at an object)"
+    explanation: "It is the directing of the mind onto an object, a factor (jhānaṅga) of the first jhāna. In ordinary speech the word means thought or reasoning."
+  ru:
+    reading: вита́кка
+    translation: наведение ума
+    explanation: Направление ума на объект; фактор (jhānaṅga) первой jhāna. В обычной речи — мысль, рассуждение.
+  parents:
+  - jhāna
+  children: []
+  see_also:
+  - vicāra
+  opposites: []
+  nid: 1795830964396
+  cid: 1795830964397
+  guid: 'ydt^l:gygX'
+- term: vicāra
+  en:
+    reading: vicā́ra
+    translation: "sustained application (moving the mind around)"
+    explanation: "It is sustained examination: it keeps the mind on the object to which the initial application (vitakka) directs it. The two are present together in the first jhāna as its factors (jhānaṅga)."
+  ru:
+    reading: вича́ра
+    translation: удержание ума
+    explanation: 'Продолженное исследование объекта: удерживает ум на том, на что его направляет наведение (vitakka). Оба вместе присутствуют в первой jhāna как её факторы (jhānaṅga).'
+  parents:
+  - jhāna
+  children: []
+  see_also:
+  - vitakka
+  opposites: []
+  nid: 1795830964398
+  cid: 1795830964399
+  guid: 'fef:R&pXZr'
+- term: sukha
+  en:
+    reading: súkha
+    translation: "pleasure; happiness (ease)"
+    explanation: "It is peaceful happiness, a factor of mental absorption (jhāna). In a wider sense the word covers what is pleasant (pleasant sensation, sukhā vedanā) and happiness in general."
+  ru:
+    reading: су́кха
+    translation: счастье, блаженство
+    explanation: Спокойное блаженство — фактор jhāna; в широком смысле — приятное (sukhā vedanā), счастье.
+  parents:
+  - jhāna
+  children: []
+  see_also:
+  - sukhā vedanā
+  - pīti
+  opposites:
+  - dukkha
+  nid: 1795830964400
+  cid: 1795830964401
+  guid: 'j<fRa%>x^`'
+- term: vipassanā
+  en:
+    reading: vipássanā
+    translation: "insight (lit. “seeing distinctly”)"
+    explanation: "The word means clear, discerning seeing (vi- + passanā); in the Goenka tradition it is seeing in a special way. It is direct observation of mind and matter (nāmarūpa) in their true nature: impermanence (anicca), suffering (dukkha) and non-self (anattā). This is the knowledge and vision of things as they are (yathābhūtañāṇadassana)."
+  ru:
+    reading: випа́ссана
+    translation: прозрение, видение как есть
+    explanation: 'Ясное, различающее видение (vi- + passanā; у Гое́нки — «видение особым образом»): прямое наблюдение ума и материи (nāmarūpa) в их истинной природе (yathābhūta) — anicca, dukkha, anattā. Это знание и видение вещей как они есть (yathābhūtañāṇadassana).'
+  parents:
+  - bhāvanā
+  children:
+  - satipaṭṭhāna
+  see_also:
+  - tilakkhaṇa
+  - paññā
+  - vipassanā-ñāṇa
+  - khaṇika samādhi
+  - bhāvanāmayā paññā
+  opposites: []
+  nid: 1795830964402
+  cid: 1795830964403
+  guid: 'A})rS:UnEP'
+- term: satipaṭṭhāna
+  en:
+    reading: satipaṭṭhā́na
+    translation: "establishing of awareness (attending with awareness)"
+    explanation: "The four areas of observation are the body (kāya), the sensations (vedanā), the mind (citta) and the mental contents (dhammā). The Mahāsatipaṭṭhāna Sutta (DN 22) and the Satipaṭṭhāna Sutta (MN 10) are the basic texts of insight (vipassanā) practice."
+  ru:
+    reading: сатипаттха́на
+    translation: основы осознанности
+    explanation: 'Четыре области наблюдения: тело (kāya), ощущения (vedanā), ум (citta), дха́ммы (dhammā). Mahāsatipaṭṭhāna Sutta (DN 22) и Satipaṭṭhāna Sutta (MN 10) — основные тексты випа́ссаны.'
+  parents:
+  - vipassanā
+  - bodhipakkhiyā dhammā
+  children:
+  - kāyānupassanā
+  - vedanānupassanā
+  - cittānupassanā
+  - dhammānupassanā
+  see_also:
+  - sammā-sati
+  - sati
+  - anupassanā
+  - ātāpī
+  - Mahāsatipaṭṭhāna Sutta
+  - ekāyano maggo
+  opposites: []
+  nid: 1795830964404
+  cid: 1795830964405
+  guid: 'F2c]8:N/.o'
+- term: kāyānupassanā
+  en:
+    reading: kāyānupássanā
+    translation: "observation of the body (contemplation of the body)"
+    explanation: "It is observation of the body through breathing (ānāpāna), postures (iriyāpatha), clear comprehension of actions (sampajañña), parts of the body (paṭikūlamanasikāra), elements (dhātumanasikāra) and charnel-ground observations (navasivathikā), internally (ajjhatta) and externally (bahiddhā)."
+  ru:
+    reading: каянупа́ссана
+    translation: созерцание тела
+    explanation: Дыхание (ānāpāna), позы (iriyāpatha), ясное понимание действий (sampajañña), части тела (paṭikūlamanasikāra), элементы (dhātumanasikāra), кладбищенские созерцания (navasivathikā). Наблюдение ведётся внутренне (ajjhatta) и внешне (bahiddhā).
+  parents:
+  - satipaṭṭhāna
+  children:
+  - ānāpānasati
+  - iriyāpatha
+  - sampajañña
+  - paṭikūlamanasikāra
+  - dhātumanasikāra
+  - navasivathikā
+  see_also:
+  - kāya
+  - Mahāsatipaṭṭhāna Sutta
+  - kāyagatāsati
+  opposites: []
+  nid: 1795830964406
+  cid: 1795830964407
+  guid: 'FIjV=JCd1o'
+- term: ānāpānasati
+  en:
+    reading: ānāpānasáti
+    translation: "awareness of respiration (awareness of breathing in and out)"
+    explanation: "The practice is awareness of inhaling and exhaling (āna is inhalation, apāna is exhalation), and MN 118 teaches it in sixteen steps. In the Goenka tradition one observes the natural breath without controlling it. On a 10-day Vipassana course this fills the opening three and a half days, to develop concentration (samādhi)."
+  ru:
+    reading: анапанаса́ти
+    translation: осознанность дыхания
+    explanation: Осознанность вдоха и выдоха (āna — вдох, apāna — выдох); в су́ттах (MN 118) — шестнадцать шагов. У Гое́нки — наблюдение естественного дыхания без управления им. На 10-дневном курсе — первые три с половиной дня, для развития сосредоточения (samādhi).
+  parents:
+  - samatha
+  - kāyānupassanā
+  children: []
+  see_also:
+  - samādhi
+  - kāyagatāsati
+  opposites: []
+  nid: 1795830964408
+  cid: 1795830964409
+  guid: 'yQ)2gbq.Mc'
+- term: iriyāpatha
+  en:
+    reading: iriyā́patha
+    translation: "postures of the body (lit. “way of movement”)"
+    explanation: "There are four bodily postures, walking, standing, sitting and reclining: one knows each as it happens, and knows the posture however the body is placed (MN 10, DN 22). It is a section of observation of the body (kāyānupassanā)."
+  ru:
+    reading: ирия́патха
+    translation: позы (положения тела)
+    explanation: 'Четыре положения тела — ходьба, стояние, сидение, лежание: знать «иду», «стою», «сижу», «лежу» и, как бы ни было положено тело, знать это (MN 10, DN 22). Раздел kāyānupassanā.'
+  parents:
+  - kāyānupassanā
+  children: []
+  see_also:
+  - kāya
+  - sampajañña
+  - sati
+  opposites: []
+  nid: 1795830964410
+  cid: 1795830964411
+  guid: 'dx-#Qgyh%!'
+- term: sampajañña
+  en:
+    reading: sampajáñña
+    translation: "constant thorough understanding of impermanence (clear comprehension)"
+    explanation: "In the suttas (MN 10), it is clear comprehension of one's own actions, such as walking, looking and bending the body; the commentaries add that it also covers their purpose. In the Goenka tradition it is the unbroken understanding of impermanence (anicca) at the level of sensations (vedanā), which it is important not to lose for a moment."
+  ru:
+    reading: сампаджа́ння
+    translation: ясное понимание
+    explanation: 'В су́ттах (MN 10) — ясное понимание своих действий: при ходьбе, взгляде, сгибании тела; по комментариям — и их цели. У Гое́нки — непрерывное понимание непостоянства (anicca) на уровне ощущений (vedanā), которое важно не терять ни на миг.'
+  parents:
+  - section: Practice
+  - kāyānupassanā
+  children: []
+  see_also:
+  - sati
+  - anicca
+  - ātāpī
+  - iriyāpatha
+  opposites: []
+  nid: 1795830964412
+  cid: 1795830964413
+  guid: 'KJ#dgJRi5S'
+- term: paṭikūlamanasikāra
+  en:
+    reading: paṭikūlamanasikā́ra
+    translation: "reflections on repulsiveness (attention to the repulsive in the body)"
+    explanation: "It is reflection on one's own body as full of many kinds of impurity, such as hair, nails, teeth, skin, flesh and bones (MN 10, DN 22). In these suttas this is the name of a section (paṭikūlamanasikārapabba)."
+  ru:
+    reading: патикуламанасика́ра
+    translation: внимание к отвратительному (в теле)
+    explanation: 'Рассматривание собственного тела, «полного разной нечистоты»: волосы, ногти, зубы, кожа, мясо, кости… (MN 10, DN 22). В этих су́ттах так назван раздел (paṭikūlamanasikārapabba).'
+  parents:
+  - kāyānupassanā
+  children: []
+  see_also:
+  - kāya
+  - kāyagatāsati
+  - navasivathikā
+  opposites: []
+  nid: 1795830964414
+  cid: 1795830964415
+  guid: 'cjRXuS1m4:'
+- term: dhātumanasikāra
+  en:
+    reading: dhātumanasikā́ra
+    translation: "reflections on the material elements (attention to the elements)"
+    explanation: "It is reflection on the body in terms of its elements: it contains earth, water, fire and air (MN 10, DN 22; the section dhātumanasikārapabba). This is the same set as the four elements (mahābhūta)."
+  ru:
+    reading: дхатуманасика́ра
+    translation: внимание к элементам
+    explanation: 'Рассматривание тела по элементам: «в этом теле есть земля, вода, огонь и ветер» (MN 10, DN 22; раздел dhātumanasikārapabba). Тот же набор — четыре великих элемента (mahābhūta).'
+  parents:
+  - kāyānupassanā
+  children: []
+  see_also:
+  - mahābhūta
+  - paṭhavī-dhātu
+  - kāya
+  opposites: []
+  nid: 1795830964416
+  cid: 1795830964417
+  guid: 'E|Rj8K$Zi='
+- term: navasivathikā
+  en:
+    reading: navasiváthikā
+    translation: "nine charnel-ground observations (nine cemetery contemplations)"
+    explanation: "It is observation of a corpse left in a cemetery through nine stages of decay, with the conclusion that one's own body shares this nature and will not escape it (MN 10, DN 22; the section navasivathikapabba)."
+  ru:
+    reading: навасива́тхика
+    translation: девять кладбищенских созерцаний
+    explanation: 'Созерцание трупа, брошенного на кладбище, на девяти стадиях распада; вывод: «это тело того же свойства и не избежит этого» (MN 10, DN 22; раздел navasivathikapabba).'
+  parents:
+  - kāyānupassanā
+  children: []
+  see_also:
+  - paṭikūlamanasikāra
+  - kāya
+  - anicca
+  - kāyagatāsati
+  opposites: []
+  nid: 1795830964418
+  cid: 1795830964419
+  guid: 'hIm~O{|j9E'
+- term: vedanānupassanā
+  en:
+    reading: vedanānupássanā
+    translation: "observation of sensations (contemplation of sensation)"
+    explanation: "It is observation of pleasant (sukhā), unpleasant (dukkhā) and neutral (adukkhamasukhā) sensations as they arise and pass away (udayabbaya). In the Goenka tradition it is of central importance, and each sensation is also known as with craving (sāmisa) or without it (nirāmisa)."
+  ru:
+    reading: ведананупа́ссана
+    translation: созерцание ощущений
+    explanation: Наблюдение ощущений — приятных (sukhā), неприятных (dukkhā), нейтральных (adukkhamasukhā) — как возникающих и исчезающих (udayabbaya). Центральный метод традиции Гое́нки.
+  parents:
+  - satipaṭṭhāna
+  children: []
+  see_also:
+  - vedanā
+  - Mahāsatipaṭṭhāna Sutta
+  opposites: []
+  nid: 1795830964420
+  cid: 1795830964421
+  guid: 'l),D+22N@1'
+- term: cittānupassanā
+  en:
+    reading: cittānupássanā
+    translation: "observation of the mind (contemplation of the mind)"
+    explanation: "It is knowing the current state of the mind: with or without craving (sarāga, vītarāga), with or without aversion (sadosa, vītadosa), concentrated or not (samāhita, asamāhita), and so on."
+  ru:
+    reading: читтанупа́ссана
+    translation: созерцание ума
+    explanation: 'Знание текущего состояния ума: со страстью или без (sarāga, vītarāga), с отвращением или без (sadosa, vītadosa), сосредоточенный или нет (samāhita, asamāhita) и т. д.'
+  parents:
+  - satipaṭṭhāna
+  children: []
+  see_also:
+  - citta
+  - Mahāsatipaṭṭhāna Sutta
+  opposites: []
+  nid: 1795830964422
+  cid: 1795830964423
+  guid: 'bjL(1n@=CV'
+- term: dhammānupassanā
+  en:
+    reading: dhammānupássanā
+    translation: "observation of mental contents (contemplation of mental phenomena)"
+    explanation: "It is observation of mental contents through the categories of the teaching: hindrances (nīvaraṇa), aggregates (khandha), sense spheres (āyatana), factors of enlightenment (bojjhaṅga) and four noble truths (ariyasacca)."
+  ru:
+    reading: дхамманупа́ссана
+    translation: созерцание дха́мм
+    explanation: 'Наблюдение содержаний ума через категории учения: препятствия (nīvaraṇa), совокупности (khandha), сферы чувств (āyatana), факторы пробуждения (bojjhaṅga), четыре благородные истины (ariyasacca).'
+  parents:
+  - satipaṭṭhāna
+  children: []
+  see_also:
+  - nīvaraṇa
+  - pañcakkhandha
+  - satta bojjhaṅgā
+  - cattāri ariyasaccāni
+  - Mahāsatipaṭṭhāna Sutta
+  opposites: []
+  nid: 1795830964424
+  cid: 1795830964425
+  guid: 'ZCXO,Oh?A'
+- term: anupassanā
+  en:
+    reading: anupássanā
+    translation: "constant observation (contemplation)"
+    explanation: "It means observing continuously, from moment to moment. It is the second part of the names of the four satipaṭṭhānas."
+  ru:
+    reading: анупа́ссана
+    translation: созерцание
+    explanation: Непрерывное наблюдение от момента к моменту. Вторая часть названий четырёх сатипаттха́н.
+  parents:
+  - section: Practice
+  children: []
+  see_also:
+  - satipaṭṭhāna
+  opposites: []
+  nid: 1795830964426
+  cid: 1795830964427
+  guid: 'x%D%?*js0h'
+- term: ātāpī
+  en:
+    reading: ātā́pī
+    translation: "ardent (lit. “burning”)"
+    explanation: "This is the first of the three qualities in the satipaṭṭhāna formula ātāpī sampajāno satimā, meaning ardent, clearly comprehending and aware. The formula goes on to say that one sets aside wanting and dislike toward the world (abhijjhā-domanassa)."
+  ru:
+    reading: ата́пи
+    translation: усердный, пылкий
+    explanation: 'Первое из трёх качеств в формуле сатипаттха́ны: ātāpī sampajāno satimā — «усердный, ясно понимающий, осознанный». Далее в формуле говорится об отказе от желания и неприязни к миру (abhijjhā-domanassa).'
+  parents:
+  - section: Practice
+  children: []
+  see_also:
+  - viriya
+  - sampajañña
+  - sati
+  - sammā-vāyāma
+  - satipaṭṭhāna
+  - somanassa-domanassa
+  opposites: []
+  nid: 1795830964428
+  cid: 1795830964429
+  guid: 'jOF8+Ye}Gh'
+- term: udayabbaya
+  en:
+    reading: udayábbaya
+    translation: "arising and passing away"
+    explanation: "It is observing how phenomena arise (udaya) and pass away (vaya), the experiential basis for understanding impermanence (anicca). The satipaṭṭhāna refrain describes one who observes the nature of arising (samudaya-dhammānupassī) and of passing away (vaya-dhammānupassī)."
+  ru:
+    reading: удая́ббая
+    translation: возникновение и исчезновение
+    explanation: Наблюдение того, как явления возникают (udaya) и исчезают (vaya); опытная основа понимания anicca. В рефрене сатипаттха́ны говорится о том, кто наблюдает природу возникновения (samudaya-dhammānupassī) и природу исчезновения (vaya-dhammānupassī).
+  parents:
+  - section: Practice
+  children: []
+  see_also:
+  - anicca
+  - udayabbaya-ñāṇa
+  - bhaṅga
+  opposites: []
+  nid: 1795830964430
+  cid: 1795830964431
+  guid: 'js!r45Vs8N'
+- term: bhaṅga
+  en:
+    reading: bháṅga
+    translation: "dissolution"
+    explanation: "Phenomena are seen at the moment they disappear. In the Goenka tradition one experiences body and mind as a flow of subtle vibrations without solidity, the free flow; it too is impermanent (anicca), and there is nothing here to cling to."
+  ru:
+    reading: бха́нга
+    translation: растворение
+    explanation: Явления видятся в момент исчезновения. У Гое́нки — переживание тела и ума как потока тонких вибраций без плотности («свободный поток»); оно тоже непостоянно (anicca), цепляться не за что.
+  parents:
+  - section: Practice
+  children: []
+  see_also:
+  - bhaṅga-ñāṇa
+  - kalāpa
+  - anicca
+  - udayabbaya
+  opposites: []
+  nid: 1795830964432
+  cid: 1795830964433
+  guid: 'z|Wpa78W.o'
+- term: kāyagatāsati
+  en:
+    reading: kāyagatā́sati
+    translation: "awareness of the body"
+    explanation: "It is awareness directed at the body. In MN 119 it includes breathing, postures, clear comprehension (sampajañña), parts of the body, elements, charnel-ground observations and the four jhānas; when developed, it is mahapphalā mahānisaṃsā, meaning of great fruit and great benefit."
+  ru:
+    reading: каягата́сати
+    translation: осознанность тела
+    explanation: 'Осознанность, направленная на тело. MN 119: дыхание, позы, ясное понимание, части тела, элементы, кладбищенские созерцания и четыре jhāna; развитая, она очень плодотворна (mahapphalā mahānisaṃsā).'
+  parents:
+  - section: Practice
+  children: []
+  see_also:
+  - paṭikūlamanasikāra
+  - navasivathikā
+  - kāyānupassanā
+  - ānāpānasati
+  - sati
+  opposites: []
+  nid: 1795830964434
+  cid: 1795830964435
+  guid: 'k|g5&F0<Q?'
+- term: rūpajjhāna
+  en:
+    reading: rūpajjhā́na
+    translation: "absorption in the form sphere"
+    explanation: "In the suttas (DN 2, MN 119) the four absorptions are simply the first to the fourth jhāna. The name rūpajjhāna comes from the commentaries (rūpāvacarajjhāna in the Abhidhamma) and sets them apart from the four formless states (arūpa): infinite space, infinite consciousness, nothingness, neither perception nor non-perception (DN 33)."
+  ru:
+    reading: рупаджха́на
+    translation: четыре поглощения тонкоматериальной сферы
+    explanation: 'В су́ттах это просто «первая … четвёртая jhāna» (DN 2, MN 119). Название rūpajjhāna — из комментариев (в Абхидха́мме — rūpāvacarajjhāna): в отличие от четырёх бестелесных состояний (arūpa) — бесконечного пространства, бесконечного сознания, ничто и ни восприятия, ни невосприятия (DN 33).'
+  parents:
+  - section: Practice
+  children: []
+  see_also:
+  - jhāna
+  - rūparāga
+  - samatha
+  - appanā samādhi
+  opposites: []
+  nid: 1795830964436
+  cid: 1795830964437
+  guid: 'Q^4$X8[st#'
+- term: nimitta
+  en:
+    reading: nimítta
+    translation: "sign; mark"
+    explanation: "It is a sign by which the mind takes hold of an object. AN 4.14 teaches not to grasp at signs when guarding the senses (na nimittaggāhī) and to preserve the sign of concentration (samādhinimitta), such as the perception of a skeleton (aṭṭhikasaññā)."
+  ru:
+    reading: ними́тта
+    translation: знак, признак
+    explanation: 'Знак, по которому ум хватает объект. В AN 4.14: при охране чувств не хвататься за знаки (na nimittaggāhī) и беречь «знак сосредоточения» (samādhinimitta), например восприятие скелета (aṭṭhikasaññā).'
+  parents:
+  - section: Practice
+  children: []
+  see_also:
+  - indriyasaṃvara
+  - anurakkhaṇāppadhāna
+  - animitta
+  - samādhi
+  opposites: []
+  nid: 1795830964438
+  cid: 1795830964439
+  guid: 'vtrkdW%uYs'
+- term: ekāyano maggo
+  en:
+    reading: ekā́yano mággo
+    translation: "only way (direct path)"
+    explanation: "These are the opening words of the instruction in MN 10 and DN 22, ekāyano ayaṃ, bhikkhave, maggo, that is, monks, this path is ekāyana. It leads to the purification of beings and to realizing nibbāna: the four satipaṭṭhānas. The meaning of ekāyana is disputed; it is read as direct or as leading in one direction."
+  ru:
+    reading: эка́яно ма́гго
+    translation: прямой путь
+    explanation: 'Слова в начале наставления в MN 10 и DN 22: «ekāyano ayaṃ, bhikkhave, maggo» — путь к очищению существ и к осуществлению нибба́ны: четыре satipaṭṭhāna. Значение ekāyana спорно: «прямой», «ведущий в одну сторону».'
+  parents:
+  - section: Practice
+  children: []
+  see_also:
+  - satipaṭṭhāna
+  - Mahāsatipaṭṭhāna Sutta
+  - ariyo aṭṭhaṅgiko maggo
+  - nibbāna
+  opposites: []
+  nid: 1795830964440
+  cid: 1795830964441
+  guid: 'hH]$EJ+i^('

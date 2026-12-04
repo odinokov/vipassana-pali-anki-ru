@@ -1,0 +1,1232 @@
+# Vipassana: Pāli → English + Russian::2 Teaching: 55 cards. Source of the Anki deck; build.py reads this file.
+# Russian title: Учение
+#
+# One file per subdeck, one entry per card. The en: block is the English text, the ru: block the Russian text.
+# term, parents, children, see_also, opposites and the ids are shared by both languages and written once.
+# reading: the Pāli reading, stressed on the same vowel in en: and ru: (Latin in en:, Cyrillic in ru:).
+# translation, explanation: the text of the card; build.py makes the HTML. They stay '' in en: until they are written.
+# parents: a headword, or {section: <subdeck title>} = the root of that section; the order is the order of the tree paths.
+# opposites: a headword, or {term: ...} for an opposite that has no card (a free opposite); its text is in glosses:.
+# glosses: in en: and in ru:, only when the entry has free opposites: {free opposite term: text of the opposite}.
+# nid, cid, guid: the ids of the note and the card; keep them, Anki matches notes by them.
+# Tags are not stored: build.py derives them from the tree (subdeck, ancestors, headword).
+# Order of the entries = study order of this subdeck: a card stands after its parents, a child after its parent
+# in the order of "Includes". build.py stops if two cards have the same headword, a reference is unknown,
+# or a relation is one-sided (parents <-> children, see_also <-> see_also, opposites <-> opposites).
+# build.py numbers `due` in this order (study_order), subdecks in the order 1..9.
+
+- term: cattāri ariyasaccāni
+  en:
+    reading: cattā́ri ariyasaccā́ni
+    translation: "four noble truths"
+    explanation: "The core of the first sermon (SN 56.11): suffering (dukkha), its cause (samudaya), its cessation (nirodha) and the path to its cessation (magga)."
+  ru:
+    reading: чатта́ри ариясачча́ни
+    translation: четыре благородные истины
+    explanation: 'Суть первой проповеди (SN 56.11): страдание (dukkha), его причина (samudaya), его прекращение (nirodha) и путь к прекращению (magga).'
+  parents:
+  - section: Teaching
+  children:
+  - dukkha-sacca
+  - samudaya-sacca
+  - nirodha-sacca
+  - magga-sacca
+  see_also:
+  - tilakkhaṇa
+  - sammā-diṭṭhi
+  - majjhimā paṭipadā
+  - dhammānupassanā
+  - sacca
+  - saraṇa
+  - Dhammacakkappavattana Sutta
+  opposites: []
+  nid: 1795830964244
+  cid: 1795830964245
+  guid: 'G2Xf+T%UTx'
+- term: dukkha-sacca
+  en:
+    reading: dúkkha-sácca
+    translation: "truth of suffering"
+    explanation: "Birth (jāti), old age (jarā), sickness (byādhi), death (maraṇa), meeting the unpleasant, parting from the pleasant and not getting what one wants are suffering. The five aggregates of clinging (pañcupādānakkhandhā) are suffering (SN 56.11). This truth is to be fully understood (pariññeyya)."
+  ru:
+    reading: ду́ккха-са́чча
+    translation: истина о страдании
+    explanation: Рождение (jāti), старость (jarā), болезнь (byādhi), смерть (maraṇa), встреча с неприятным, разлука с приятным, неполучение желаемого — страдание; «пять совокупностей цепляния (pañcupādānakkhandhā) — страдание» (SN 56.11). Эту истину нужно полностью понять (pariññeyya).
+  parents:
+  - cattāri ariyasaccāni
+  children:
+  - pañcupādānakkhandha
+  see_also:
+  - dukkha
+  - pañcakkhandha
+  - jarā-maraṇa
+  opposites: []
+  nid: 1795830964246
+  cid: 1795830964247
+  guid: 'hL,,*FAONF'
+- term: pañcupādānakkhandha
+  en:
+    reading: pañcupādānakkhándha
+    translation: "five aggregates of clinging (five heaps of clinging)"
+    explanation: "The aggregates (khandha) that are objects of clinging and are linked with mental impurities (āsava), as in sāsava upādāniya (SN 22.48). It is exactly these that are suffering: saṅkhittena pañcupādānakkhandhā dukkhā, that is, in brief the five aggregates of clinging are suffering (SN 56.11)."
+  ru:
+    reading: панчупаданаккха́ндха
+    translation: пять совокупностей цепляния
+    explanation: 'Совокупности (khandha), которые служат предметом цепляния и связаны с āsava (sāsava upādāniya, SN 22.48). Именно они — страдание: «saṅkhittena pañcupādānakkhandhā dukkhā» (SN 56.11).'
+  parents:
+  - dukkha-sacca
+  children: []
+  see_also:
+  - pañcakkhandha
+  - upādāna
+  - dukkha
+  opposites: []
+  nid: 1795830964248
+  cid: 1795830964249
+  guid: 'O`2IK*oP?t'
+- term: samudaya-sacca
+  en:
+    reading: samúdaya-sácca
+    translation: "truth of arising (truth of the origin)"
+    explanation: "The cause of suffering is craving (taṇhā): for sensual pleasures (kāma), for becoming (bhava) and for nonexistence (vibhava). The cause is to be abandoned (pahātabba)."
+  ru:
+    reading: саму́дая-са́чча
+    translation: истина о причине страдания
+    explanation: 'Причина страдания — жажда (taṇhā): к чувственным удовольствиям (kāma), к существованию (bhava), к несуществованию (vibhava). Причину нужно отбросить (pahātabba).'
+  parents:
+  - cattāri ariyasaccāni
+  children: []
+  see_also:
+  - taṇhā
+  opposites: []
+  nid: 1795830964250
+  cid: 1795830964251
+  guid: 'zGG|24&A@6'
+- term: nirodha-sacca
+  en:
+    reading: niródha-sácca
+    translation: "truth of cessation"
+    explanation: "The complete fading away of craving (taṇhā), and with it of suffering, which is nibbāna. Cessation is to be realized (sacchikātabba)."
+  ru:
+    reading: ниро́дха-са́чча
+    translation: истина о прекращении страдания
+    explanation: Полное угасание жажды (taṇhā), а вместе с ней и страдания, — nibbāna. Прекращение нужно осуществить (sacchikātabba).
+  parents:
+  - cattāri ariyasaccāni
+  children: []
+  see_also:
+  - nibbāna
+  opposites: []
+  nid: 1795830964252
+  cid: 1795830964253
+  guid: 'xC?.$-hZqb'
+- term: magga-sacca
+  en:
+    reading: mágga-sácca
+    translation: "truth of the path"
+    explanation: "In full, dukkha-nirodha-gāminī paṭipadā, that is, the way that goes to the end of suffering; this is ariyo aṭṭhaṅgiko maggo, the Noble Eightfold Path. The path is to be developed (bhāvetabba)."
+  ru:
+    reading: ма́гга-са́чча
+    translation: истина о пути
+    explanation: 'Полностью — dukkha-nirodha-gāminī paṭipadā, «путь, ведущий к прекращению страдания»: благородный восьмеричный путь (ariyo aṭṭhaṅgiko maggo). Путь нужно развивать (bhāvetabba).'
+  parents:
+  - cattāri ariyasaccāni
+  children:
+  - ariyo aṭṭhaṅgiko maggo
+  see_also: []
+  opposites: []
+  nid: 1795830964254
+  cid: 1795830964255
+  guid: 'HR92nwLZjD'
+- term: ariyo aṭṭhaṅgiko maggo
+  en:
+    reading: áriyo aṭṭháṅgiko mággo
+    translation: "noble eightfold path"
+    explanation: "The path to ending suffering, the fourth truth (magga-sacca). According to MN 44, the eight factors fall into three groups (khandha): morality (sīla) with speech, action and livelihood; concentration (samādhi) with effort, awareness and concentration; wisdom (paññā) with understanding and thought."
+  ru:
+    reading: а́рийо аттха́нгико ма́гго
+    translation: благородный восьмеричный путь
+    explanation: 'Путь к прекращению страдания — четвёртая истина (magga-sacca). По MN 44 восемь факторов входят в три группы (khandha): нравственность (sīla) — речь, действие и образ жизни; сосредоточение (samādhi) — усилие, осознанность и сосредоточение; мудрость (paññā) — воззрение и намерение.'
+  parents:
+  - magga-sacca
+  - bodhipakkhiyā dhammā
+  children:
+  - sammā-diṭṭhi
+  - sammā-saṅkappa
+  - sammā-vācā
+  - sammā-kammanta
+  - sammā-ājīva
+  - sammā-vāyāma
+  - sammā-sati
+  - sammā-samādhi
+  see_also:
+  - majjhimā paṭipadā
+  - tisikkhā
+  - sotāpatti
+  - ekāyano maggo
+  opposites: []
+  nid: 1795830964256
+  cid: 1795830964257
+  guid: 'hOA2X[Yi^c'
+- term: tilakkhaṇa
+  en:
+    reading: tilákkhaṇa
+    translation: "three characteristics (three marks)"
+    explanation: "Impermanence (anicca) and unsatisfactoriness (dukkha) belong to all conditioned things (sabbe saṅkhārā), non-self (anattā) to all phenomena without exception (sabbe dhammā; Dhp 277–279). The term tilakkhaṇa itself comes from the commentaries. Directly understanding the three characteristics is insight (vipassanā)."
+  ru:
+    reading: тила́ккхана
+    translation: три характеристики
+    explanation: Непостоянство (anicca) и неудовлетворительность (dukkha) — свойства всего обусловленного (sabbe saṅkhārā), безличность (anattā) — всех дха́мм вообще (sabbe dhammā; Dhp 277–279). Сам термин tilakkhaṇa — комментаторский. Прямое постижение трёх характеристик и есть прозрение (vipassanā).
+  parents:
+  - section: Teaching
+  children:
+  - anicca
+  - dukkha
+  - anattā
+  see_also:
+  - vipassanā
+  - paññā
+  - sammasana-ñāṇa
+  - cattāri ariyasaccāni
+  - saṅkhata
+  - vimokkha-mukha
+  - Dhammapada
+  opposites: []
+  nid: 1795830964258
+  cid: 1795830964259
+  guid: 'Ly[F]VG]Re'
+- term: anicca
+  en:
+    reading: anícca
+    translation: "impermanence"
+    explanation: "Everything conditioned arises and passes away (udayabbaya); in Dhp 277, sabbe saṅkhārā aniccā means all conditioned things are impermanent. In the Goenka tradition impermanence is understood through the constant change of sensations (vedanā)."
+    glosses:
+      nicca: "permanent"
+  ru:
+    reading: ани́чча
+    translation: непостоянство
+    explanation: 'Всё обусловленное возникает и исчезает (udayabbaya): «sabbe saṅkhārā aniccā» (Dhp 277). В практике Гое́нки постигается через непрерывную смену ощущений (vedanā).'
+    glosses:
+      nicca: постоянное
+  parents:
+  - tilakkhaṇa
+  children: []
+  see_also:
+  - udayabbaya
+  - bhaṅga
+  - sampajañña
+  - Aniccā vata saṅkhārā
+  - vipariṇāma-dukkhatā
+  - kalāpa
+  - dhamma-cakkhu
+  - animitta
+  - navasivathikā
+  - bhavarāga
+  opposites:
+  - term: nicca
+  nid: 1795830964260
+  cid: 1795830964261
+  guid: 'uZ7V9X+[}y'
+- term: dukkha
+  en:
+    reading: dúkkha
+    translation: "suffering; unsatisfactoriness"
+    explanation: "What is impermanent (anicca) cannot give lasting satisfaction: in Dhp 278, sabbe saṅkhārā dukkhā means all conditioned things are unsatisfactory. The word also means an unpleasant sensation (dukkhā vedanā) and the first noble truth (dukkha-sacca); SN 38.14 lists three kinds of dukkha."
+  ru:
+    reading: ду́ккха
+    translation: страдание, неудовлетворительность
+    explanation: 'Непостоянное (anicca) не может дать прочного удовлетворения: «sabbe saṅkhārā dukkhā» (Dhp 278). Также — неприятное ощущение (dukkhā vedanā) и первая благородная истина (dukkha-sacca); три вида dukkha перечислены в SN 38.14.'
+  parents:
+  - tilakkhaṇa
+  children:
+  - dukkha-dukkhatā
+  - saṅkhāra-dukkhatā
+  - vipariṇāma-dukkhatā
+  see_also:
+  - dukkha-sacca
+  - dukkhā vedanā
+  - ādīnava-ñāṇa
+  - appaṇihita
+  - pañcupādānakkhandha
+  opposites:
+  - sukha
+  nid: 1795830964262
+  cid: 1795830964263
+  guid: 'PPQ*p:jlm5'
+- term: dukkha-dukkhatā
+  en:
+    reading: dúkkha-dúkkhatā
+    translation: "suffering as pain"
+    explanation: "Suffering in the direct sense: bodily pain and mental anguish. According to the commentaries, it is linked with unpleasant sensation (dukkhā vedanā)."
+  ru:
+    reading: ду́ккха-ду́ккхата
+    translation: страдание как боль
+    explanation: 'Прямое страдание: телесная боль и душевная мука; по комментариям, связано с неприятным ощущением (dukkhā vedanā).'
+  parents:
+  - dukkha
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964264
+  cid: 1795830964265
+  guid: 'kKQE/RpFvm'
+- term: saṅkhāra-dukkhatā
+  en:
+    reading: saṅkhā́ra-dúkkhatā
+    translation: "suffering of conditioned things"
+    explanation: "The unsatisfactoriness of all conditioned things (saṅkhata), even the neutral kinds: they are impermanent and give no support. According to the commentaries, dukkha is one of the three characteristics in this sense."
+  ru:
+    reading: санкха́ра-ду́ккхата
+    translation: страдание обусловленности
+    explanation: 'Неудовлетворительность всего обусловленного (saṅkhata), даже нейтрального: оно непостоянно и не даёт опоры. По комментариям, именно в этом смысле dukkha — одна из трёх характеристик.'
+  parents:
+  - dukkha
+  children: []
+  see_also:
+  - saṅkhata
+  - adukkhamasukhā vedanā
+  opposites: []
+  nid: 1795830964266
+  cid: 1795830964267
+  guid: 'xjxW0>YZC('
+- term: vipariṇāma-dukkhatā
+  en:
+    reading: vipariṇā́ma-dúkkhatā
+    translation: "suffering of change"
+    explanation: "Suffering from change: a pleasant sensation (sukhā vedanā) is painful when it changes."
+  ru:
+    reading: випарина́ма-ду́ккхата
+    translation: страдание изменчивости
+    explanation: 'Страдание от перемен: приятное (sukhā vedanā) болезненно, когда меняется.'
+  parents:
+  - dukkha
+  children: []
+  see_also:
+  - anicca
+  opposites: []
+  nid: 1795830964268
+  cid: 1795830964269
+  guid: 't7+a-RF-cj'
+- term: anattā
+  en:
+    reading: anáttā
+    translation: "non-self; selflessness"
+    explanation: "Neither in matter (rūpa) nor in mind (nāma) is there an unchanging self (attā) or owner, only a process; in Dhp 279, sabbe dhammā anattā means all phenomena are non-self. The classic argument is in the second sermon (SN 22.59): what is impermanent is unsatisfactory, and what is unsatisfactory cannot be self."
+    glosses:
+      attā: "self"
+  ru:
+    reading: ана́тта
+    translation: безличность, не-я
+    explanation: 'Ни в материи (rūpa), ни в уме (nāma) нет неизменного «я» (attā) или хозяина — только процесс: «sabbe dhammā anattā» (Dhp 279). Классический довод — во второй проповеди (SN 22.59): непостоянное неудовлетворительно, а неудовлетворительное не может быть «я».'
+    glosses:
+      attā: «я», самость
+  parents:
+  - tilakkhaṇa
+  children: []
+  see_also:
+  - pañcakkhandha
+  - sakkāya-diṭṭhi
+  - paññatti
+  - suññatā
+  - sammutisacca
+  opposites:
+  - term: attā
+  nid: 1795830964270
+  cid: 1795830964271
+  guid: 'qX_D}FB|c3'
+- term: paṭicca-samuppāda
+  en:
+    reading: paṭícca-samuppā́da
+    translation: "dependent origination (lit. “arising together in dependence”)"
+    explanation: "A twelve-link chain of causes (SN 12.1) that produces suffering and the cycle of rebirth (saṃsāra). In the Goenka tradition the link from sensation (vedanā) to craving (taṇhā) is singled out; equanimity (upekkhā) toward sensations breaks the chain."
+  ru:
+    reading: пати́чча-самуппа́да
+    translation: взаимозависимое возникновение
+    explanation: 'Двенадцатизвенная цепь причин (SN 12.1), порождающая страдание и круговорот рождений (saṃsāra). Гое́нка выделяет звено vedanā → taṇhā: невозмутимость (upekkhā) к ощущениям разрывает цепь.'
+  parents:
+  - section: Teaching
+  children:
+  - avijjā
+  - saṅkhāra
+  - viññāṇa
+  - nāmarūpa
+  - saḷāyatana
+  - phassa
+  - vedanā
+  - taṇhā
+  - upādāna
+  - bhava
+  - jāti
+  - jarā-maraṇa
+  see_also:
+  - saṃsāra
+  - kamma
+  - saṅkhata
+  - paccaya-pariggaha-ñāṇa
+  - kaṅkhāvitaraṇa-visuddhi
+  opposites: []
+  nid: 1795830964272
+  cid: 1795830964273
+  guid: 'p`}Q(x#3;#'
+- term: avijjā
+  en:
+    reading: avíjjā
+    translation: "ignorance (lit. “not knowing”)"
+    explanation: "Not knowing the four noble truths (ariyasacca) and the true nature of phenomena. The first link of dependent origination and the last of the ten fetters (saṃyojana)."
+  ru:
+    reading: ави́джа
+    translation: неведение
+    explanation: Незнание четырёх благородных истин (ariyasacca) и истинной природы явлений. Первое звено цепи и последняя из десяти оков (saṃyojana).
+  parents:
+  - paṭicca-samuppāda
+  - saṃyojana
+  - anusaya
+  children: []
+  see_also:
+  - moha
+  - pañcuddhambhāgiyāni saṃyojanāni
+  opposites: []
+  nid: 1795830964274
+  cid: 1795830964275
+  guid: 'miLH)(s[w3'
+- term: nāmarūpa
+  en:
+    reading: nāmarū́pa
+    translation: "mind and matter (lit. “name and form”)"
+    explanation: "The psychophysical stream that is taken for a self; the fourth link of dependent origination. In Vipassana it is what is investigated directly."
+  ru:
+    reading: намару́па
+    translation: ум и материя (букв. «имя и форма»)
+    explanation: Психофизический поток, который принимают за «я». Четвёртое звено цепи; в випа́ссане — то, что исследуется напрямую.
+  parents:
+  - paṭicca-samuppāda
+  children:
+  - nāma
+  - rūpa
+  see_also:
+  - pañcakkhandha
+  - nāmarūpa-pariccheda-ñāṇa
+  - upādāyarūpa
+  opposites: []
+  nid: 1795830964276
+  cid: 1795830964277
+  guid: 'eP@J#5(Tqm'
+- term: nāma
+  en:
+    reading: nā́ma
+    translation: "mind; mentality (lit. “name”)"
+    explanation: "The mental side of experience; according to MN 9 it is sensation (vedanā), perception (saññā), intention (cetanā), contact (phassa) and attention (manasikāra)."
+  ru:
+    reading: на́ма
+    translation: ум, ментальное
+    explanation: Ментальная сторона опыта; по MN 9 — ощущение (vedanā), восприятие (saññā), намерение (cetanā), контакт (phassa), внимание (manasikāra).
+  parents:
+  - nāmarūpa
+  children: []
+  see_also:
+  - citta
+  - cetasika
+  opposites: []
+  nid: 1795830964278
+  cid: 1795830964279
+  guid: 'nssTYv`LH{'
+- term: saḷāyatana
+  en:
+    reading: saḷāyátana
+    translation: "six sense doors (six sense spheres)"
+    explanation: "The six doors of experience: eye (cakkhu), ear (sota), nose (ghāna), tongue (jivhā), body (kāya) and mind (mano). The fifth link of dependent origination. Their objects are the six external sense spheres (cha bāhirāni āyatanāni)."
+  ru:
+    reading: салая́тана
+    translation: шесть сфер чувств
+    explanation: Шесть «врат» опыта — глаз (cakkhu), ухо (sota), нос (ghāna), язык (jivhā), тело (kāya), ум (mano). Пятое звено цепи. Их объекты — шесть внешних сфер (cha bāhirāni āyatanāni).
+  parents:
+  - paṭicca-samuppāda
+  children:
+  - cakkhu
+  - sota
+  - ghāna
+  - jivhā
+  - kāya
+  - mano
+  see_also:
+  - phassa
+  - cha bāhirāni āyatanāni
+  - indriyasaṃvara
+  opposites: []
+  nid: 1795830964280
+  cid: 1795830964281
+  guid: 'n2&i,/=uBh'
+- term: cakkhu
+  en:
+    reading: cákkhu
+    translation: "eye"
+    explanation: "The organ of sight; its object is the visual object (rūpa)."
+  ru:
+    reading: ча́ккху
+    translation: глаз
+    explanation: Орган зрения; его объект — видимое (rūpa).
+  parents:
+  - saḷāyatana
+  children: []
+  see_also:
+  - rūpa
+  opposites: []
+  nid: 1795830964282
+  cid: 1795830964283
+  guid: 'JUHpTZT,qR'
+- term: sota
+  en:
+    reading: sóta
+    translation: "ear"
+    explanation: "The organ of hearing; its object is sound (sadda). Not to be confused with sota in sotāpanna, where the word means stream."
+  ru:
+    reading: со́та
+    translation: ухо
+    explanation: Орган слуха; объект — звук (sadda). Не путать с sota «поток» в sotāpanna.
+  parents:
+  - saḷāyatana
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964284
+  cid: 1795830964285
+  guid: 'vv8Gg]tXd*'
+- term: ghāna
+  en:
+    reading: ghā́na
+    translation: "nose"
+    explanation: "The organ of smell; its object is smell (gandha)."
+  ru:
+    reading: гха́на
+    translation: нос
+    explanation: Орган обоняния; объект — запах (gandha).
+  parents:
+  - saḷāyatana
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964286
+  cid: 1795830964287
+  guid: 'O,l;b7WC5`'
+- term: jivhā
+  en:
+    reading: jívhā
+    translation: "tongue"
+    explanation: "The organ of taste; its object is taste (rasa)."
+  ru:
+    reading: джи́вха
+    translation: язык
+    explanation: Орган вкуса; объект — вкус (rasa).
+  parents:
+  - saḷāyatana
+  children: []
+  see_also: []
+  opposites: []
+  nid: 1795830964288
+  cid: 1795830964289
+  guid: 'A<?T8^P+k'
+- term: kāya
+  en:
+    reading: kā́ya
+    translation: "body"
+    explanation: "The organ of touch; its object is touch (phoṭṭhabba). The word also means the body as a whole, as in kāyānupassanā."
+  ru:
+    reading: ка́я
+    translation: тело
+    explanation: Орган осязания; объект — осязаемое (phoṭṭhabba). Также — тело в целом, как в kāyānupassanā.
+  parents:
+  - saḷāyatana
+  children: []
+  see_also:
+  - kāyānupassanā
+  - iriyāpatha
+  - paṭikūlamanasikāra
+  - dhātumanasikāra
+  - navasivathikā
+  opposites: []
+  nid: 1795830964290
+  cid: 1795830964291
+  guid: 'uuvgV_3k2V'
+- term: mano
+  en:
+    reading: máno
+    translation: "mind"
+    explanation: "The sixth door; its objects are thoughts and other mental phenomena (dhammā)."
+  ru:
+    reading: ма́но
+    translation: ум (шестая сфера чувств)
+    explanation: Шестая «дверь»; её объекты — мысли и другие ментальные явления (dhammā).
+  parents:
+  - saḷāyatana
+  children: []
+  see_also:
+  - citta
+  opposites: []
+  nid: 1795830964292
+  cid: 1795830964293
+  guid: 'y+c#]DT:]L'
+- term: taṇhā
+  en:
+    reading: táṇhā
+    translation: "craving (lit. “thirst”)"
+    explanation: "The cause of suffering, the second truth (samudaya-sacca) and the eighth link of dependent origination. In the Goenka tradition it is a blind reaction to sensations (vedanā): a pull toward the pleasant and a push away from the unpleasant."
+  ru:
+    reading: та́нха
+    translation: жажда
+    explanation: 'Причина страдания — вторая истина (samudaya-sacca) — и восьмое звено цепи. У Гое́нки — слепая реакция на ощущения (vedanā): тяга к приятному и отталкивание неприятного.'
+  parents:
+  - paṭicca-samuppāda
+  children:
+  - kāma-taṇhā
+  - bhava-taṇhā
+  - vibhava-taṇhā
+  see_also:
+  - samudaya-sacca
+  - lobha
+  - rāga
+  - upādāna
+  - vedanā
+  - punabbhava
+  opposites: []
+  nid: 1795830964294
+  cid: 1795830964295
+  guid: 'lY/0&bQa(^'
+- term: kāma-taṇhā
+  en:
+    reading: kā́ma-táṇhā
+    translation: "craving for sensual pleasures (lit. “thirst for sensual pleasure”)"
+    explanation: "Craving for the pleasant in the five strands of sensuality (pañca kāmaguṇa): visual objects, sounds, smells, tastes and touches."
+  ru:
+    reading: ка́ма-та́нха
+    translation: жажда чувственных удовольствий
+    explanation: 'Тяга к приятному в пяти «нитях» чувственности (pañca kāmaguṇa): образам, звукам, запахам, вкусам и касаниям.'
+  parents:
+  - taṇhā
+  children: []
+  see_also:
+  - kāmacchanda
+  - kāmarāga
+  opposites: []
+  nid: 1795830964296
+  cid: 1795830964297
+  guid: 'u]-#>:<Y+}'
+- term: bhava-taṇhā
+  en:
+    reading: bháva-táṇhā
+    translation: "craving for repeated rebirth (craving for becoming)"
+    explanation: "Craving to be, to become and to continue; according to the commentaries, it is linked with the view of eternalism (sassata-diṭṭhi)."
+  ru:
+    reading: бха́ва-та́нха
+    translation: жажда существования
+    explanation: Тяга быть, становиться, продолжаться; по комментариям, связана с воззрением вечности (sassata-diṭṭhi).
+  parents:
+  - taṇhā
+  children: []
+  see_also:
+  - bhava
+  - bhavarāga
+  opposites: []
+  nid: 1795830964298
+  cid: 1795830964299
+  guid: 'p(f1W$tyYo'
+- term: vibhava-taṇhā
+  en:
+    reading: víbhava-táṇhā
+    translation: "craving for annihilation (craving for nonexistence)"
+    explanation: "Craving for nonexistence, for the annihilation of the self; according to the commentaries, it is linked with the view of annihilation (uccheda-diṭṭhi)."
+  ru:
+    reading: ви́бхава-та́нха
+    translation: жажда несуществования
+    explanation: Тяга к несуществованию, к уничтожению «я» (в практике Гое́нки — и к избавлению от неприятного); по комментариям, связана с воззрением уничтожения (uccheda-diṭṭhi).
+  parents:
+  - taṇhā
+  children: []
+  see_also:
+  - dosa
+  opposites: []
+  nid: 1795830964300
+  cid: 1795830964301
+  guid: 'd^+wxiqLqV'
+- term: upādāna
+  en:
+    reading: upādā́na
+    translation: "clinging; attachment (grasping)"
+    explanation: "A firm grip, the ninth link of dependent origination; craving (taṇhā) is its condition. Four kinds: clinging to sensual pleasures (kāmupādāna; craving intensified), to views (diṭṭhupādāna), to rites and rules (sīlabbatupādāna) and to a doctrine of self (attavādupādāna). One who has no clinging depends on nothing (anissita)."
+  ru:
+    reading: упада́на
+    translation: цепляние
+    explanation: 'Крепкая хватка, девятое звено; её условие — жажда (taṇhā). Четыре вида: к чувственному (kāmupādāna; усиленная жажда), к воззрениям (diṭṭhupādāna), к обрядам и правилам (sīlabbatupādāna), к учению о «я» (attavādupādāna).'
+  parents:
+  - paṭicca-samuppāda
+  children: []
+  see_also:
+  - taṇhā
+  - pañcakkhandha
+  - pañcupādānakkhandha
+  - diṭṭhi
+  opposites: []
+  nid: 1795830964302
+  cid: 1795830964303
+  guid: 'EV3z?WE(Qh'
+- term: bhava
+  en:
+    reading: bháva
+    translation: "becoming"
+    explanation: "The process of becoming that leads to a new birth (jāti); the tenth link of dependent origination."
+  ru:
+    reading: бха́ва
+    translation: становление, существование
+    explanation: Процесс становления, ведущий к новому рождению (jāti); десятое звено.
+  parents:
+  - paṭicca-samuppāda
+  children: []
+  see_also:
+  - bhava-taṇhā
+  - saṃsāra
+  - punabbhava
+  opposites: []
+  nid: 1795830964304
+  cid: 1795830964305
+  guid: 'CjnP2|?okJ'
+- term: jāti
+  en:
+    reading: jā́ti
+    translation: "birth"
+    explanation: "The eleventh link of dependent origination: the appearance of the aggregates (khandha) in a new existence."
+  ru:
+    reading: джа́ти
+    translation: рождение
+    explanation: 'Одиннадцатое звено: появление совокупностей (khandha) в новом существовании.'
+  parents:
+  - paṭicca-samuppāda
+  children: []
+  see_also:
+  - saṃsāra
+  - punabbhava
+  - paṭisandhi
+  - ekabījī
+  opposites: []
+  nid: 1795830964306
+  cid: 1795830964307
+  guid: 'LOi&{46[<:'
+- term: jarā-maraṇa
+  en:
+    reading: járā-máraṇa
+    translation: "decay and death (aging and dying)"
+    explanation: "The twelfth link of dependent origination; together with sorrow (soka), weeping (parideva), pain (dukkha), grief (domanassa) and despair (upāyāsa) it makes up the whole mass of suffering (dukkhakkhandha)."
+  ru:
+    reading: джа́ра-ма́рана
+    translation: старость и смерть
+    explanation: Двенадцатое звено; вместе с печалью (soka), плачем (parideva), болью (dukkha), горем (domanassa) и отчаянием (upāyāsa) — «вся масса страдания» (dukkhakkhandha).
+  parents:
+  - paṭicca-samuppāda
+  children: []
+  see_also:
+  - dukkha-sacca
+  opposites: []
+  nid: 1795830964308
+  cid: 1795830964309
+  guid: 'KUwcSI.n/6'
+- term: saṃsāra
+  en:
+    reading: saṃsā́ra
+    translation: "cycle of rebirth (wandering on)"
+    explanation: "The word means wandering: a series of births and deaths, kept going by ignorance (avijjā) and craving (taṇhā). Its beginning cannot be seen (SN 15.1), but it ends with nibbāna, when craving is uprooted."
+  ru:
+    reading: санса́ра
+    translation: круговорот рождений
+    explanation: 'Букв. «блуждание»: череда рождений и смертей, поддерживаемая неведением (avijjā) и жаждой (taṇhā); начало её не видно (SN 15.1), но она прекращается в нибба́не, когда жажда искоренена.'
+  parents:
+  - section: Teaching
+  children:
+  - punabbhava
+  - paṭisandhi
+  see_also:
+  - jāti
+  - paṭicca-samuppāda
+  - bhava
+  - saṃyojana
+  - kolaṅkola
+  opposites:
+  - nibbāna
+  nid: 1795830964310
+  cid: 1795830964311
+  guid: 'PJTfV<j:wf'
+- term: punabbhava
+  en:
+    reading: punábbhava
+    translation: "renewed existence; rebirth"
+    explanation: "Becoming again after death (puna means again, bhava becoming). Craving (taṇhā) is ponobbhavikā, leading to a new existence (SN 56.11). The Buddha said of himself natthi dāni punabbhavo, that is, there is no further existence for him."
+  ru:
+    reading: пуна́ббхава
+    translation: повторное существование, новое рождение
+    explanation: 'Новое становление после смерти (puna «снова» + bhava). Жажда (taṇhā) — ponobbhavikā, «ведущая к новому существованию» (SN 56.11). Бу́дда о себе: «natthi dāni punabbhavo» — «нового существования больше нет».'
+  parents:
+  - saṃsāra
+  children: []
+  see_also:
+  - taṇhā
+  - bhava
+  - jāti
+  - paṭisandhi
+  opposites: []
+  nid: 1795830964312
+  cid: 1795830964313
+  guid: 'FW>QLip5N{'
+- term: paṭisandhi
+  en:
+    reading: paṭisándhi
+    translation: "rebirth-linking"
+    explanation: "In the Abhidhamma and the commentaries, the function (kicca) of mind (citta) at the first moment of a new life; it joins that life to the previous one. Next comes bhavaṅga, and cuti ends the life."
+  ru:
+    reading: патиса́ндхи
+    translation: связь с новым рождением
+    explanation: 'В Абхидха́мме и комментариях — функция (kicca) ума (citta) в первый миг новой жизни: он «соединяет» её с прежней. Следом идёт bhavaṅga, жизнь завершает cuti.'
+  parents:
+  - saṃsāra
+  children: []
+  see_also:
+  - viññāṇa
+  - citta
+  - jāti
+  - punabbhava
+  opposites: []
+  nid: 1795830964314
+  cid: 1795830964315
+  guid: 'H)JWDjR06m'
+- term: kamma
+  en:
+    reading: kámma
+    translation: "action (deed)"
+    explanation: "Action of body, speech or mind (kāya, vacī, mano), driven by intention (cetanā); in AN 6.63, intention is what the Buddha calls kamma. The result of an action comes from the intention behind it and ripens under suitable conditions (vipāka)."
+  ru:
+    reading: ка́мма
+    translation: намеренное действие, карма
+    explanation: 'Действие тела, речи или ума (kāya, vacī, mano), движимое намерением (cetanā): «намерение я называю ка́ммой» (AN 6.63). Результат действия вытекает из стоящего за ним намерения и при подходящих условиях созревает (vipāka).'
+  parents:
+  - section: Teaching
+  children:
+  - kammassakatā
+  see_also:
+  - vipāka
+  - cetanā
+  - saṅkhāra
+  - sammā-diṭṭhi
+  - paṭicca-samuppāda
+  - Jātaka
+  opposites: []
+  nid: 1795830964316
+  cid: 1795830964317
+  guid: 'lUam_wQyqA'
+- term: kammassakatā
+  en:
+    reading: kammassákatā
+    translation: "ownership of one's own actions"
+    explanation: "Awareness that one owns one's actions: in AN 5.57, kammassakomhi kammadāyādo, that is, I own my kamma and inherit it. In AN 5.161, a way to calm resentment toward a person is the thought kammassako ayamāyasmā, that is, he owns his kamma."
+  ru:
+    reading: каммасса́ката
+    translation: владение своей ка́ммой
+    explanation: 'Осознание, что ты владелец своих поступков: «kammassakomhi kammadāyādo» — «я владелец ка́ммы, наследник ка́ммы» (AN 5.57). В AN 5.161 — способ унять обиду на человека: «kammassako ayamāyasmā» — он владелец своей ка́ммы.'
+  parents:
+  - kamma
+  children: []
+  see_also:
+  - vipāka
+  - cetanā
+  - khanti
+  opposites: []
+  nid: 1795830964318
+  cid: 1795830964319
+  guid: 'JQ!>guqCwT'
+- term: vipāka
+  en:
+    reading: vipā́ka
+    translation: "effect (ripening)"
+    explanation: "The result of past intentional actions (kamma), experienced as pleasant, unpleasant or neutral; but not every sensation is the result of kamma (SN 36.21)."
+  ru:
+    reading: випа́ка
+    translation: плод ка́ммы
+    explanation: Результат прошлых намеренных действий (kamma), переживаемый как приятный, неприятный или нейтральный опыт; но не всякое ощущение — плод ка́ммы (SN 36.21).
+  parents:
+  - section: Teaching
+  children: []
+  see_also:
+  - kamma
+  - vedanā
+  - kammassakatā
+  opposites: []
+  nid: 1795830964320
+  cid: 1795830964321
+  guid: 'g/I$?SR_ZD'
+- term: paramattha-dhamma
+  en:
+    reading: paramáttha-dhámma
+    translation: "ultimate realities (things in the highest sense)"
+    explanation: "A category of the Abhidhamma (Abhidhammattha-saṅgaha): what exists in the highest sense, not as a concept (paññatti). The four are mind (citta), mental factors (cetasika), matter (rūpa) and nibbāna. The objects of insight (vipassanā) are the first three, which are conditioned; nibbāna is the object of the path and fruition."
+  ru:
+    reading: парама́ттха-дха́мма
+    translation: четыре высшие реальности
+    explanation: 'Категория Абхидха́ммы (Abhidhammattha-saṅgaha): то, что существует в высшем смысле, а не как понятие (paññatti), — ум (citta), ментальные факторы (cetasika), материя (rūpa) и нибба́на (nibbāna). Объект випа́ссаны — первые три, обусловленные; нибба́на — объект пути и плода.'
+  parents:
+  - section: Teaching
+  children:
+  - citta
+  - cetasika
+  - rūpa
+  - nibbāna
+  see_also:
+  - saṅkhata
+  - asaṅkhata
+  - Abhidhamma-piṭaka
+  - sammutisacca
+  opposites:
+  - paññatti
+  nid: 1795830964322
+  cid: 1795830964323
+  guid: 'Li*P/47z`'
+- term: citta
+  en:
+    reading: cítta
+    translation: "mind"
+    explanation: "The knowing element of experience. According to the Abhidhamma, one state of mind arises at each moment together with its accompanying factors (cetasika)."
+  ru:
+    reading: чи́тта
+    translation: ум, состояние ума
+    explanation: Сознающее начало. По Абхидха́мме в каждый момент возникает одно состояние ума вместе с сопутствующими факторами (cetasika).
+  parents:
+  - paramattha-dhamma
+  - iddhipāda
+  children: []
+  see_also:
+  - viññāṇa
+  - mano
+  - cittānupassanā
+  - nāma
+  - cetasika
+  - sabbacittasādhāraṇa
+  - paṭisandhi
+  opposites: []
+  nid: 1795830964324
+  cid: 1795830964325
+  guid: 'O!K)p,!ok^'
+- term: cetasika
+  en:
+    reading: cetásika
+    translation: "mental factors (mental concomitants)"
+    explanation: "Qualities that accompany each moment of mind (citta): contact (phassa), sensation (vedanā), perception (saññā), intention (cetanā), attention (manasikāra) and others. Seven are in every moment; the rest only in some: six common to wholesome (kusala) and unwholesome (akusala) states, 14 unwholesome, 25 beautiful (sobhana). The Abhidhamma counts 52."
+  ru:
+    reading: чета́сика
+    translation: ментальные факторы
+    explanation: 'Качества, сопровождающие каждый момент ума (citta): контакт (phassa), ощущение (vedanā), восприятие (saññā), намерение (cetanā), внимание (manasikāra) и другие. Семь есть в каждом моменте ума, остальные — лишь в некоторых: шесть, общих для благих (kusala) и неблагих (akusala) состояний, 14 неблагих и 25 прекрасных (sobhana). В Абхидха́мме их 52.'
+  parents:
+  - paramattha-dhamma
+  children:
+  - phassa
+  - vedanā
+  - saññā
+  - cetanā
+  - manasikāra
+  - ekaggatā
+  - sabbacittasādhāraṇa
+  see_also:
+  - citta
+  - nāma
+  opposites: []
+  nid: 1795830964326
+  cid: 1795830964327
+  guid: 'yIJ~>;np[V'
+- term: phassa
+  en:
+    reading: phássa
+    translation: "contact (touch)"
+    explanation: "The meeting of a sense organ, an object and consciousness (viññāṇa); the sixth link of dependent origination. Sensation (vedanā) arises from contact, as phassa-paccayā vedanā says."
+  ru:
+    reading: пха́сса
+    translation: контакт
+    explanation: 'Встреча органа чувств, объекта и сознания (viññāṇa); шестое звено. Из контакта рождается ощущение: phassa-paccayā vedanā.'
+  parents:
+  - paṭicca-samuppāda
+  - cetasika
+  children: []
+  see_also:
+  - vedanā
+  - saḷāyatana
+  - cha bāhirāni āyatanāni
+  - sabbacittasādhāraṇa
+  opposites: []
+  nid: 1795830964328
+  cid: 1795830964329
+  guid: 'xBrLr_hBs$'
+- term: cetanā
+  en:
+    reading: cétanā
+    translation: "volition; intention (will)"
+    explanation: "A mental factor (cetasika) that directs the mind (citta) to action; it is present in every moment of mind. Kamma is intention that is wholesome or unwholesome; the Buddha called intention kamma."
+  ru:
+    reading: че́тана
+    translation: намерение, воление
+    explanation: Ментальный фактор (cetasika), направляющий ум к действию; есть в каждом моменте ума. Ка́мма — благое или неблагое намерение; именно намерение Бу́дда называл ка́ммой.
+  parents:
+  - cetasika
+  children: []
+  see_also:
+  - kamma
+  - saṅkhāra
+  - kammassakatā
+  - sabbacittasādhāraṇa
+  opposites: []
+  nid: 1795830964330
+  cid: 1795830964331
+  guid: 'CI+YHuuTh8'
+- term: manasikāra
+  en:
+    reading: manasikā́ra
+    translation: "attention"
+    explanation: "Turning the mind (citta) to an object. Yoniso manasikāra is wise attention, seeing phenomena as they are; ayoniso is unwise, feeding the mental defilements (kilesa)."
+  ru:
+    reading: манасика́ра
+    translation: внимание
+    explanation: Обращение ума к объекту. Yoniso manasikāra — мудрое внимание, видящее явления как они есть; ayoniso — немудрое, питающее загрязнения (kilesa).
+  parents:
+  - cetasika
+  children:
+  - yoniso manasikāra
+  see_also:
+  - sati
+  - sabbacittasādhāraṇa
+  opposites: []
+  nid: 1795830964332
+  cid: 1795830964333
+  guid: 'D.4/`lm&G$'
+- term: yoniso manasikāra
+  en:
+    reading: yóniso manasikā́ra
+    translation: "wise attention"
+    explanation: "Attention directed to the true nature of phenomena: the impermanent is seen as impermanent (anicca). The third factor of stream entry (sotāpattiyaṅga); it feeds the factors of enlightenment (bojjhaṅga)."
+    glosses:
+      ayoniso manasikāra: "unwise attention"
+  ru:
+    reading: йо́нисо манасика́ра
+    translation: мудрое внимание
+    explanation: 'Внимание, обращённое к истинной природе явлений: непостоянное видится как непостоянное (anicca). Третий фактор вхождения в поток; питает факторы пробуждения (bojjhaṅga).'
+    glosses:
+      ayoniso manasikāra: немудрое внимание, питающее загрязнения
+  parents:
+  - manasikāra
+  - sotāpattiyaṅga
+  children: []
+  see_also:
+  - satta bojjhaṅgā
+  - dhamma-vicaya
+  opposites:
+  - term: ayoniso manasikāra
+  nid: 1795830964334
+  cid: 1795830964335
+  guid: 'k,Ny2zQI2j'
+- term: ekaggatā
+  en:
+    reading: ekággatā
+    translation: "one-pointedness"
+    explanation: "Gathering of the mind (citta) on a single object, the essence of concentration (samādhi). According to the Abhidhamma, in a weak form it is present in every moment of mind."
+  ru:
+    reading: эка́ггата
+    translation: однонаправленность ума
+    explanation: Собранность ума на одном объекте — суть сосредоточения (samādhi). По Абхидха́мме в слабой форме она есть в каждом моменте ума.
+  parents:
+  - cetasika
+  - jhāna
+  children: []
+  see_also:
+  - samādhi
+  - sammā-samādhi
+  - sabbacittasādhāraṇa
+  opposites: []
+  nid: 1795830964336
+  cid: 1795830964337
+  guid: 'LB/9RO@`$u'
+- term: sabbacittasādhāraṇa
+  en:
+    reading: sabbacittasādhā́raṇa
+    translation: "universal mental factors"
+    explanation: "A term of the Abhidhamma: seven factors (cetasika) present in every moment of mind (citta): contact (phassa), sensation (vedanā), perception (saññā), intention (cetanā), one-pointedness (ekaggatā), life faculty (jīvitindriya) and attention (manasikāra)."
+  ru:
+    reading: саббачиттасадха́рана
+    translation: универсальные ментальные факторы
+    explanation: 'Термин Абхидха́ммы: семь факторов (cetasika), присутствующих в каждом моменте ума (citta): phassa, vedanā, saññā, cetanā, ekaggatā, jīvitindriya и manasikāra.'
+  parents:
+  - cetasika
+  children: []
+  see_also:
+  - citta
+  - phassa
+  - vedanā
+  - saññā
+  - cetanā
+  - manasikāra
+  - ekaggatā
+  opposites: []
+  nid: 1795830964338
+  cid: 1795830964339
+  guid: 'b_S(_1qW#8'
+- term: nibbāna
+  en:
+    reading: nibbā́na
+    translation: "extinction; liberation (lit. “blowing out”)"
+    explanation: "Literally the extinguishing of the fire of craving (rāga), hatred (dosa) and delusion (moha); the complete end of suffering. It is unconditioned (asaṅkhata): it neither arises nor passes away. Two elements of one nibbāna (Itivuttaka 44): with remainder (saupādisesa) in a living liberated being (arahant), without remainder (anupādisesa) after death."
+  ru:
+    reading: нибба́на
+    translation: угасание, освобождение
+    explanation: 'Букв. «угасание» огня страсти (rāga), ненависти (dosa) и заблуждения (moha); полное прекращение страдания. Необусловленное (asaṅkhata) — то, что не возникает и не исчезает. Два элемента одной нибба́ны (Itivuttaka 44): с остатком (saupādisesa) — у живого арха́та, без остатка (anupādisesa) — после его кончины.'
+  parents:
+  - paramattha-dhamma
+  children:
+  - saupādisesā nibbānadhātu
+  - anupādisesā nibbānadhātu
+  see_also:
+  - nirodha-sacca
+  - magga-ñāṇa
+  - asaṅkhata
+  - phala-ñāṇa
+  - arahant
+  - ñāṇadassana-visuddhi
+  - vimokkha-mukha
+  - lokuttara
+  - Aniccā vata saṅkhārā
+  - ekāyano maggo
+  opposites:
+  - saṃsāra
+  nid: 1795830964340
+  cid: 1795830964341
+  guid: 'M>X.G%g/>.'
+- term: saupādisesā nibbānadhātu
+  en:
+    reading: saupādisésā nibbānadhā́tu
+    translation: "Nibbāna with a remainder"
+    explanation: "The nibbāna of a liberated being (arahant) while alive (Itivuttaka 44): the five senses still work and the pleasant and unpleasant are felt, but craving, hatred and delusion are already gone (rāgakkhayo, dosakkhayo, mohakkhayo)."
+  ru:
+    reading: саупадисе́са ниббанадха́ту
+    translation: нибба́на с остатком
+    explanation: 'Нибба́на арха́та, пока он жив (Itivuttaka 44): пять органов чувств ещё действуют, приятное и неприятное он чувствует, но страсти, ненависти и заблуждения уже нет (rāgakkhayo, dosakkhayo, mohakkhayo).'
+  parents:
+  - nibbāna
+  children: []
+  see_also:
+  - arahant
+  - vedanā
+  opposites:
+  - anupādisesā nibbānadhātu
+  nid: 1795830964342
+  cid: 1795830964343
+  guid: 'h*D!^^)D(&'
+- term: anupādisesā nibbānadhātu
+  en:
+    reading: anupādisésā nibbānadhā́tu
+    translation: "Nibbāna with no remainder"
+    explanation: "The nibbāna of a liberated being (arahant) after death (Itivuttaka 44): sabbavedayitāni anabhinanditāni sīti bhavissanti, that is, all that is felt, no longer delighted in, will grow cool on the spot. The verses call it samparāyikā, belonging to the future."
+  ru:
+    reading: анупадисе́са ниббанадха́ту
+    translation: нибба́на без остатка
+    explanation: 'Нибба́на арха́та после смерти (Itivuttaka 44): всё чувствуемое, уже не радующее, «остынет здесь же» (sabbavedayitāni anabhinanditāni sīti bhavissanti); в стихах — «относящаяся к будущему» (samparāyikā).'
+  parents:
+  - nibbāna
+  children: []
+  see_also:
+  - arahant
+  - vedanā
+  - asaṅkhata
+  opposites:
+  - saupādisesā nibbānadhātu
+  nid: 1795830964344
+  cid: 1795830964345
+  guid: 'sJF0_zIA%O'
+- term: paññatti
+  en:
+    reading: paññátti
+    translation: "concept; apparent truth (designation)"
+    explanation: "Names and concepts, such as person, self and hand, that stand for groups of ultimate realities. In the Goenka tradition the close notion is apparent truth (sammutisacca), from which practice leads on to the ultimate truth."
+  ru:
+    reading: пання́тти
+    translation: понятие, условное обозначение
+    explanation: Имена и понятия — «я», «человек», «рука», — которыми называют совокупности высших реальностей. У Гое́нки близкое понятие — «кажущаяся истина» (sammutisacca), от которой практика ведёт к высшей.
+  parents:
+  - section: Teaching
+  children: []
+  see_also:
+  - anattā
+  - pañcakkhandha
+  - sammutisacca
+  opposites:
+  - paramattha-dhamma
+  nid: 1795830964346
+  cid: 1795830964347
+  guid: 'F_fjlzR(OH'
+- term: saṅkhata
+  en:
+    reading: sáṅkhata
+    translation: "conditioned things (lit. “put together”)"
+    explanation: "Whatever arises from causes and conditions: in AN 3.47, its arising, vanishing and change are evident. These three signs (saṅkhatalakkhaṇa) differ from the three characteristics (tilakkhaṇa), which it also has."
+  ru:
+    reading: са́нкхата
+    translation: обусловленное
+    explanation: 'Всё, что возникает из причин и условий: у него заметны возникновение, исчезновение и изменение (AN 3.47). Эти три признака (saṅkhatalakkhaṇa) — не то же, что три характеристики (tilakkhaṇa), которые ему тоже присущи.'
+  parents:
+  - section: Teaching
+  children: []
+  see_also:
+  - tilakkhaṇa
+  - saṅkhāra
+  - paṭicca-samuppāda
+  - saṅkhāra-dukkhatā
+  - paramattha-dhamma
+  opposites:
+  - asaṅkhata
+  nid: 1795830964348
+  cid: 1795830964349
+  guid: 'e<e-G3M#tQ'
+- term: asaṅkhata
+  en:
+    reading: asáṅkhata
+    translation: "unconditioned (lit. “not put together”)"
+    explanation: "That in which no arising, vanishing or change is evident (AN 3.47); it is nibbāna, the extinction of craving (rāga), hatred (dosa) and delusion (moha), as in SN 43.12."
+  ru:
+    reading: аса́нкхата
+    translation: необусловленное
+    explanation: 'То, у чего нет ни возникновения, ни исчезновения, ни изменения (AN 3.47), — нибба́на (nibbāna): угасание страсти, ненависти и заблуждения (SN 43.12).'
+  parents:
+  - section: Teaching
+  children: []
+  see_also:
+  - nibbāna
+  - paramattha-dhamma
+  - lokuttara
+  - anupādisesā nibbānadhātu
+  opposites:
+  - saṅkhata
+  nid: 1795830964350
+  cid: 1795830964351
+  guid: 'hHi@EjfH+D'
+- term: sammutisacca
+  en:
+    reading: sammutisácca
+    translation: "conventional truth (truth by common agreement)"
+    explanation: "In the commentaries it is conventional truth, expressed in words such as person, self and hand; opposed to it is paramatthasacca, the ultimate truth. In the Goenka tradition it is called apparent truth; both it and the ultimate truth are to be seen."
+    glosses:
+      paramatthasacca: "ultimate truth"
+  ru:
+    reading: саммутиса́чча
+    translation: кажущаяся истина (условная истина)
+    explanation: 'В комментариях — истина по условности («человек», «я», «рука»); ей противопоставлена paramatthasacca, высшая истина. В традиции Гое́нки — «кажущаяся истина»: видеть нужно и её, и высшую.'
+    glosses:
+      paramatthasacca: высшая истина
+  parents:
+  - section: Teaching
+  children: []
+  see_also:
+  - paññatti
+  - paramattha-dhamma
+  - anattā
+  opposites:
+  - term: paramatthasacca
+  nid: 1795830964352
+  cid: 1795830964353
+  guid: 'GLK&uFjOS>'

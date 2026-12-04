@@ -1,0 +1,627 @@
+# Sourced glossary of subdeck 7 (Insight): one entry per card of dict/7-Insight.yaml.
+# It is the citation record of the English card text. It is not a build input: build.py never reads it.
+# Rules: STYLE.md. Sources: sources.yaml. Renderings are in own words; no text is copied from any source.
+# `en` is the translation line; it is composed from `tradition` and `literal`. `facts` lists each fact claim of the explanation with its source item; it is empty when the explanation makes none.
+# `options` (status choice): A and B; the top level repeats A. A source item may carry `printed_as`: the Pāli spelling the book prints, when it differs from the term (that form is accepted).
+
+section: {en: Insight, src: names-p4, loc: §2}
+
+entries:
+- term: vipassanā-ñāṇa
+  nid: 1795830964572
+  en: insight knowledge
+  tradition: insight knowledge
+  literal: insight knowledge
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 88, for: tradition, pdf: 111}
+  - {src: dpd, loc: s.v. vipassanāñāṇa, for: literal, id: 68381}
+  status: ok
+  note: Ledi prints the phrase for the stage reached by practice of meditation. It follows the core renderings insight and knowledge.
+  facts: []
+- term: gotrabhū-ñāṇa
+  nid: 1795830964574
+  en: knowledge of change of lineage
+  tradition: null
+  literal: knowledge of change of lineage
+  sources:
+  - {src: dpd, loc: s.v. gotrabhū 3, for: literal, id: 25295}
+  - {src: dpd, loc: s.v. ñāṇa 2, for: literal, id: 28854}
+  status: ok
+  note: No book prints the compound. goenka-ssd speaks of the clan being changed at the first stage of the noble ones, which fits the Russian line.
+  facts: []
+- term: phala-ñāṇa
+  nid: 1795830964576
+  en: knowledge of the fruits
+  tradition: knowledge of the fruits
+  literal: knowledge of the fruit
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 159, for: tradition, pdf: 182}
+  - {src: dpd, loc: s.v. phalañāṇa, for: literal, id: 47596}
+  status: ok
+  note: Ledi lists it beside the knowledge of the paths; the plural fruits is the book's number.
+  facts: []
+- term: paccavekkhaṇa-ñāṇa
+  nid: 1795830964578
+  en: reviewing knowledge
+  tradition: reviewing knowledge
+  literal: reviewing knowledge
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 184, for: tradition, pdf: 207}
+  - {src: dpd, loc: s.v. paccavekkhaṇañāṇa, for: literal, id: 39417}
+  status: ok
+  note: The note on the page explains that the person reviews the path and the fruit after attaining them.
+  facts:
+  - claim: An arahant has no remaining defilements to review
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 184, for: fact, pdf: 207}
+- term: ariya-puggala
+  nid: 1795830964580
+  en: noble person
+  tradition: noble person
+  literal: noble person
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 73, for: tradition, pdf: 87, printed_as: ariyapuggala}
+  - {src: dpd, loc: s.v. ariyapuggala, for: literal, id: 9001}
+  status: ok
+  note: The Journal prints the compound joined. The Russian line is plural; the number is not a difference.
+  facts: []
+- term: sotāpanna
+  nid: 1795830964582
+  en: stream-enterer (one who entered the stream)
+  tradition: stream-enterer
+  literal: one who entered the stream
+  sources:
+  - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  - {src: vri-ubakhin-journal, loc: p. 35, for: tradition, pdf: 49}
+  - {src: dpd, loc: s.v. sotāpanna 2, for: literal, id: 77991}
+  status: ok
+  note: Both books print stream-enterer for the first noble stage of the four.
+  facts: []
+- term: sattakkhattuparama
+  nid: 1795830964584
+  en: reborn at most seven times
+  tradition: null
+  literal: reborn at most seven times
+  sources:
+  - {src: dpd, loc: s.v. sattakkhattuparama, for: literal, id: 57691}
+  status: ok
+  note: No local book prints the word. goenka-ds says the stream-enterer is reborn seven times at most, the same idea.
+  facts: []
+- term: kolaṅkola
+  nid: 1795830964586
+  en: reborn from family to family
+  tradition: null
+  literal: reborn from family to family
+  sources:
+  - {src: dpd, loc: s.v. kolaṅkola, for: literal, id: 23137}
+  status: ok
+  note: No local book prints the word; the DPD sense is a stream-enterer who is reborn in good families a few more times, as the sibling card sattakkhattuparama says reborn.
+  facts: []
+- term: ekabījī
+  nid: 1795830964588
+  en: one more life
+  tradition: null
+  literal: one more life
+  sources:
+  - {src: dpd, loc: s.v. ekabījī, for: literal, id: 17600}
+  status: ok
+  note: No local book prints the word. DPD gives one seed as the literal reading and one remaining human life as the sense, which is the second part of the Russian line.
+  facts: []
+- term: sakadāgāmī
+  nid: 1795830964590
+  en: once-returner (one who returns once)
+  tradition: once-returner
+  literal: one who returns once
+  sources:
+  - {src: goenka-ssd, loc: p. 115, for: tradition, pdf: 133}
+  - {src: vri-ubakhin-journal, loc: p. 130, for: tradition, pdf: 144}
+  - {src: dpd, loc: s.v. sakadāgāmī 1, for: literal, id: 56301}
+  status: ok
+  note: The Goenka glossary names it the second stage of the noble ones.
+  facts: []
+- term: anāgāmī
+  nid: 1795830964592
+  en: non-returner (one who does not come back)
+  tradition: non-returner
+  literal: one who does not come back
+  sources:
+  - {src: vri-mahasati, loc: n. 30, for: tradition}
+  - {src: vri-ubakhin-journal, loc: p. 290, for: tradition, pdf: 304}
+  - {src: dpd, loc: s.v. anāgāmī 1, for: literal, id: 3919}
+  status: ok
+  note: The endnote of the sutta edition names it the third stage of liberation.
+  facts:
+  - claim: A non-returner has ended the five lower fetters
+    sources:
+    - {src: sc, loc: AN 3.86, for: fact}
+    - {src: sc, loc: AN 10.13, for: fact}
+  - claim: A non-returner is reborn spontaneously and extinguished there
+    sources:
+    - {src: sc, loc: AN 3.86, for: fact}
+- term: arahant
+  nid: 1795830964594
+  en: liberated being (lit. “worthy one”)
+  tradition: liberated being
+  literal: worthy one
+  sources:
+  - {src: hart-aol, loc: p. 149, for: tradition, pdf: 154}
+  - {src: goenka-ds, loc: p. 82, for: tradition, pdf: 94}
+  - {src: dpd, loc: s.v. arahant, for: literal, id: 8928}
+  status: ok
+  note: Both glossaries equate it with one who has destroyed the mental impurities; the Russian word for worthy is the DPD sense.
+  facts: []
+- term: satta visuddhiyo
+  nid: 1795830964596
+  en: seven purifications
+  tradition: null
+  literal: seven purifications
+  sources:
+  - {src: dpd, loc: s.v. satta 1.1, for: literal, id: 57675}
+  - {src: dpd, loc: s.v. visuddhi, for: literal, id: 69305}
+  - {src: sc, loc: MN 24, for: sense}
+  status: ok
+  note: The seven names and their order are sutta wording (MN 24, cited), but the numbered term satta visuddhiyo is a commentary scheme (Visuddhimagga). Ledi lists seven visuddhis with the English purifications, not in the form seven purifications; visuddhi is purification in all compounds.
+  facts: []
+- term: sīla-visuddhi
+  nid: 1795830964598
+  en: purification of virtue (purification of morality)
+  tradition: purification of virtue
+  literal: purification of morality
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 161, for: tradition, pdf: 184}
+  - {src: dpd, loc: s.v. sīlavisuddhi, for: literal, id: 63241}
+  status: ok
+  note: Ledi consistently prints virtue where the core sīla rendering is morality; the bracket keeps the core word.
+  facts: []
+- term: citta-visuddhi
+  nid: 1795830964600
+  en: purification of mind
+  tradition: purification of mind
+  literal: purification of mind
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 234, for: tradition, pdf: 257}
+  - {src: dpd, loc: s.v. cittavisuddhi, for: literal, id: 26662}
+  status: ok
+  note: Ledi also prints consciousness for citta on p. 161; mind follows the core rendering and p. 234.
+  facts: []
+- term: khaṇika samādhi
+  nid: 1795830964602
+  en: momentary concentration
+  tradition: momentary concentration
+  literal: momentary concentration
+  sources:
+  - {src: goenka-ds, loc: p. 86, for: tradition, pdf: 98}
+  - {src: dpd, loc: s.v. khaṇikasamādhi, for: literal, id: 23330}
+  status: ok
+  note: The Goenka glossary says it is enough to begin the practice.
+  facts:
+  - claim: 'Goenka glossary: momentary concentration suffices to begin Vipassana'
+    sources:
+    - {src: goenka-ds, loc: p. 87, for: fact, pdf: 99}
+- term: upacāra samādhi
+  nid: 1795830964604
+  en: access concentration (neighborhood concentration)
+  tradition: access concentration
+  literal: neighborhood concentration
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 184, for: tradition, pdf: 207}
+  - {src: goenka-ds, loc: p. 86, for: sense, pdf: 98}
+  - {src: dpd, loc: s.v. upacārasamādhi, for: literal, id: 15454}
+  status: ok
+  note: Goenka prints the word for neighborhood in quotes, with the British spelling; the American spelling is used here.
+  facts: []
+- term: appanā samādhi
+  nid: 1795830964606
+  en: attainment concentration (absorption concentration)
+  tradition: attainment concentration
+  literal: absorption concentration
+  sources:
+  - {src: goenka-ds, loc: p. 87, for: tradition, pdf: 99}
+  - {src: vri-ledi-manuals, loc: p. 158, for: tradition, pdf: 181}
+  - {src: vri-mahasati, loc: n. 18, for: sense}
+  - {src: dpd, loc: s.v. appanāsamādhi, for: literal, id: 6933}
+  status: ok
+  note: The sutta edition and DPD say absorption, matching the Russian word; Goenka and Ledi say attainment.
+  facts:
+  - claim: Appanā samādhi is absorption, the level of jhāna
+    sources:
+    - {src: goenka-ds, loc: p. 87, for: fact, pdf: 99}
+  - claim: Ekaggatā holds the mind steadily on its object
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 50, for: fact, pdf: 73}
+  - claim: Ekaggatā is a jhāna factor
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 49, for: fact, pdf: 72}
+- term: diṭṭhi-visuddhi
+  nid: 1795830964608
+  en: purification of view
+  tradition: purification of view
+  literal: purification of view
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 161, for: tradition, pdf: 184}
+  - {src: dpd, loc: s.v. diṭṭhivisuddhi, for: literal, id: 32559}
+  status: ok
+  note: Follows the core rendering of diṭṭhi as view.
+  facts: []
+- term: nāmarūpa-pariccheda-ñāṇa
+  nid: 1795830964610
+  en: knowledge of the distinction of mind and matter
+  tradition: null
+  literal: knowledge of the distinction of mind and matter
+  sources:
+  - {src: dpd, loc: s.v. nāmarūpa 1, for: literal, id: 36456}
+  - {src: dpd, loc: s.v. pariccheda 3, for: literal, id: 43379}
+  status: ok
+  note: Own wording after DPD. No book prints the compound. Mind and matter follows the core nāmarūpa rendering; the series pattern is knowledge of followed by a noun.
+  facts: []
+- term: kaṅkhāvitaraṇa-visuddhi
+  nid: 1795830964612
+  en: purification by overcoming doubt (purification by crossing over doubt)
+  tradition: purification by overcoming doubt
+  literal: purification by crossing over doubt
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 161, for: tradition, pdf: 184}
+  - {src: dpd, loc: s.v. kaṅkhāvitaraṇavisuddhi, for: literal, id: 19237}
+  status: ok
+  note: Ledi prints the same English in its list of the seven purifications.
+  facts:
+  - claim: Understanding conditions of mind and matter overcomes doubt
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 88, for: fact, pdf: 111}
+    - {src: vri-ledi-manuals, loc: p. 161, for: fact, pdf: 184}
+  - claim: Latent doubt is removed only at stream entry
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 88, for: fact, pdf: 111}
+- term: paccaya-pariggaha-ñāṇa
+  nid: 1795830964614
+  en: knowledge of the discernment of conditions
+  tradition: null
+  literal: knowledge of the discernment of conditions
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 91, for: sense, pdf: 114}
+  - {src: dpd, loc: s.v. paccaya 3, for: literal, id: 39376}
+  - {src: dpd, loc: s.v. pariggaha 6, for: literal, id: 43301}
+  - {src: dpd, loc: s.v. paccayapariggaha, for: literal, id: 39388}
+  status: ok
+  note: Own wording after DPD. Ledi explains it at length as knowledge from fully comprehending the causes of mind and matter, too long for a tradition string. The series pattern is knowledge of followed by a noun.
+  facts: []
+- term: maggāmagga-ñāṇadassana-visuddhi
+  nid: 1795830964616
+  en: purification through knowledge and vision of path and not-path
+  tradition: null
+  literal: purification through knowledge and vision of path and not-path
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 161, for: sense, pdf: 184, printed_as: Maggāmaggañāṇadassana-visuddhi}
+  - {src: dpd, loc: s.v. maggāmaggañāṇadassanavisuddhi, for: literal, id: 50559}
+  status: ok
+  note: Ledi's English is longer than five words and is not used; the wording keeps the shorter parts used elsewhere. The series says through where Ledi says by, which avoids a six-word copy.
+  facts: []
+- term: sammasana-ñāṇa
+  nid: 1795830964618
+  en: knowledge of comprehension
+  tradition: null
+  literal: knowledge of comprehension
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 183, for: sense, pdf: 206}
+  - {src: dpd, loc: s.v. sammasana, for: literal, id: 60775}
+  status: ok
+  note: Ledi glosses it as insight into the three characteristics, too long for a tradition string. The wording follows the series knowledge of X.
+  facts: []
+- term: vipassanupakkilesa
+  nid: 1795830964620
+  en: imperfections of insight
+  tradition: null
+  literal: imperfections of insight
+  sources:
+  - {src: dpd, loc: s.v. vipassanupakkilesa, for: literal, id: 68399}
+  status: ok
+  note: No local book prints the word. Insight follows the core vipassanā rendering.
+  facts: []
+- term: paṭipadā-ñāṇadassana-visuddhi
+  nid: 1795830964622
+  en: purification through knowledge and vision of the path of practice
+  tradition: null
+  literal: purification through knowledge and vision of the path of practice
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 161, for: sense, pdf: 184, printed_as: Paṭipadāñāṇadassana-visuddhi}
+  - {src: dpd, loc: s.v. paṭipadāñāṇadassanavisuddhi, for: literal, id: 40552}
+  status: ok
+  note: Ledi's English is longer than five words and is not used; the page lists it as the sixth purification. The series says through where Ledi says by, and the tail is own wording after DPD.
+  facts: []
+- term: udayabbaya-ñāṇa
+  nid: 1795830964624
+  en: knowledge of arising and passing away
+  tradition: null
+  literal: knowledge of arising and passing away
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 168, for: sense, pdf: 191}
+  - {src: dpd, loc: s.v. udayabbayañāṇa, for: literal, id: 86742}
+  status: ok
+  note: The Journal list of ten stages describes it as knowing the rise and breakup of matter and mind, and Ledi as insight from watching their arising and vanishing. Both fit the Russian line; the wording follows the core rendering of udayabbaya.
+  facts: []
+- term: bhaṅga-ñāṇa
+  nid: 1795830964626
+  en: knowledge of dissolution
+  tradition: null
+  literal: knowledge of dissolution
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 37, for: sense, pdf: 51, printed_as: bhaṅgañāṇa}
+  - {src: dpd, loc: s.v. bhaṅga 2, for: literal, id: 49169}
+  status: ok
+  note: The Journal list of ten stages ties it to clear awareness of the dissolving phase. It follows the core rendering of bhaṅga.
+  facts:
+  - claim: 'Goenka course teaching: observing part by part dissolves the body''s solidity'
+    sources:
+    - {src: goenka-ssd, loc: p. 77, for: fact, pdf: 95}
+- term: bhaya-ñāṇa
+  nid: 1795830964628
+  en: knowledge of things as fearful (knowledge of fear)
+  tradition: knowledge of things as fearful
+  literal: knowledge of fear
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 19, for: tradition, pdf: 42}
+  - {src: dpd, loc: s.v. bhaya 2, for: literal, id: 49433}
+  status: ok
+  note: Ledi gives the longer phrase in a bracket after the Pāli. The Russian line speaks of terror; fear covers it.
+  facts: []
+- term: ādīnava-ñāṇa
+  nid: 1795830964630
+  en: knowledge of things as dangerous (knowledge of danger)
+  tradition: knowledge of things as dangerous
+  literal: knowledge of danger
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 19, for: tradition, pdf: 42}
+  - {src: dpd, loc: s.v. ādīnava 1, for: literal, id: 11627}
+  status: ok
+  note: Ledi brackets the phrase after the Pāli; another place on p. 203 renders it as awareness of blemishes.
+  facts: []
+- term: nibbidā-ñāṇa
+  nid: 1795830964632
+  en: knowledge of disenchantment
+  tradition: null
+  literal: knowledge of disenchantment
+  sources:
+  - {src: dpd, loc: s.v. nibbidā, for: literal, id: 37660}
+  status: ok
+  note: The Journal list of ten stages explains it as knowing that this existence is disgusting, too long for the card. The Russian line (disappointment) and the DPD sense (disenchantment) agree with it.
+  facts: []
+- term: muñcitukamyatā-ñāṇa
+  nid: 1795830964634
+  en: knowledge of the desire for release
+  tradition: null
+  literal: knowledge of the desire for release
+  sources:
+  - {src: dpd, loc: s.v. muñcitukamyatāñāṇa, for: literal, id: 87072}
+  status: ok
+  note: The Journal list spells the first part muñcitakamyatā and explains it as the urgent wish to escape this existence. No book prints a short English form.
+  facts: []
+- term: paṭisaṅkhā-ñāṇa
+  nid: 1795830964636
+  en: knowledge of reflection
+  tradition: null
+  literal: knowledge of reflection
+  sources:
+  - {src: dpd, loc: s.v. paṭisaṅkhā 2, for: literal, id: 40805}
+  status: ok
+  note: The Journal list describes it as knowing that it is time to work for deliverance. The Russian line (repeated consideration) fits the DPD sense of reflection.
+  facts: []
+- term: saṅkhārupekkhā-ñāṇa
+  nid: 1795830964638
+  en: knowledge of equanimity toward formations
+  tradition: null
+  literal: knowledge of equanimity toward formations
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 183, for: sense, pdf: 206}
+  - {src: dpd, loc: s.v. saṅkhārupekkhāñāṇa, for: literal, id: 87071}
+  status: ok
+  note: Ledi prints insight arising from equanimity, which goes to this note. Formations departs from the core default mental formation because the part means all conditioned things.
+  facts: []
+- term: anuloma-ñāṇa
+  nid: 1795830964640
+  en: knowledge of conformity
+  tradition: null
+  literal: knowledge of conformity
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 183, for: sense, pdf: 206}
+  - {src: dpd, loc: s.v. anulomañāṇa, for: literal, id: 86460}
+  status: ok
+  note: Ledi prints adaptation-knowledge with a hyphen, which goes to this note. The DPD sense of conformity fits the Russian line.
+  facts: []
+- term: ñāṇadassana-visuddhi
+  nid: 1795830964642
+  en: purification by knowledge and vision
+  tradition: purification by knowledge and vision
+  literal: purification by knowledge and vision
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 161, for: tradition, pdf: 184}
+  - {src: dpd, loc: s.v. ñāṇadassanavisuddhi, for: literal, id: 28866}
+  status: ok
+  note: Ledi lists it as the seventh purification. Purification and knowledge and vision follow the renderings of the earlier cards of this subdeck.
+  facts: []
+- term: magga-ñāṇa
+  nid: 1795830964644
+  en: knowledge of the path
+  tradition: null
+  literal: knowledge of the path
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 159, for: sense, pdf: 182}
+  - {src: dpd, loc: s.v. maggañāṇa, for: literal, id: 50513}
+  status: ok
+  note: Ledi gives the plural and holy in a note beside the fruit knowledge (knowledge of the holy paths), which goes to this note. The earlier cards of this subdeck render the fruit knowledge as knowledge of the fruits.
+  facts: []
+- term: sotāpatti
+  nid: 1795830964646
+  en: stream entry
+  tradition: null
+  literal: stream entry
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 184, for: sense, pdf: 207}
+  - {src: dpd, loc: s.v. sotāpatti, for: literal, id: 65235}
+  status: ok
+  note: Ledi speaks of the path of stream-winning, which goes to this note; the card uses the DPD wording, which matches stream-enterer for sotāpanna.
+  facts:
+  - claim: The fruit follows the path at once
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 52, for: fact, pdf: 75}
+  - claim: The first fetters fall away at the path moment
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 147, for: fact, pdf: 170}
+- term: sotāpattiyaṅga
+  nid: 1795830964648
+  en: factor of stream entry
+  tradition: null
+  literal: factor of stream entry
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 184, for: sense, pdf: 207, printed_as: sotāpattiyaṅgesu}
+  - {src: dpd, loc: s.v. sotāpattiyaṅga, for: literal, id: 65242}
+  status: ok
+  note: Ledi prints the plural form in a Pāli question about the four factors. No book prints an English rendering of the single word.
+  facts: []
+- term: sappurisa-saṃseva
+  nid: 1795830964650
+  en: association with good people
+  tradition: null
+  literal: association with good people
+  sources:
+  - {src: dpd, loc: s.v. sappurisasaṃseva, for: literal, id: 58750}
+  status: ok
+  note: No local book prints the compound or its English. The DPD sense matches the Russian line.
+  facts: []
+- term: saddhammassavana
+  nid: 1795830964652
+  en: hearing the true Dhamma
+  tradition: null
+  literal: hearing the true Dhamma
+  sources:
+  - {src: dpd, loc: s.v. saddhammassavana, for: literal, id: 58064}
+  status: ok
+  note: No local book prints it. Dhamma stays untranslated as in the core rendering.
+  facts:
+  - claim: evening Dhamma talks are given on a course
+    sources:
+    - {src: goenka-ds, loc: p. 59, for: fact, pdf: 71}
+- term: dhammānudhammappaṭipatti
+  nid: 1795830964654
+  en: practice in accord with the Dhamma
+  tradition: null
+  literal: practice in accord with the Dhamma
+  sources:
+  - {src: dpd, loc: s.v. dhammānudhammappaṭipatti, for: literal, id: 34951}
+  status: ok
+  note: No local book prints this compound. The wording follows the DPD sense of accordant following of the Dhamma.
+  facts: []
+- term: cattāri sotāpannassa aṅgāni
+  nid: 1795830964656
+  en: four qualities of a stream-enterer
+  tradition: null
+  literal: four qualities of a stream-enterer
+  sources:
+  - {src: dpd, loc: s.v. sotāpanna 2, for: literal, id: 77991}
+  - {src: dpd, loc: s.v. aṅga 3, for: literal, id: 761}
+  status: ok
+  note: No book prints the phrase. DPD lists quality among the senses of aṅga; the card uses it to stay apart from sotāpattiyaṅga, which are the conditions.
+  facts: []
+- term: dhamma-cakkhu
+  nid: 1795830964658
+  en: Dhamma eye
+  tradition: null
+  literal: Dhamma eye
+  sources:
+  - {src: dpd, loc: s.v. dhammacakkhu, for: literal, id: 34681}
+  status: ok
+  note: No local book prints it. It follows the core renderings of Dhamma and cakkhu.
+  facts: []
+- term: vimokkha-mukha
+  nid: 1795830964660
+  en: three gateways to liberation
+  tradition: null
+  literal: three gateways to liberation
+  sources:
+  - {src: dpd, loc: s.v. vimokkhamukha, for: literal, id: 68758}
+  status: ok
+  note: No local book prints it. The Manuals name suññatā, animitta and appaṇihita as three concentrations without the word vimokkha; the number three is in the Russian line.
+  facts: []
+- term: suññatā
+  nid: 1795830964662
+  en: emptiness
+  tradition: emptiness
+  literal: emptiness
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 183, for: tradition, pdf: 206}
+  - {src: dpd, loc: s.v. suññatā 1, for: literal, id: 63734}
+  status: ok
+  note: Ledi prints emptiness in the name of the concentration; elsewhere it uses unsubstantiality.
+  facts: []
+- term: animitta
+  nid: 1795830964664
+  en: signless
+  tradition: null
+  literal: signless
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 183, for: sense, pdf: 206}
+  - {src: dpd, loc: s.v. animitta 1, for: literal, id: 4225}
+  status: ok
+  note: Ledi prints conditionless in the name of the concentration, which goes to this note. The wording is own after DPD and pairs with nimitta.
+  facts: []
+- term: appaṇihita
+  nid: 1795830964666
+  en: desireless (undirected)
+  tradition: desireless
+  literal: undirected
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 183, for: tradition, pdf: 206}
+  - {src: dpd, loc: s.v. appaṇihita 1, for: literal, id: 6889}
+  status: ok
+  note: Ledi prints the word in the name of the concentration, with the Pāli spelled without the dot. DPD gives undirected as the first sense and free from desire as the second.
+  facts: []
+- term: lokuttara
+  nid: 1795830964668
+  en: supramundane (beyond the world)
+  tradition: supramundane
+  literal: beyond the world
+  sources:
+  - {src: vri-ubakhin-journal, loc: p. 78, for: tradition, pdf: 92}
+  - {src: dpd, loc: s.v. lokuttara, for: literal, id: 56062}
+  status: ok
+  note: The Journal glosses lokuttara ñāṇa as supramundane wisdom. Ledi prints transcendental for the same word.
+  facts:
+  - claim: Lokuttara lies beyond the three worlds
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 9, for: fact, pdf: 32}
+    - {src: goenka-ssd, loc: p. 74, for: fact, pdf: 92}
+  - claim: Everything before the path, including the preparatory insight knowledges, is mundane
+    sources:
+    - {src: vri-ledi-manuals, loc: p. 87, for: fact, pdf: 110}
+    - {src: vri-ubakhin-journal, loc: p. 51, for: fact, pdf: 65}
+- term: cattāri purisayugāni
+  nid: 1795830964670
+  en: four pairs of men (four pairs of persons)
+  tradition: four pairs of men
+  literal: four pairs of persons
+  sources:
+  - {src: goenka-ds, loc: p. 75, for: tradition, pdf: 87}
+  - {src: dpd, loc: s.v. purisayuga 1, for: literal, id: 47073}
+  status: ok
+  note: The Goenka chanting book gives the English after the Pāli verse on the Saṅgha.
+  facts: []
+- term: aṭṭha purisapuggalā
+  nid: 1795830964672
+  en: eight kinds of individuals (eight persons)
+  tradition: eight kinds of individuals
+  literal: eight persons
+  sources:
+  - {src: goenka-ds, loc: p. 75, for: tradition, pdf: 87}
+  - {src: dpd, loc: s.v. purisapuggala, for: literal, id: 47067}
+  status: ok
+  note: The same page gives the pairs and the eight in one sentence. The Journal gives the eight a short English name.
+  facts: []
+
+glosses:
+- card: lokuttara
+  opposite: lokiya
+  en: mundane
+  sources:
+  - {src: vri-ledi-manuals, loc: p. 174, for: tradition, pdf: 197}
+  - {src: dpd, loc: s.v. lokiya, for: literal, id: 56051}
+  status: ok
+  note: Ledi prints mundane in brackets beside lokiya; DPD adds worldly, which agrees with the Russian gloss.
