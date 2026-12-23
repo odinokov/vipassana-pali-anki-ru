@@ -14,7 +14,8 @@ Source:
   deck/decks.yaml description.html                     the decks, the deck options, the deck description
   deck/collection.yaml                                 the other columns of the collection
   deck/schema.sql                                      the tables of the collection
-  deck/static/                                         meta, media, collection.anki2 (copied into the package)
+  deck/static/                                         meta, collection.anki2 (copied into the package)
+  audio/*.mp3                                          one recording per card (packed with the media list)
 
 The HTML of the fields, the tags, the check sums and the study order (due) are made here from the plain text.
 --now fixes the build time (seconds since the epoch), so that two builds give the same bytes. The bytes of the
@@ -43,6 +44,7 @@ except ImportError:
 HERE = Path(__file__).resolve().parent
 DICT = HERE / "dict"
 DECK_DIR = HERE / "deck"
+AUDIO_DIR = HERE / "audio"
 DEFAULT_OUT = HERE / "vipassana-pali-en-ru.apkg"
 APKG_ORDER = ["meta", "collection.anki21", "collection.anki2", "media"]   # member order of the package
 FILE_KEYS = ("css_file", "qfmt_file", "afmt_file", "desc_file")          # key X_file: the text of a file in deck/ is X
@@ -61,6 +63,11 @@ WORD = re.compile(r"[^\W\d_]+(?:['’\-][^\W\d_]+)*-?")
 
 class BuildError(Exception):
     pass
+
+
+def audio_name(term):
+    """the media file of a headword: ASCII, lower case, one deck prefix (Anki keeps the media of all decks in one folder)"""
+    return "vipassana-pali-" + re.sub(r"[^a-z0-9]+", "-", strip_marks(nfc(term)).lower()).strip("-") + ".mp3"
 
 
 def nfc(s):
@@ -274,7 +281,7 @@ class Model:
                 opp.append(s.li(s.cards[o[1]].term, s.both(s.cards[o[1]])))
             else:
                 opp.append(s.li(o[1], s.pair(o[3], wrap(o[2]))))
-        return [c.term, c.reading_en, c.reading, esc(c.tr_en), s.text_html(c, "Translation RU", c.tr), esc(c.ex_en),
+        return [c.term, f"{c.reading_en} [sound:{audio_name(c.term)}]", c.reading, esc(c.tr_en), s.text_html(c, "Translation RU", c.tr), esc(c.ex_en),
                 s.text_html(c, "Explanation RU", c.ex), s.tree_html(key), refs(c.kids), refs(c.links), s.ul(opp)]
 
     def flds(s, key):
@@ -468,7 +475,7 @@ def check_rows(col, p):
 
 def read_static():
     static = {}
-    for n in ("meta", "collection.anki2", "media"):
+    for n in ("meta", "collection.anki2"):
         try:
             static[n] = (DECK_DIR / "static" / n).read_bytes()
         except OSError as e:
@@ -984,6 +991,25 @@ def dump_json(o):
     return json.dumps(o, ensure_ascii=False, separators=(",", ":"))
 
 
+def read_audio(m):
+    """{file name: bytes}, one MP3 per card; a missing, empty, shared or unused file is an error"""
+    problems, out = [], {}
+    for k in m.order:
+        c, n = m.cards[k], audio_name(m.cards[k].term)
+        if n in out:
+            problems.append(f"{c.where}: audio/{n} is also the file of another card")
+        elif not (AUDIO_DIR / n).is_file():
+            problems.append(f"{c.where}: audio/{n}: file not found (run scripts/generate_audio.py)")
+        else:
+            out[n] = (AUDIO_DIR / n).read_bytes()
+            if len(out[n]) < 1000:
+                problems.append(f"{c.where}: audio/{n}: {len(out[n])} bytes, too short to be a recording")
+    problems += [f"audio/{p.name}: no card uses this file" for p in sorted(AUDIO_DIR.glob("*.mp3")) if p.name not in out]
+    if problems:
+        raise_problems(problems)
+    return out
+
+
 def make_db(path, m, nt, decks, dconf, col, schema, now, now_ms):
     due = study_order(m)
     con = sqlite3.connect(str(path))
@@ -1021,16 +1047,22 @@ def make_db(path, m, nt, decks, dconf, col, schema, now, now_ms):
         raise BuildError(f"leftover files {leftovers}")
 
 
-def package(path, collection, static, now):
+def package(path, collection, static, audio, now):
     """zip, deflate level 9, members in the order of APKG_ORDER; the entry date is UTC (no time zone in the bytes)"""
     dt = time.gmtime(now)[:6]
+    media = {str(i): n for i, n in enumerate(sorted(audio))}
     with zipfile.ZipFile(path, "w") as out:
         for n in APKG_ORDER:
             zi = zipfile.ZipInfo(n, date_time=dt)
             zi.external_attr = 0o100644 << 16
             zi.create_system = 3
-            out.writestr(zi, collection if n == "collection.anki21" else static[n],
-                         compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
+            data = {"collection.anki21": collection, "media": dump_json(media).encode("utf-8")}.get(n) or static[n]
+            out.writestr(zi, data, compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
+        for i, n in media.items():                      # the members "0", "1", ... are the files; MP3 does not deflate
+            zi = zipfile.ZipInfo(i, date_time=dt)
+            zi.external_attr = 0o100644 << 16
+            zi.create_system = 3
+            out.writestr(zi, audio[n], compress_type=zipfile.ZIP_STORED)
 
 
 def build(out, now=None):
@@ -1043,13 +1075,14 @@ def build(out, now=None):
         raise BuildError(f"build time {now} is outside 1980-01-01 .. 2107-12-31 UTC ({ZIP_FIRST_TIME} .. {ZIP_LAST_TIME}), "
                          "the dates a zip entry can hold: check --now (and the clock)")
     m, nt, decks, dconf, col, schema, static = load_source(now)
+    audio = read_audio(m)
     out = Path(out)
     tmp_out = out.with_name(f"{out.name}.tmp{os.getpid()}")
     try:
         with tempfile.TemporaryDirectory(prefix="vipassana-build-") as tmp:
             db = Path(tmp) / "collection.anki21"
             make_db(db, m, nt, decks, dconf, col, schema, now, now_ms)
-            package(tmp_out, db.read_bytes(), static, now)
+            package(tmp_out, db.read_bytes(), static, audio, now)
         os.replace(tmp_out, out)
     finally:
         if tmp_out.exists():

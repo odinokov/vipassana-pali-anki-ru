@@ -1,0 +1,2882 @@
+{
+ "vipassana-pali-tiratana.mp3": {
+  "nid": 1795830964164,
+  "term": "tiratana",
+  "reading": "tirátana",
+  "ipa": "tɪɾˈʌtʌnʌ",
+  "recipe": 1,
+  "seconds": 0.72,
+  "sha256": "9dfd4d0b8efd2174ff72c83cda2a621c44071d514eb0e8241209219eab7db113",
+  "heard": false
+ },
+ "vipassana-pali-buddha.mp3": {
+  "nid": 1795830964166,
+  "term": "Buddha",
+  "reading": "Búddha",
+  "ipa": "bˈʊddʰʌ",
+  "recipe": 1,
+  "seconds": 0.7,
+  "sha256": "e50cec15ef0e3a33f0131f750f488bcc92cbd6a986c3e92b9ec2e7096a25eb89",
+  "heard": false
+ },
+ "vipassana-pali-dhamma.mp3": {
+  "nid": 1795830964168,
+  "term": "Dhamma",
+  "reading": "Dhámma",
+  "ipa": "dʰˈʌmmʌ",
+  "recipe": 1,
+  "seconds": 0.72,
+  "sha256": "bf340887aa64e8c30ab6e1eb6c77770987fc6eabf898a5007909c8c63f6a3b00",
+  "heard": false
+ },
+ "vipassana-pali-dhamma-guna.mp3": {
+  "nid": 1795830964170,
+  "term": "dhamma-guṇa",
+  "reading": "dhámma-gúṇa",
+  "ipa": "dʰˈʌmmʌ ɡˈʊɳʌ",
+  "recipe": 1,
+  "seconds": 1.05,
+  "sha256": "18d58c05d7a61e226a2d118dcdcf16f0da2ccb5190cf0ed8cfea08d4393d4bdf",
+  "heard": false
+ },
+ "vipassana-pali-svakkhato.mp3": {
+  "nid": 1795830964172,
+  "term": "svākkhāto",
+  "reading": "svākkhā́to",
+  "ipa": "sʋaːkkʰˈaːtoː",
+  "recipe": 1,
+  "seconds": 1.23,
+  "sha256": "ff728e9fdcd919b4d9d29245d7ac893e80d24c3f06b2472b8749ce039d8ca353",
+  "heard": false
+ },
+ "vipassana-pali-sanditthiko.mp3": {
+  "nid": 1795830964174,
+  "term": "sandiṭṭhiko",
+  "reading": "sandíṭṭhiko",
+  "ipa": "sʌndˈɪʈːʰɪkoː",
+  "recipe": 1,
+  "seconds": 1.16,
+  "sha256": "9dd290543a77794aea526814bb4e52e97ba49100ab0c5c1c7ae1543428f0a440",
+  "heard": false
+ },
+ "vipassana-pali-akaliko.mp3": {
+  "nid": 1795830964176,
+  "term": "akāliko",
+  "reading": "akā́liko",
+  "ipa": "ʌkˈaːlɪkoː",
+  "recipe": 1,
+  "seconds": 0.94,
+  "sha256": "1bf2e090246b1c36eaf9f70caee5f41b516365d8f9bc5d499ea5290e00a123fd",
+  "heard": false
+ },
+ "vipassana-pali-ehipassiko.mp3": {
+  "nid": 1795830964178,
+  "term": "ehipassiko",
+  "reading": "ehipássiko",
+  "ipa": "eːhɪpˈʌssɪkoː",
+  "recipe": 1,
+  "seconds": 0.94,
+  "sha256": "7dbd08b59eccd457096131db24296e2f37c8d0a49d4a7b8e935698aaf2759206",
+  "heard": false
+ },
+ "vipassana-pali-opaneyyiko.mp3": {
+  "nid": 1795830964180,
+  "term": "opaneyyiko",
+  "reading": "opanéyyiko",
+  "ipa": "oːpʌnˈejjɪkoː",
+  "recipe": 1,
+  "seconds": 0.9,
+  "sha256": "086fcc192f0662b38c6af197a364973299583442fbf24eed5eb4baa80817f87c",
+  "heard": false
+ },
+ "vipassana-pali-paccattam-veditabbo-vinnuhi.mp3": {
+  "nid": 1795830964182,
+  "term": "paccattaṃ veditabbo viññūhi",
+  "reading": "paccáttaṃ veditábbo viññū́hi",
+  "ipa": "pʌccˈʌttən ʋeːdɪtˈʌbboːoːoː ʋɪɲːjˈuːhɪ",
+  "recipe": 1,
+  "seconds": 2.22,
+  "sha256": "7f9f798485fb2d204c1324906fa6ddf133f86a88c329d750f5905b6957e30adb",
+  "heard": false
+ },
+ "vipassana-pali-tividho-saddhammo.mp3": {
+  "nid": 1795830964184,
+  "term": "tividho saddhammo",
+  "reading": "tívidho saddhámmo",
+  "ipa": "tˈɪʋɪdʰoːoːoː sʌddʰˈʌmmoː",
+  "recipe": 1,
+  "seconds": 1.47,
+  "sha256": "55c401c9cc28474c451e64a115072576e186f0c2d45eaea55e1a47cb7b86e1b4",
+  "heard": false
+ },
+ "vipassana-pali-pariyatti.mp3": {
+  "nid": 1795830964186,
+  "term": "pariyatti",
+  "reading": "pariyátti",
+  "ipa": "pʌɾɪjˈʌttɪ",
+  "recipe": 1,
+  "seconds": 0.87,
+  "sha256": "4598091706252e8faf2f69ceb64b46b161201f1675be370b23ffcba7099403b2",
+  "heard": false
+ },
+ "vipassana-pali-patipatti.mp3": {
+  "nid": 1795830964188,
+  "term": "paṭipatti",
+  "reading": "paṭipátti",
+  "ipa": "pʌʈɪpˈʌttɪ",
+  "recipe": 1,
+  "seconds": 0.94,
+  "sha256": "a23227b74e06c23d178f62a84c77bf49261c599bf37988b64b8fda9e71a3478c",
+  "heard": false
+ },
+ "vipassana-pali-pativedha.mp3": {
+  "nid": 1795830964190,
+  "term": "paṭivedha",
+  "reading": "paṭivédha",
+  "ipa": "pʌʈɪʋˈeːdʰʌ",
+  "recipe": 1,
+  "seconds": 0.89,
+  "sha256": "27a6171062b9dd95c49eff78eae58bae774607b9dfbf40ecec75271405b0fb3e",
+  "heard": false
+ },
+ "vipassana-pali-sangha.mp3": {
+  "nid": 1795830964192,
+  "term": "Saṅgha",
+  "reading": "Sáṅgha",
+  "ipa": "sˈʌŋɡʰʌ",
+  "recipe": 1,
+  "seconds": 0.81,
+  "sha256": "84da91a4a2ce90e3f9e1ac562538e27429ccaafdb84c2f2b635e1cf3480bf21f",
+  "heard": false
+ },
+ "vipassana-pali-bhikkhu.mp3": {
+  "nid": 1795830964194,
+  "term": "bhikkhu",
+  "reading": "bhíkkhu",
+  "ipa": "bʰˈɪkkʰʊ",
+  "recipe": 1,
+  "seconds": 0.76,
+  "sha256": "f5a4950125bbfa634f7b55f03c2cc48881b35a64506fc511e921facef354924c",
+  "heard": false
+ },
+ "vipassana-pali-bhikkhuni.mp3": {
+  "nid": 1795830964196,
+  "term": "bhikkhunī",
+  "reading": "bhíkkhunī",
+  "ipa": "bʰˈɪkkʰʊniː",
+  "recipe": 1,
+  "seconds": 0.81,
+  "sha256": "b4b307faf4ed1a8431ab1c41699182178b18b4f34725f8961f2d939cc8b76184",
+  "heard": false
+ },
+ "vipassana-pali-tisikkha.mp3": {
+  "nid": 1795830964198,
+  "term": "tisikkhā",
+  "reading": "tisíkkhā",
+  "ipa": "tɪsˈɪkkʰaː",
+  "recipe": 1,
+  "seconds": 0.81,
+  "sha256": "057916efc37164a319b9075bdb733011ca62b8fe297af50e46aded7e7a5c21b8",
+  "heard": false
+ },
+ "vipassana-pali-sila.mp3": {
+  "nid": 1795830964200,
+  "term": "sīla",
+  "reading": "sī́la",
+  "ipa": "sˈiːlʌ",
+  "recipe": 1,
+  "seconds": 0.86,
+  "sha256": "5dc27258ea59abe978844a0b333a0fa37a2f57255aee46294106365b31a41921",
+  "heard": false
+ },
+ "vipassana-pali-samma-vaca.mp3": {
+  "nid": 1795830964202,
+  "term": "sammā-vācā",
+  "reading": "sámmā-vā́cā",
+  "ipa": "sˈʌmmaː ʋˈaːccaː",
+  "recipe": 1,
+  "seconds": 1.23,
+  "sha256": "a7a76932c22ce346a34d1eede8be5f87a417699669b454638da92684350de729",
+  "heard": false
+ },
+ "vipassana-pali-samma-kammanta.mp3": {
+  "nid": 1795830964204,
+  "term": "sammā-kammanta",
+  "reading": "sámmā-kammánta",
+  "ipa": "sˈʌmmaː kʌmmˈʌntʌ",
+  "recipe": 1,
+  "seconds": 1.36,
+  "sha256": "81c0389db47f8785f6b3695633c1c1ffd6019f9ca13dd1c19014e8851d8026e1",
+  "heard": false
+ },
+ "vipassana-pali-samma-ajiva.mp3": {
+  "nid": 1795830964206,
+  "term": "sammā-ājīva",
+  "reading": "sámmā-ājī́va",
+  "ipa": "sˈʌmmaː aːɟɟˈiːʋʌ",
+  "recipe": 1,
+  "seconds": 1.44,
+  "sha256": "e82d5c8b6a758d4fa7c78995065aa4be587122cefd1bf81a2b67dd70b2c41525",
+  "heard": false
+ },
+ "vipassana-pali-sikkhapada.mp3": {
+  "nid": 1795830964208,
+  "term": "sikkhāpada",
+  "reading": "sikkhā́pada",
+  "ipa": "sɪkkʰˈaːpʌdʌ",
+  "recipe": 1,
+  "seconds": 0.99,
+  "sha256": "a19f7e6577744e7faad9e1540a2dcf597723cd918f8c121f8e23ce2d7c30d67f",
+  "heard": false
+ },
+ "vipassana-pali-pancasila.mp3": {
+  "nid": 1795830964210,
+  "term": "pañcasīla",
+  "reading": "pañcasī́la",
+  "ipa": "pʌncʌsˈiːlʌ",
+  "recipe": 1,
+  "seconds": 1.07,
+  "sha256": "fb9bf5d78d9cdc4afc705df43107505973ee0ae6349b12b415c8ee2fccd92121",
+  "heard": false
+ },
+ "vipassana-pali-atthasila.mp3": {
+  "nid": 1795830964212,
+  "term": "aṭṭhasīla",
+  "reading": "aṭṭhasī́la",
+  "ipa": "ʌʈːʰʌsˈiːlʌ",
+  "recipe": 1,
+  "seconds": 1.02,
+  "sha256": "4223e3a2cf6f8f8a9df1d576c50bc9f54f9920e75ad11481b4110b4fe3aa8c6a",
+  "heard": false
+ },
+ "vipassana-pali-samadhi.mp3": {
+  "nid": 1795830964214,
+  "term": "samādhi",
+  "reading": "samā́dhi",
+  "ipa": "sʌmˈaːdʰɪ",
+  "recipe": 1,
+  "seconds": 0.99,
+  "sha256": "5b154bbea7216460b0dd5958f714f18f6176e58a5a9ec1e925b1f06695ff601f",
+  "heard": false
+ },
+ "vipassana-pali-samma-vayama.mp3": {
+  "nid": 1795830964216,
+  "term": "sammā-vāyāma",
+  "reading": "sámmā-vāyā́ma",
+  "ipa": "sˈʌmmaː ʋaːjˈaːmʌ",
+  "recipe": 1,
+  "seconds": 1.37,
+  "sha256": "3c74ea0d6408bcbc4eca9025612a5acce9f9a81ef280ed78f744d3863269fe1c",
+  "heard": false
+ },
+ "vipassana-pali-samma-sati.mp3": {
+  "nid": 1795830964218,
+  "term": "sammā-sati",
+  "reading": "sámmā-sáti",
+  "ipa": "sˈʌmmaː sˈatɪ",
+  "recipe": 1,
+  "seconds": 1.18,
+  "sha256": "1c0fe3faeeece892a380b342df5427cca5213f82a9e222e4a7ea6d91a47e4a4f",
+  "heard": false
+ },
+ "vipassana-pali-samma-samadhi.mp3": {
+  "nid": 1795830964220,
+  "term": "sammā-samādhi",
+  "reading": "sámmā-samā́dhi",
+  "ipa": "sˈʌmmaː sʌmˈaːdʰɪ",
+  "recipe": 1,
+  "seconds": 1.37,
+  "sha256": "13eef47ae85460f66c9b4329a86784e4374127466314d6caee785a11e23f44ea",
+  "heard": false
+ },
+ "vipassana-pali-panna.mp3": {
+  "nid": 1795830964222,
+  "term": "paññā",
+  "reading": "páññā",
+  "ipa": "pˈʌɲːjaː",
+  "recipe": 1,
+  "seconds": 0.7,
+  "sha256": "964f6d29ba76322715716a23bc51459c545b2aee2d7cf07da3ca6e0e839268a9",
+  "heard": false
+ },
+ "vipassana-pali-samma-ditthi.mp3": {
+  "nid": 1795830964224,
+  "term": "sammā-diṭṭhi",
+  "reading": "sámmā-díṭṭhi",
+  "ipa": "sˈʌmmaː dˈɪʈːʰɪ",
+  "recipe": 1,
+  "seconds": 1.24,
+  "sha256": "e5b59f748b999391957d37b444d097f85240ef7edd31ec89c997a2bdabb6a22e",
+  "heard": false
+ },
+ "vipassana-pali-samma-sankappa.mp3": {
+  "nid": 1795830964226,
+  "term": "sammā-saṅkappa",
+  "reading": "sámmā-saṅkáppa",
+  "ipa": "sˈʌmmaː sʌŋkˈʌppʌ",
+  "recipe": 1,
+  "seconds": 1.44,
+  "sha256": "e501165d3eab7515921159673f414553c45d90f1ac078e123aa9f4040be4fe68",
+  "heard": false
+ },
+ "vipassana-pali-tisso-panna.mp3": {
+  "nid": 1795830964228,
+  "term": "tisso paññā",
+  "reading": "tísso páññā",
+  "ipa": "tˈɪssoːoːoː pˈʌɲːjaː",
+  "recipe": 1,
+  "seconds": 1.06,
+  "sha256": "ab35716e1b09c7527d5f0eeb48d162b924fe01b31bccc02bd46414b1f242eca1",
+  "heard": false
+ },
+ "vipassana-pali-sutamaya-panna.mp3": {
+  "nid": 1795830964230,
+  "term": "sutamayā paññā",
+  "reading": "sutámayā páññā",
+  "ipa": "sʊtˈʌmʌjjaː pˈʌɲːjaː",
+  "recipe": 1,
+  "seconds": 1.38,
+  "sha256": "06511fcba5697aa1f3e00f5cc3c22312f9b62a061a836064fcb8d20a23903a85",
+  "heard": false
+ },
+ "vipassana-pali-cintamaya-panna.mp3": {
+  "nid": 1795830964232,
+  "term": "cintāmayā paññā",
+  "reading": "cintā́mayā páññā",
+  "ipa": "cɪntˈaːmʌjjaː pˈʌɲːjaː",
+  "recipe": 1,
+  "seconds": 1.38,
+  "sha256": "91ada9e2b66859589d490886dc3de7613ec6a659f230b12c55a00b089cf34b3d",
+  "heard": false
+ },
+ "vipassana-pali-bhavanamaya-panna.mp3": {
+  "nid": 1795830964234,
+  "term": "bhāvanāmayā paññā",
+  "reading": "bhāvanā́mayā páññā",
+  "ipa": "bʰaːʋʌnˈaːmʌjjaː pˈʌɲːjaː",
+  "recipe": 1,
+  "seconds": 1.56,
+  "sha256": "c13db07a2851d5c2f0ba33d83648f50a276b7fb236561748a5aba7800ba53815",
+  "heard": false
+ },
+ "vipassana-pali-majjhima-patipada.mp3": {
+  "nid": 1795830964236,
+  "term": "majjhimā paṭipadā",
+  "reading": "májjhimā paṭípadā",
+  "ipa": "mˈʌɟɟʰɪmaː pʌʈʈˈɪpʌdaː",
+  "recipe": 1,
+  "seconds": 1.43,
+  "sha256": "865914597f222356544ec2fd7dff935dfb0a304ec0ccf1f265cfd1090b302e80",
+  "heard": false
+ },
+ "vipassana-pali-kusala.mp3": {
+  "nid": 1795830964238,
+  "term": "kusala",
+  "reading": "kúsala",
+  "ipa": "kˈʊsʌlʌ",
+  "recipe": 1,
+  "seconds": 0.72,
+  "sha256": "93666f285256fb7e484e08beda7f96ae44843a5c9dfd78106b015b97c3757ce4",
+  "heard": false
+ },
+ "vipassana-pali-akusala.mp3": {
+  "nid": 1795830964240,
+  "term": "akusala",
+  "reading": "akúsala",
+  "ipa": "ʌkˈʊsʌlʌ",
+  "recipe": 1,
+  "seconds": 0.87,
+  "sha256": "6d8bed2a1fe1e2e40ad06ffe903fffa68d84d7b6d8795b11eee839fd6268b450",
+  "heard": false
+ },
+ "vipassana-pali-sarana.mp3": {
+  "nid": 1795830964242,
+  "term": "saraṇa",
+  "reading": "sáraṇa",
+  "ipa": "sˈʌɾʌɳʌ",
+  "recipe": 1,
+  "seconds": 0.77,
+  "sha256": "55828e0fbf57168398270a5620af46e175aa5818232d68a67ecf544df9faeb1a",
+  "heard": false
+ },
+ "vipassana-pali-cattari-ariyasaccani.mp3": {
+  "nid": 1795830964244,
+  "term": "cattāri ariyasaccāni",
+  "reading": "cattā́ri ariyasaccā́ni",
+  "ipa": "cʌttˈaːɾɪ ʌɾɪjʌsʌccˈaːnɪ",
+  "recipe": 1,
+  "seconds": 1.79,
+  "sha256": "6bcab55bb8ca8e5e3ae20eec2de01b01935b87e941d35fbdea8c54392d88370c",
+  "heard": false
+ },
+ "vipassana-pali-dukkha-sacca.mp3": {
+  "nid": 1795830964246,
+  "term": "dukkha-sacca",
+  "reading": "dúkkha-sácca",
+  "ipa": "dˈʊkkʰʌ sˈʌccʌ",
+  "recipe": 1,
+  "seconds": 1.19,
+  "sha256": "f7a6bf5986110a63ce5d56508083a813f4a038641fc6814eadc01f77f245d8f2",
+  "heard": false
+ },
+ "vipassana-pali-pancupadanakkhandha.mp3": {
+  "nid": 1795830964248,
+  "term": "pañcupādānakkhandha",
+  "reading": "pañcupādānakkhándha",
+  "ipa": "pʌncʊpaːdaːnʌkkʰˈʌndʰʌ",
+  "recipe": 1,
+  "seconds": 1.44,
+  "sha256": "0372d916c624a1d474be6d4f57fa52208d73954d9ce52e44cdc27d8abe94ea89",
+  "heard": false
+ },
+ "vipassana-pali-samudaya-sacca.mp3": {
+  "nid": 1795830964250,
+  "term": "samudaya-sacca",
+  "reading": "samúdaya-sácca",
+  "ipa": "sʌmˈʊdʌjjʌ sˈʌccʌ",
+  "recipe": 1,
+  "seconds": 1.49,
+  "sha256": "7bb3e1570219efa8086b3d14f4904017ac727ac2da4926be48affed8dcd50612",
+  "heard": false
+ },
+ "vipassana-pali-nirodha-sacca.mp3": {
+  "nid": 1795830964252,
+  "term": "nirodha-sacca",
+  "reading": "niródha-sácca",
+  "ipa": "nɪɾˈoːdʰʌ sˈʌccʌ",
+  "recipe": 1,
+  "seconds": 1.3,
+  "sha256": "b00dad770ad061221c1b94fc11ac7a6bc95857390e839f3253c2d8444f79390b",
+  "heard": false
+ },
+ "vipassana-pali-magga-sacca.mp3": {
+  "nid": 1795830964254,
+  "term": "magga-sacca",
+  "reading": "mágga-sácca",
+  "ipa": "mˈʌɡɡʌ sˈʌccʌ",
+  "recipe": 1,
+  "seconds": 1.12,
+  "sha256": "c3765d059a06282f5a76edf7367d742d4a057809362d95ce6f2c039a68eb1e57",
+  "heard": false
+ },
+ "vipassana-pali-ariyo-atthangiko-maggo.mp3": {
+  "nid": 1795830964256,
+  "term": "ariyo aṭṭhaṅgiko maggo",
+  "reading": "áriyo aṭṭháṅgiko mággo",
+  "ipa": "ˈʌɾɪjoːoːoː ʌʈːʰˈʌŋɡɪkoːoːoː mˈʌɡɡoː",
+  "recipe": 1,
+  "seconds": 1.81,
+  "sha256": "4423d2acfa4940746bf77b840753fde0f6b4fe42d1cfa3cf7d25d0017c3b9d84",
+  "heard": false
+ },
+ "vipassana-pali-tilakkhana.mp3": {
+  "nid": 1795830964258,
+  "term": "tilakkhaṇa",
+  "reading": "tilákkhaṇa",
+  "ipa": "tɪlˈʌkkʰʌɳʌ",
+  "recipe": 1,
+  "seconds": 0.84,
+  "sha256": "63742e5735e5a4c9f41bc7856db059aea555b99573e724b8ac0656428554f288",
+  "heard": false
+ },
+ "vipassana-pali-anicca.mp3": {
+  "nid": 1795830964260,
+  "term": "anicca",
+  "reading": "anícca",
+  "ipa": "ʌnˈɪccʌ",
+  "recipe": 1,
+  "seconds": 0.82,
+  "sha256": "a792816c723d50db898fbef4982ff530e5be509dfd83879175f147110f39a98a",
+  "heard": false
+ },
+ "vipassana-pali-dukkha.mp3": {
+  "nid": 1795830964262,
+  "term": "dukkha",
+  "reading": "dúkkha",
+  "ipa": "dˈʊkkʰʌ",
+  "recipe": 1,
+  "seconds": 0.67,
+  "sha256": "3035c7a0dd3448d80d09e85d60c31080e036bea7108ffaddac9a5519513b0732",
+  "heard": false
+ },
+ "vipassana-pali-dukkha-dukkhata.mp3": {
+  "nid": 1795830964264,
+  "term": "dukkha-dukkhatā",
+  "reading": "dúkkha-dúkkhatā",
+  "ipa": "dˈʊkkʰʌ dˈʊkkʰʌtaː",
+  "recipe": 1,
+  "seconds": 1.28,
+  "sha256": "ef776496daa12712db572c9eee2159c7fe824f464ccb7d58dd9e5fb16f6242b6",
+  "heard": false
+ },
+ "vipassana-pali-sankhara-dukkhata.mp3": {
+  "nid": 1795830964266,
+  "term": "saṅkhāra-dukkhatā",
+  "reading": "saṅkhā́ra-dúkkhatā",
+  "ipa": "sʌŋkʰˈaːɾʌ dˈʊkkʰʌtaː",
+  "recipe": 1,
+  "seconds": 1.58,
+  "sha256": "2f1d7b919a7b5b682bd6de987a4a4744182586204149db4d3115dede618218e6",
+  "heard": false
+ },
+ "vipassana-pali-viparinama-dukkhata.mp3": {
+  "nid": 1795830964268,
+  "term": "vipariṇāma-dukkhatā",
+  "reading": "vipariṇā́ma-dúkkhatā",
+  "ipa": "ʋɪpʌɾɪɳˈaːmʌ dˈʊkkʰʌtaː",
+  "recipe": 1,
+  "seconds": 1.61,
+  "sha256": "23db11dae8727dfd854d8c095f7b140823f7ef150943319bad30f5fe054753f7",
+  "heard": false
+ },
+ "vipassana-pali-anatta.mp3": {
+  "nid": 1795830964270,
+  "term": "anattā",
+  "reading": "anáttā",
+  "ipa": "ʌnˈʌttaː",
+  "recipe": 1,
+  "seconds": 0.78,
+  "sha256": "e8beb1ffb08ce82f1baf67eb278b74aea7ff609d17188dec3ec0779b842389ee",
+  "heard": false
+ },
+ "vipassana-pali-paticca-samuppada.mp3": {
+  "nid": 1795830964272,
+  "term": "paṭicca-samuppāda",
+  "reading": "paṭícca-samuppā́da",
+  "ipa": "pʌʈˈɪccʌ sʌmʊppˈaːdʌ",
+  "recipe": 1,
+  "seconds": 1.4,
+  "sha256": "ada18883aa5e45d3135d0a575f96b827f2406112bbc3874efb8d407ba6380682",
+  "heard": false
+ },
+ "vipassana-pali-avijja.mp3": {
+  "nid": 1795830964274,
+  "term": "avijjā",
+  "reading": "avíjjā",
+  "ipa": "ʌʋˈɪɟɟaː",
+  "recipe": 1,
+  "seconds": 0.81,
+  "sha256": "5548e606550f748aede407537e40fc6c46a513f027bb96dbff9babc861676066",
+  "heard": false
+ },
+ "vipassana-pali-namarupa.mp3": {
+  "nid": 1795830964276,
+  "term": "nāmarūpa",
+  "reading": "nāmarū́pa",
+  "ipa": "naːmʌɾˈuːpʌ",
+  "recipe": 1,
+  "seconds": 0.92,
+  "sha256": "71327791d926bb66358a9b73457dfed9dbf4156f9d3ef4829fed87a57f0f0071",
+  "heard": false
+ },
+ "vipassana-pali-nama.mp3": {
+  "nid": 1795830964278,
+  "term": "nāma",
+  "reading": "nā́ma",
+  "ipa": "nˈaːmʌ",
+  "recipe": 1,
+  "seconds": 0.79,
+  "sha256": "b540166567e05549c146ab457207eccdca8f732d445dee95cfd83ee1bc418e0f",
+  "heard": false
+ },
+ "vipassana-pali-salayatana.mp3": {
+  "nid": 1795830964280,
+  "term": "saḷāyatana",
+  "reading": "saḷāyátana",
+  "ipa": "sʌɭaːjˈʌtʌnʌ",
+  "recipe": 1,
+  "seconds": 1.06,
+  "sha256": "40bf57e257d7fd48b5372695aa63dab23c7c54362eb8353aa4003f0b2d4560c6",
+  "heard": false
+ },
+ "vipassana-pali-cakkhu.mp3": {
+  "nid": 1795830964282,
+  "term": "cakkhu",
+  "reading": "cákkhu",
+  "ipa": "cˈʌkkʰʊ",
+  "recipe": 1,
+  "seconds": 0.77,
+  "sha256": "974b33c81c300f56fa35cf9be2620a3d45121ece015c9501201fb823d93e20c7",
+  "heard": false
+ },
+ "vipassana-pali-sota.mp3": {
+  "nid": 1795830964284,
+  "term": "sota",
+  "reading": "sóta",
+  "ipa": "sˈoːtʌ",
+  "recipe": 1,
+  "seconds": 0.78,
+  "sha256": "da2b30eceba0cfeda341ca84f4f8ce13663238928154c721e13bf39d890b797b",
+  "heard": false
+ },
+ "vipassana-pali-ghana.mp3": {
+  "nid": 1795830964286,
+  "term": "ghāna",
+  "reading": "ghā́na",
+  "ipa": "ɡʰˈaːnʌ",
+  "recipe": 1,
+  "seconds": 0.68,
+  "sha256": "906165ce72b7fefa6489169f82b8d785b360512861c8cc3d1274004acedbb3fd",
+  "heard": false
+ },
+ "vipassana-pali-jivha.mp3": {
+  "nid": 1795830964288,
+  "term": "jivhā",
+  "reading": "jívhā",
+  "ipa": "ɟˈɪʋhaː",
+  "recipe": 1,
+  "seconds": 0.77,
+  "sha256": "482079a3bd1243562790ddd9564c94878a7dc235af05e5ba74c33f75901d93bb",
+  "heard": false
+ },
+ "vipassana-pali-kaya.mp3": {
+  "nid": 1795830964290,
+  "term": "kāya",
+  "reading": "kā́ya",
+  "ipa": "kˈaːjʌ",
+  "recipe": 1,
+  "seconds": 0.6,
+  "sha256": "adce3b9927157037b4fe5f6451f552c7b8e80b85d965681ee5b2deb3d9974ee0",
+  "heard": false
+ },
+ "vipassana-pali-mano.mp3": {
+  "nid": 1795830964292,
+  "term": "mano",
+  "reading": "máno",
+  "ipa": "mˈʌnoː",
+  "recipe": 1,
+  "seconds": 0.63,
+  "sha256": "1c1a0b8f3c2009c2658626766c3bad82f261a0690451c399cd88b7d18d32f66e",
+  "heard": false
+ },
+ "vipassana-pali-tanha.mp3": {
+  "nid": 1795830964294,
+  "term": "taṇhā",
+  "reading": "táṇhā",
+  "ipa": "tˈʌɳhaː",
+  "recipe": 1,
+  "seconds": 0.65,
+  "sha256": "80c943c59ef0a5a02818867d28eef5f59bd905f40ae49081ea13e79280c18210",
+  "heard": false
+ },
+ "vipassana-pali-kama-tanha.mp3": {
+  "nid": 1795830964296,
+  "term": "kāma-taṇhā",
+  "reading": "kā́ma-táṇhā",
+  "ipa": "kˈaːmʌ tˈʌɳhaː",
+  "recipe": 1,
+  "seconds": 0.96,
+  "sha256": "024002408ef9735c4c805679b4edd382fe24238e88baf0511ea82ade3d13c3ec",
+  "heard": false
+ },
+ "vipassana-pali-bhava-tanha.mp3": {
+  "nid": 1795830964298,
+  "term": "bhava-taṇhā",
+  "reading": "bháva-táṇhā",
+  "ipa": "bʰˈʌʋʌ tˈʌɳhaː",
+  "recipe": 1,
+  "seconds": 0.94,
+  "sha256": "5d1c2fc02150afa6120394d8857c7b10ccb89ac1ed6270059dab974fbffbe395",
+  "heard": false
+ },
+ "vipassana-pali-vibhava-tanha.mp3": {
+  "nid": 1795830964300,
+  "term": "vibhava-taṇhā",
+  "reading": "víbhava-táṇhā",
+  "ipa": "ʋˈɪbʰʌʋʌ tˈʌɳhaː",
+  "recipe": 1,
+  "seconds": 1.11,
+  "sha256": "76ad90414cb27305930e91186783bda9f5caef1e0c976a4f84c25648d584d939",
+  "heard": false
+ },
+ "vipassana-pali-upadana.mp3": {
+  "nid": 1795830964302,
+  "term": "upādāna",
+  "reading": "upādā́na",
+  "ipa": "ʊpaːdˈaːnʌ",
+  "recipe": 1,
+  "seconds": 0.96,
+  "sha256": "10af7ecbab78463c082a6b56ec74db8a3311ba54dc9c998d62f4f1649408f69d",
+  "heard": false
+ },
+ "vipassana-pali-bhava.mp3": {
+  "nid": 1795830964304,
+  "term": "bhava",
+  "reading": "bháva",
+  "ipa": "bʰˈʌʋʌ",
+  "recipe": 1,
+  "seconds": 0.68,
+  "sha256": "c877d30a50f8cf6374d2a1b7570d2408f6609936114f7afb3e7989a647db7219",
+  "heard": false
+ },
+ "vipassana-pali-jati.mp3": {
+  "nid": 1795830964306,
+  "term": "jāti",
+  "reading": "jā́ti",
+  "ipa": "ɟˈaːtɪ",
+  "recipe": 1,
+  "seconds": 0.72,
+  "sha256": "96c63253018d27e9932df2c341ba626205bcad51bc0fca7578605612cd1ab894",
+  "heard": false
+ },
+ "vipassana-pali-jara-marana.mp3": {
+  "nid": 1795830964308,
+  "term": "jarā-maraṇa",
+  "reading": "járā-máraṇa",
+  "ipa": "ɟʌɾˈaː mˈʌɾʌɳʌ",
+  "recipe": 1,
+  "seconds": 1.01,
+  "sha256": "930748ac8808a5b5ea39e81b5ecf7ef1cda9cc093b7e2c840f64d2d858846f42",
+  "heard": false
+ },
+ "vipassana-pali-samsara.mp3": {
+  "nid": 1795830964310,
+  "term": "saṃsāra",
+  "reading": "saṃsā́ra",
+  "ipa": "sʌŋsˈaːɾʌ",
+  "recipe": 1,
+  "seconds": 1.01,
+  "sha256": "aea9cfb85c3a77a0a31794aca1872a303977fa0fee8ade417d2c3a4b4e660a64",
+  "heard": false
+ },
+ "vipassana-pali-punabbhava.mp3": {
+  "nid": 1795830964312,
+  "term": "punabbhava",
+  "reading": "punábbhava",
+  "ipa": "pʊnˈʌbbʰʌʋʌ",
+  "recipe": 1,
+  "seconds": 0.85,
+  "sha256": "cf6a1a172d83d0e00949153e5ff8d62b7dae318ebe685344102f6eebc1b466c3",
+  "heard": false
+ },
+ "vipassana-pali-patisandhi.mp3": {
+  "nid": 1795830964314,
+  "term": "paṭisandhi",
+  "reading": "paṭisándhi",
+  "ipa": "pʌʈɪsˈʌndʰɪ",
+  "recipe": 1,
+  "seconds": 1.0,
+  "sha256": "bdc39bf3600849252808befa9f5cc40d9f097e9e76bf11096475424cc04ae4dd",
+  "heard": false
+ },
+ "vipassana-pali-kamma.mp3": {
+  "nid": 1795830964316,
+  "term": "kamma",
+  "reading": "kámma",
+  "ipa": "kˈʌmmʌ",
+  "recipe": 1,
+  "seconds": 0.58,
+  "sha256": "bee4d509b564c8fdc8ad153e024aa30d003741d420a480a90f8ecc29979e5204",
+  "heard": false
+ },
+ "vipassana-pali-kammassakata.mp3": {
+  "nid": 1795830964318,
+  "term": "kammassakatā",
+  "reading": "kammassákatā",
+  "ipa": "kʌmmʌssˈʌkʌtaː",
+  "recipe": 1,
+  "seconds": 1.04,
+  "sha256": "b4c757b0a8196de6fb097ddb2a9c4bb6453edab0085699b68051868ea134371d",
+  "heard": false
+ },
+ "vipassana-pali-vipaka.mp3": {
+  "nid": 1795830964320,
+  "term": "vipāka",
+  "reading": "vipā́ka",
+  "ipa": "ʋɪpˈaːkʌ",
+  "recipe": 1,
+  "seconds": 0.83,
+  "sha256": "84d953b622eea6e9185099a9cb8aed15efdb6544316d2c6d697669a55798296c",
+  "heard": false
+ },
+ "vipassana-pali-paramattha-dhamma.mp3": {
+  "nid": 1795830964322,
+  "term": "paramattha-dhamma",
+  "reading": "paramáttha-dhámma",
+  "ipa": "pʌɾʌmˈʌttʰʌ dʰˈʌmmʌ",
+  "recipe": 1,
+  "seconds": 1.27,
+  "sha256": "a2c447117a102a23ddc4faae9cd7dd6966b58760dca45e90c1136b721d6bea68",
+  "heard": false
+ },
+ "vipassana-pali-citta.mp3": {
+  "nid": 1795830964324,
+  "term": "citta",
+  "reading": "cítta",
+  "ipa": "cˈɪttʌ",
+  "recipe": 1,
+  "seconds": 0.74,
+  "sha256": "65d75f96866c50491a9ef983590f962f3c03815d26aa3ed2a7bf132811159526",
+  "heard": false
+ },
+ "vipassana-pali-cetasika.mp3": {
+  "nid": 1795830964326,
+  "term": "cetasika",
+  "reading": "cetásika",
+  "ipa": "ceːtˈʌsɪkʌ",
+  "recipe": 1,
+  "seconds": 0.91,
+  "sha256": "511923c8e34d0d63302c4ba8529e5bdea318233dc6d87e0fc7e45d469ac5ad1c",
+  "heard": false
+ },
+ "vipassana-pali-phassa.mp3": {
+  "nid": 1795830964328,
+  "term": "phassa",
+  "reading": "phássa",
+  "ipa": "phˈʌssʌ",
+  "recipe": 1,
+  "seconds": 0.65,
+  "sha256": "f4dbc98b1295ef936590bdc0d7f4fc489a48f242f9cc7e25f0e1616ea79b1f10",
+  "heard": false
+ },
+ "vipassana-pali-cetana.mp3": {
+  "nid": 1795830964330,
+  "term": "cetanā",
+  "reading": "cétanā",
+  "ipa": "cˈeːtʌnaː",
+  "recipe": 1,
+  "seconds": 0.8,
+  "sha256": "5b293da73537e6b68fa62860296d9edc41c8a89b8d40ad3335bf63803f2468f2",
+  "heard": false
+ },
+ "vipassana-pali-manasikara.mp3": {
+  "nid": 1795830964332,
+  "term": "manasikāra",
+  "reading": "manasikā́ra",
+  "ipa": "mʌnʌsɪkˈaːɾʌ",
+  "recipe": 1,
+  "seconds": 1.02,
+  "sha256": "e9ef26d2eb0cd676af9fd23022776a7a67b87fd4c7a2a0de68900e71f48b3ae5",
+  "heard": false
+ },
+ "vipassana-pali-yoniso-manasikara.mp3": {
+  "nid": 1795830964334,
+  "term": "yoniso manasikāra",
+  "reading": "yóniso manasikā́ra",
+  "ipa": "jˈoːnɪsoːoːoː mʌnʌsɪkˈaːɾʌ",
+  "recipe": 1,
+  "seconds": 1.61,
+  "sha256": "1eacfd7d8ecef9260ccbb3b4b4f0aab9b3fc4c01ed9db183ce59a13672d86581",
+  "heard": false
+ },
+ "vipassana-pali-ekaggata.mp3": {
+  "nid": 1795830964336,
+  "term": "ekaggatā",
+  "reading": "ekággatā",
+  "ipa": "eːkˈʌɡɡʌtaː",
+  "recipe": 1,
+  "seconds": 1.04,
+  "sha256": "303ee27114c23c71bae5062d2b3595b356637a19f6c56b0d6605e168202b6057",
+  "heard": false
+ },
+ "vipassana-pali-sabbacittasadharana.mp3": {
+  "nid": 1795830964338,
+  "term": "sabbacittasādhāraṇa",
+  "reading": "sabbacittasādhā́raṇa",
+  "ipa": "sʌbbʌccɪttʌsaːdʰˈaːɾʌɳʌ",
+  "recipe": 1,
+  "seconds": 1.7,
+  "sha256": "682d0ff69a57edb4089567f85da8df12b081a46afea153328139f42409a69768",
+  "heard": false
+ },
+ "vipassana-pali-nibbana.mp3": {
+  "nid": 1795830964340,
+  "term": "nibbāna",
+  "reading": "nibbā́na",
+  "ipa": "nɪbbˈaːnʌ",
+  "recipe": 1,
+  "seconds": 0.88,
+  "sha256": "ff27b24525d822061f2e1951f234e5a500c1ea837642682affe1131c889179a1",
+  "heard": false
+ },
+ "vipassana-pali-saupadisesa-nibbanadhatu.mp3": {
+  "nid": 1795830964342,
+  "term": "saupādisesā nibbānadhātu",
+  "reading": "saupādisésā nibbānadhā́tu",
+  "ipa": "sʌʊpaːdɪsˈeːsaː nɪbbaːnʌdʰˈaːtʊ",
+  "recipe": 1,
+  "seconds": 2.05,
+  "sha256": "d8348a710da372d46c841509c0087e707ae0d8c30f617d0ec8885fc6cb0cedd0",
+  "heard": false
+ },
+ "vipassana-pali-anupadisesa-nibbanadhatu.mp3": {
+  "nid": 1795830964344,
+  "term": "anupādisesā nibbānadhātu",
+  "reading": "anupādisésā nibbānadhā́tu",
+  "ipa": "ʌnʊpaːdɪsˈeːsaː nɪbbaːnʌdʰˈaːtʊ",
+  "recipe": 1,
+  "seconds": 2.01,
+  "sha256": "272efd5867ce184b011009fd0134e54cf4509880bb4a3c17d33dc55976b4d8ae",
+  "heard": false
+ },
+ "vipassana-pali-pannatti.mp3": {
+  "nid": 1795830964346,
+  "term": "paññatti",
+  "reading": "paññátti",
+  "ipa": "pʌɲːjˈʌttɪ",
+  "recipe": 1,
+  "seconds": 0.87,
+  "sha256": "92ce7245ccf3cf4d1200f5315fc41fe8b57eaed0a1813b954476d5e8bc6e4cd9",
+  "heard": false
+ },
+ "vipassana-pali-sankhata.mp3": {
+  "nid": 1795830964348,
+  "term": "saṅkhata",
+  "reading": "sáṅkhata",
+  "ipa": "sˈʌŋkʰʌtʌ",
+  "recipe": 1,
+  "seconds": 1.0,
+  "sha256": "9b5d5f511c3465e28b947494c34b7b019df03eab5f05ade9dfbc85ce03b784cf",
+  "heard": false
+ },
+ "vipassana-pali-asankhata.mp3": {
+  "nid": 1795830964350,
+  "term": "asaṅkhata",
+  "reading": "asáṅkhata",
+  "ipa": "ʌsˈʌŋkʰʌtʌ",
+  "recipe": 1,
+  "seconds": 0.91,
+  "sha256": "c81beaa75c834a198347bc5378ec469264e4fe3a97490e549c7125c135171280",
+  "heard": false
+ },
+ "vipassana-pali-sammutisacca.mp3": {
+  "nid": 1795830964352,
+  "term": "sammutisacca",
+  "reading": "sammutisácca",
+  "ipa": "sʌmmʊtɪsˈʌccʌ",
+  "recipe": 1,
+  "seconds": 1.43,
+  "sha256": "b3631e0337eb9f21511cbcb87b62215bd13dd5d7ecce60ea9ed2ff47a7188e9b",
+  "heard": false
+ },
+ "vipassana-pali-pancakkhandha.mp3": {
+  "nid": 1795830964354,
+  "term": "pañcakkhandha",
+  "reading": "pañcakkhándha",
+  "ipa": "pʌncʌkkʰˈʌndʰʌ",
+  "recipe": 1,
+  "seconds": 1.17,
+  "sha256": "d94f4c31529139b61b206babf02914f722227635ebad90d41960f7aafea7ce4e",
+  "heard": false
+ },
+ "vipassana-pali-rupa.mp3": {
+  "nid": 1795830964356,
+  "term": "rūpa",
+  "reading": "rū́pa",
+  "ipa": "ɾˈuːpʌ",
+  "recipe": 1,
+  "seconds": 0.72,
+  "sha256": "1ca03cbaa66e0170336dece0068c1336f89fe40bb52ffcaf493e60c5e24ebb8b",
+  "heard": false
+ },
+ "vipassana-pali-mahabhuta.mp3": {
+  "nid": 1795830964358,
+  "term": "mahābhūta",
+  "reading": "mahābhū́ta",
+  "ipa": "mʌhaːbʰˈuːtʌ",
+  "recipe": 1,
+  "seconds": 1.02,
+  "sha256": "d74a1b6ea5c87e85c5d24ea096047410a97591a35a53e8b1d72e836f08f1b2aa",
+  "heard": false
+ },
+ "vipassana-pali-pathavi-dhatu.mp3": {
+  "nid": 1795830964360,
+  "term": "paṭhavī-dhātu",
+  "reading": "páṭhavī-dhā́tu",
+  "ipa": "pˈʌʈʰʌʋiː dʰˈaːtʊ",
+  "recipe": 1,
+  "seconds": 1.15,
+  "sha256": "4c1b6c3cef1e5d05cb0701919c04067164472a7314b4dac0df0d2918d1984d9b",
+  "heard": false
+ },
+ "vipassana-pali-apo-dhatu.mp3": {
+  "nid": 1795830964362,
+  "term": "āpo-dhātu",
+  "reading": "ā́po-dhā́tu",
+  "ipa": "ˈaːpoːoːoː dʰˈaːtʊ",
+  "recipe": 1,
+  "seconds": 1.2,
+  "sha256": "f00592cee9fbe04b19f99c99b2f5bd826723d84d6f86cc85b6bef202e2815f37",
+  "heard": false
+ },
+ "vipassana-pali-tejo-dhatu.mp3": {
+  "nid": 1795830964364,
+  "term": "tejo-dhātu",
+  "reading": "téjo-dhā́tu",
+  "ipa": "tˈeːɟɟoːoːoː dʰˈaːtʊ",
+  "recipe": 1,
+  "seconds": 1.11,
+  "sha256": "aa36c0936130de9831f675d006773ac2bca93d3b8ebddb78804662bd8eeaa78b",
+  "heard": false
+ },
+ "vipassana-pali-vayo-dhatu.mp3": {
+  "nid": 1795830964366,
+  "term": "vāyo-dhātu",
+  "reading": "vā́yo-dhā́tu",
+  "ipa": "ʋˈaːjoːoːoː dʰˈaːtʊ",
+  "recipe": 1,
+  "seconds": 1.14,
+  "sha256": "2c68705e374758bbff5b042a40b29617d312b75a8f9fd95e65e970edf8f71c6a",
+  "heard": false
+ },
+ "vipassana-pali-upadayarupa.mp3": {
+  "nid": 1795830964368,
+  "term": "upādāyarūpa",
+  "reading": "upādāyarū́pa",
+  "ipa": "ʊpaːdaːjʌɾˈuːpʌ",
+  "recipe": 1,
+  "seconds": 1.11,
+  "sha256": "aad611a110868e1ae5966e66c3f769e8c89531fdf831ef96063f961009f7703b",
+  "heard": false
+ },
+ "vipassana-pali-kalapa.mp3": {
+  "nid": 1795830964370,
+  "term": "kalāpa",
+  "reading": "kalā́pa",
+  "ipa": "kʌlˈaːpʌ",
+  "recipe": 1,
+  "seconds": 0.75,
+  "sha256": "bff9d7801ecf97f35dc88eba2aa9491f5be34878c1edd14a5789532635a65b7e",
+  "heard": false
+ },
+ "vipassana-pali-vedana.mp3": {
+  "nid": 1795830964372,
+  "term": "vedanā",
+  "reading": "védanā",
+  "ipa": "ʋˈeːdʌnaː",
+  "recipe": 1,
+  "seconds": 0.84,
+  "sha256": "e30c026ef9e2ac4dca20af01775179c493a4929227af4deef3227d338f2119ed",
+  "heard": false
+ },
+ "vipassana-pali-sukha-vedana.mp3": {
+  "nid": 1795830964374,
+  "term": "sukhā vedanā",
+  "reading": "súkhā védanā",
+  "ipa": "sˈʊkʰaː ʋˈeːdʌnaː",
+  "recipe": 1,
+  "seconds": 1.11,
+  "sha256": "4efae0d1a5f0d56f1e99d6731aa14d23ad05b08edfbc99639a98ca8f5c785ed7",
+  "heard": false
+ },
+ "vipassana-pali-dukkha-vedana.mp3": {
+  "nid": 1795830964376,
+  "term": "dukkhā vedanā",
+  "reading": "dúkkhā védanā",
+  "ipa": "dˈʊkkʰaː ʋˈeːdʌnaː",
+  "recipe": 1,
+  "seconds": 1.14,
+  "sha256": "abb67dc3fbf670883af85e2e6b210306ca21e123ad2d1eaa7cd80da388be14aa",
+  "heard": false
+ },
+ "vipassana-pali-adukkhamasukha-vedana.mp3": {
+  "nid": 1795830964378,
+  "term": "adukkhamasukhā vedanā",
+  "reading": "adukkhamasúkhā védanā",
+  "ipa": "ʌdʊkkʰʌmʌsˈʊkʰaː ʋˈeːdʌnaː",
+  "recipe": 1,
+  "seconds": 1.64,
+  "sha256": "428473b8abfdf7a60d8f2cfca6d9c0c9cb3701bb58957d18c12082917980720b",
+  "heard": false
+ },
+ "vipassana-pali-somanassa-domanassa.mp3": {
+  "nid": 1795830964749,
+  "term": "somanassa-domanassa",
+  "reading": "somanássa-domanássa",
+  "ipa": "soːmʌnˈʌssʌ doːmʌnˈʌssʌ",
+  "recipe": 1,
+  "seconds": 1.66,
+  "sha256": "4293ef721c353e5c8bc703d2ca9181d9595c3487b41889618aa0449080036715",
+  "heard": false
+ },
+ "vipassana-pali-sanna.mp3": {
+  "nid": 1795830964380,
+  "term": "saññā",
+  "reading": "sáññā",
+  "ipa": "sˈʌɲːjaː",
+  "recipe": 1,
+  "seconds": 0.92,
+  "sha256": "0d9b75ffa6f9a17dbd0664b32d71655e0221cdb0329c9bd777ec04dad64616bf",
+  "heard": false
+ },
+ "vipassana-pali-sankhara.mp3": {
+  "nid": 1795830964382,
+  "term": "saṅkhāra",
+  "reading": "saṅkhā́ra",
+  "ipa": "sʌŋkʰˈaːɾʌ",
+  "recipe": 1,
+  "seconds": 1.02,
+  "sha256": "272cae5c50332056e8ceb1747828a07d8dae68953c283a5becfd145723e00767",
+  "heard": false
+ },
+ "vipassana-pali-vinnana.mp3": {
+  "nid": 1795830964384,
+  "term": "viññāṇa",
+  "reading": "viññā́ṇa",
+  "ipa": "ʋɪɲːjˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 0.96,
+  "sha256": "a878af3be10343176972ca8e96748715abbba1a1885a8dd56a1835ae923d8d18",
+  "heard": false
+ },
+ "vipassana-pali-cha-bahirani-ayatanani.mp3": {
+  "nid": 1795830964386,
+  "term": "cha bāhirāni āyatanāni",
+  "reading": "chá bāhirā́ni āyatanā́ni",
+  "ipa": "cʰˈʌ baːhɪɾˈaːnɪ aːjʌtʌnˈaːnɪ",
+  "recipe": 1,
+  "seconds": 1.77,
+  "sha256": "6ac70cf15278b0fbc400f945320ac831f44eadd61375af7d5ee3a7633d9b89ce",
+  "heard": false
+ },
+ "vipassana-pali-bhavana.mp3": {
+  "nid": 1795830964388,
+  "term": "bhāvanā",
+  "reading": "bhā́vanā",
+  "ipa": "bʰˈaːʋʌnaː",
+  "recipe": 1,
+  "seconds": 0.82,
+  "sha256": "c14c35d4d5fe47859e1fcf1eadb114204153f96d1912d361b773dbf3dac88fe7",
+  "heard": false
+ },
+ "vipassana-pali-samatha.mp3": {
+  "nid": 1795830964390,
+  "term": "samatha",
+  "reading": "sámatha",
+  "ipa": "sˈʌmʌtʰʌ",
+  "recipe": 1,
+  "seconds": 0.8,
+  "sha256": "913ac3f881d6a36b4e251ef34faf2f1c26ad146fa2ec66523bbeaa628e4372fd",
+  "heard": false
+ },
+ "vipassana-pali-metta-bhavana.mp3": {
+  "nid": 1795830964392,
+  "term": "mettā-bhāvanā",
+  "reading": "méttā-bhā́vanā",
+  "ipa": "mˈettaː bʰˈaːʋʌnaː",
+  "recipe": 1,
+  "seconds": 1.15,
+  "sha256": "4cebe39f6e911d19f44280ac9ebc5517a6567387a901dfadd25fefc76f0d33fe",
+  "heard": false
+ },
+ "vipassana-pali-jhana.mp3": {
+  "nid": 1795830964394,
+  "term": "jhāna",
+  "reading": "jhā́na",
+  "ipa": "ɟʰˈaːnʌ",
+  "recipe": 1,
+  "seconds": 0.85,
+  "sha256": "78b89d9933fca098325919541bb48f16333c353417d3712f4d6fc6ac7f5fbe58",
+  "heard": false
+ },
+ "vipassana-pali-vitakka.mp3": {
+  "nid": 1795830964396,
+  "term": "vitakka",
+  "reading": "vitákka",
+  "ipa": "ʋɪtˈʌkkʌ",
+  "recipe": 1,
+  "seconds": 0.8,
+  "sha256": "0f5447a3a891b61c77be85684c62159f0731b7d9d29484b17fc2ad7484b3ba19",
+  "heard": false
+ },
+ "vipassana-pali-vicara.mp3": {
+  "nid": 1795830964398,
+  "term": "vicāra",
+  "reading": "vicā́ra",
+  "ipa": "ʋɪccˈaːɾʌ",
+  "recipe": 1,
+  "seconds": 0.93,
+  "sha256": "a66cb4ee140a71d1dcfdb2ceff362e069d750f7b5aabe6204a510fc6a6eee3e9",
+  "heard": false
+ },
+ "vipassana-pali-sukha.mp3": {
+  "nid": 1795830964400,
+  "term": "sukha",
+  "reading": "súkha",
+  "ipa": "sˈʊkʰʌ",
+  "recipe": 1,
+  "seconds": 0.81,
+  "sha256": "1fd1fcbbf6b456e93dd81ea0d6194627a6c94516bfda7e5c76e92b57dafaaa10",
+  "heard": false
+ },
+ "vipassana-pali-vipassana.mp3": {
+  "nid": 1795830964402,
+  "term": "vipassanā",
+  "reading": "vipássanā",
+  "ipa": "ʋɪpˈʌssʌnaː",
+  "recipe": 1,
+  "seconds": 0.98,
+  "sha256": "f01732fdabda006265ff9ee689e7a6e5e8d9748d9d78855e5cf739b8739231cc",
+  "heard": false
+ },
+ "vipassana-pali-satipatthana.mp3": {
+  "nid": 1795830964404,
+  "term": "satipaṭṭhāna",
+  "reading": "satipaṭṭhā́na",
+  "ipa": "sʌtɪpʌʈːʰˈaːnʌ",
+  "recipe": 1,
+  "seconds": 1.12,
+  "sha256": "4ca8d60cff18bcc11529a40acb4ed9d1b2867baadaadfb1fa55781a2393bf76a",
+  "heard": false
+ },
+ "vipassana-pali-kayanupassana.mp3": {
+  "nid": 1795830964406,
+  "term": "kāyānupassanā",
+  "reading": "kāyānupássanā",
+  "ipa": "kaːjaːnʊpˈʌssʌnaː",
+  "recipe": 1,
+  "seconds": 1.06,
+  "sha256": "2490960c4862a96354089bd0833aafdd0fd31e22fd0c33632688bb0d8a264a17",
+  "heard": false
+ },
+ "vipassana-pali-anapanasati.mp3": {
+  "nid": 1795830964408,
+  "term": "ānāpānasati",
+  "reading": "ānāpānasáti",
+  "ipa": "aːnaːpaːnʌsˈatɪ",
+  "recipe": 1,
+  "seconds": 1.24,
+  "sha256": "8779f8af7e2d2ee1ce2d212e092f0e1f571f90a7985665ae625ab5f94ddd6fd9",
+  "heard": false
+ },
+ "vipassana-pali-iriyapatha.mp3": {
+  "nid": 1795830964410,
+  "term": "iriyāpatha",
+  "reading": "iriyā́patha",
+  "ipa": "ɪɾɪjˈaːpʌtʰʌ",
+  "recipe": 1,
+  "seconds": 0.9,
+  "sha256": "0c41cd16bab8140ec4f4448b0bd3e4bdda5874901f1e92ba3598b5d1aec1ed25",
+  "heard": false
+ },
+ "vipassana-pali-sampajanna.mp3": {
+  "nid": 1795830964412,
+  "term": "sampajañña",
+  "reading": "sampajáñña",
+  "ipa": "sʌmpʌɟɟˈʌɲːjʌ",
+  "recipe": 1,
+  "seconds": 1.27,
+  "sha256": "80b65786799248ad8538f633c938456509d1a240a4fd96c5e6b92e6c3e0c8621",
+  "heard": false
+ },
+ "vipassana-pali-patikulamanasikara.mp3": {
+  "nid": 1795830964414,
+  "term": "paṭikūlamanasikāra",
+  "reading": "paṭikūlamanasikā́ra",
+  "ipa": "pʌʈɪkuːlʌmʌnʌsɪkˈaːɾʌ",
+  "recipe": 1,
+  "seconds": 1.35,
+  "sha256": "fd782afb1565631d0dca4ad7c777d8e05b89511c94d631ec20c3a0b250141477",
+  "heard": false
+ },
+ "vipassana-pali-dhatumanasikara.mp3": {
+  "nid": 1795830964416,
+  "term": "dhātumanasikāra",
+  "reading": "dhātumanasikā́ra",
+  "ipa": "dʰaːtʊmʌnʌsɪkˈaːɾʌ",
+  "recipe": 1,
+  "seconds": 1.33,
+  "sha256": "00fe1ffc0a3970576b38b17b39cc1f514f8c93842d1cbf038a5798c5faf945d3",
+  "heard": false
+ },
+ "vipassana-pali-navasivathika.mp3": {
+  "nid": 1795830964418,
+  "term": "navasivathikā",
+  "reading": "navasiváthikā",
+  "ipa": "nʌʋʌsɪʋˈʌtʰɪkaː",
+  "recipe": 1,
+  "seconds": 1.2,
+  "sha256": "4d565a8c82543e9f12c19e6f7fef3d0699110c4617df0c1fe5432e400f74248e",
+  "heard": false
+ },
+ "vipassana-pali-vedananupassana.mp3": {
+  "nid": 1795830964420,
+  "term": "vedanānupassanā",
+  "reading": "vedanānupássanā",
+  "ipa": "ʋeːdʌnaːnʊpˈʌssʌnaː",
+  "recipe": 1,
+  "seconds": 1.36,
+  "sha256": "aab4f8e57f162df28f0e6b4d9801104daef57d4fbe40f1203f4a75ef85d8fd0c",
+  "heard": false
+ },
+ "vipassana-pali-cittanupassana.mp3": {
+  "nid": 1795830964422,
+  "term": "cittānupassanā",
+  "reading": "cittānupássanā",
+  "ipa": "cɪttaːnʊpˈʌssʌnaː",
+  "recipe": 1,
+  "seconds": 1.29,
+  "sha256": "c3708964a4cfbe1c6adef89c51b11e5319496ec9d8035402cd4c0b0adb3f8cab",
+  "heard": false
+ },
+ "vipassana-pali-dhammanupassana.mp3": {
+  "nid": 1795830964424,
+  "term": "dhammānupassanā",
+  "reading": "dhammānupássanā",
+  "ipa": "dʰʌmmaːnʊpˈʌssʌnaː",
+  "recipe": 1,
+  "seconds": 1.23,
+  "sha256": "6a96b76a8a3fef2a50371bc7e3934580b1b3bc78de3622a3be79da89d8d741f4",
+  "heard": false
+ },
+ "vipassana-pali-anupassana.mp3": {
+  "nid": 1795830964426,
+  "term": "anupassanā",
+  "reading": "anupássanā",
+  "ipa": "ʌnʊpˈʌssʌnaː",
+  "recipe": 1,
+  "seconds": 0.98,
+  "sha256": "3d384dda9c343713f35430893dcb12633c437a091e251c2c913e8e9a8ff8e13c",
+  "heard": false
+ },
+ "vipassana-pali-atapi.mp3": {
+  "nid": 1795830964428,
+  "term": "ātāpī",
+  "reading": "ātā́pī",
+  "ipa": "aːtˈaːpiː",
+  "recipe": 1,
+  "seconds": 0.85,
+  "sha256": "22f4d122bbfd661ce48d581cfe394ebcd715cca4ce5cb20fca5c95d003e9ff9c",
+  "heard": false
+ },
+ "vipassana-pali-udayabbaya.mp3": {
+  "nid": 1795830964430,
+  "term": "udayabbaya",
+  "reading": "udayábbaya",
+  "ipa": "ʊdʌjjˈʌbbʌjjʌ",
+  "recipe": 1,
+  "seconds": 0.99,
+  "sha256": "968b0d5e8054cd57468f1e7f991e2cb9e6d62dbbe9a5d98e92eda07cdbc9246b",
+  "heard": false
+ },
+ "vipassana-pali-bhanga.mp3": {
+  "nid": 1795830964432,
+  "term": "bhaṅga",
+  "reading": "bháṅga",
+  "ipa": "bʰˈʌŋɡʌ",
+  "recipe": 1,
+  "seconds": 0.75,
+  "sha256": "0ff8597538849c3754bfbcc49829fd5e7ef14028bbbc7f33b8012387ca4d8b38",
+  "heard": false
+ },
+ "vipassana-pali-kayagatasati.mp3": {
+  "nid": 1795830964434,
+  "term": "kāyagatāsati",
+  "reading": "kāyagatā́sati",
+  "ipa": "kaːjʌɡʌtˈaːsatɪ",
+  "recipe": 1,
+  "seconds": 1.21,
+  "sha256": "3755c6d45b9e815c936273065f1cf0701c9c2e4a05928f184e0c5672c51be19f",
+  "heard": false
+ },
+ "vipassana-pali-rupajjhana.mp3": {
+  "nid": 1795830964436,
+  "term": "rūpajjhāna",
+  "reading": "rūpajjhā́na",
+  "ipa": "ɾuːpʌɟɟʰˈaːnʌ",
+  "recipe": 1,
+  "seconds": 1.1,
+  "sha256": "98644fffced7f1160b22dc3a0c3360e2056cdf32dd54c22fe84c402738149aac",
+  "heard": false
+ },
+ "vipassana-pali-nimitta.mp3": {
+  "nid": 1795830964438,
+  "term": "nimitta",
+  "reading": "nimítta",
+  "ipa": "nɪmˈɪttʌ",
+  "recipe": 1,
+  "seconds": 0.91,
+  "sha256": "768d8d6449df9d49cf34f2835e852b6b0ce857e073524df880b9b129c339eaa9",
+  "heard": false
+ },
+ "vipassana-pali-ekayano-maggo.mp3": {
+  "nid": 1795830964440,
+  "term": "ekāyano maggo",
+  "reading": "ekā́yano mággo",
+  "ipa": "eːkˈaːjʌnoːoːoː mˈʌɡɡoː",
+  "recipe": 1,
+  "seconds": 1.4,
+  "sha256": "033b8b5cd4dc0fde4a58f37e8969e5cc93ddebb1807308d5f74acb28f9a188ba",
+  "heard": false
+ },
+ "vipassana-pali-kilesa.mp3": {
+  "nid": 1795830964442,
+  "term": "kilesa",
+  "reading": "kilésa",
+  "ipa": "kɪlˈeːsʌ",
+  "recipe": 1,
+  "seconds": 0.71,
+  "sha256": "e6ad29b0c8775c453f590876c57579843f6781b3d93ef053e3cf556a7a01b4e5",
+  "heard": false
+ },
+ "vipassana-pali-akusala-mula.mp3": {
+  "nid": 1795830964444,
+  "term": "akusala-mūla",
+  "reading": "akúsala-mū́la",
+  "ipa": "ʌkˈʊsʌlʌ mˈuːlʌ",
+  "recipe": 1,
+  "seconds": 1.21,
+  "sha256": "d3104987723dc23d29fbef81eab4e31eebeac73401d6e469208bfef64f26d10e",
+  "heard": false
+ },
+ "vipassana-pali-lobha.mp3": {
+  "nid": 1795830964446,
+  "term": "lobha",
+  "reading": "lóbha",
+  "ipa": "lˈoːbʰʌ",
+  "recipe": 1,
+  "seconds": 0.72,
+  "sha256": "dd6d5d14bc2daf68e72d78379430e84ba27d40ad5d004a30423bfde423c19d16",
+  "heard": false
+ },
+ "vipassana-pali-dosa.mp3": {
+  "nid": 1795830964448,
+  "term": "dosa",
+  "reading": "dósa",
+  "ipa": "dˈoːsʌ",
+  "recipe": 1,
+  "seconds": 0.65,
+  "sha256": "56225aeebe0ef1fcc45adc1e0c2145627e3503c6f0e8c499724aeacf3dda24f3",
+  "heard": false
+ },
+ "vipassana-pali-moha.mp3": {
+  "nid": 1795830964450,
+  "term": "moha",
+  "reading": "móha",
+  "ipa": "mˈoːhʌ",
+  "recipe": 1,
+  "seconds": 0.77,
+  "sha256": "9b95333dd27280d0cb20bff35022ae83384b660cc1ecc2b718911006b52057cd",
+  "heard": false
+ },
+ "vipassana-pali-ahirika.mp3": {
+  "nid": 1795830964452,
+  "term": "ahirika",
+  "reading": "ahírika",
+  "ipa": "ʌhˈɪɾɪkʌ",
+  "recipe": 1,
+  "seconds": 0.86,
+  "sha256": "307aaaf625ce202a3a70f3e8498c02460458e2075e990f8c2d9f9070963ce69e",
+  "heard": false
+ },
+ "vipassana-pali-anottappa.mp3": {
+  "nid": 1795830964454,
+  "term": "anottappa",
+  "reading": "anottáppa",
+  "ipa": "ʌnottˈʌppʌ",
+  "recipe": 1,
+  "seconds": 0.99,
+  "sha256": "5111fa67756cf2e2d1837fdbc8f10c87349b4716f70e979da2e44e2fc646bd8c",
+  "heard": false
+ },
+ "vipassana-pali-raga.mp3": {
+  "nid": 1795830964456,
+  "term": "rāga",
+  "reading": "rā́ga",
+  "ipa": "ɾˈaːɡʌ",
+  "recipe": 1,
+  "seconds": 0.76,
+  "sha256": "8d685a09943ba95adfec4ab628bd0f4a5e8a44419915356834d91666ea6e48ec",
+  "heard": false
+ },
+ "vipassana-pali-anusaya.mp3": {
+  "nid": 1795830964458,
+  "term": "anusaya",
+  "reading": "anúsaya",
+  "ipa": "ʌnˈʊsʌjjʌ",
+  "recipe": 1,
+  "seconds": 0.98,
+  "sha256": "44ba610ba13eb832dce0303407185afccfbcecff53df8a1e9fad1d73f294ad60",
+  "heard": false
+ },
+ "vipassana-pali-ditthi.mp3": {
+  "nid": 1795830964460,
+  "term": "diṭṭhi",
+  "reading": "díṭṭhi",
+  "ipa": "dˈɪʈːʰɪ",
+  "recipe": 1,
+  "seconds": 0.79,
+  "sha256": "ff3a80872afe40b69065cfe242be53ac847d5f2bae00c769401fb6967eb8e93d",
+  "heard": false
+ },
+ "vipassana-pali-bhavaraga.mp3": {
+  "nid": 1795830964462,
+  "term": "bhavarāga",
+  "reading": "bhavarā́ga",
+  "ipa": "bʰʌʋʌɾˈaːɡʌ",
+  "recipe": 1,
+  "seconds": 0.82,
+  "sha256": "7fd2dae77b5006e777eaf3755b7857da61d36fe975d5317ed0ded9d3d860dd44",
+  "heard": false
+ },
+ "vipassana-pali-asava.mp3": {
+  "nid": 1795830964464,
+  "term": "āsava",
+  "reading": "ā́sava",
+  "ipa": "ˈaːsʌʋʌ",
+  "recipe": 1,
+  "seconds": 0.73,
+  "sha256": "8fcf8c9774088b0d6a25e9d745cf366707f8696c9dc960daf404ce0e3552d49e",
+  "heard": false
+ },
+ "vipassana-pali-nivarana.mp3": {
+  "nid": 1795830964466,
+  "term": "nīvaraṇa",
+  "reading": "nīváraṇa",
+  "ipa": "niːʋˈʌɾʌɳʌ",
+  "recipe": 1,
+  "seconds": 0.85,
+  "sha256": "075b50664c49f3b3fc7e63a54a4ffc6444a58a56d440b0e5fee6ffd195168935",
+  "heard": false
+ },
+ "vipassana-pali-kamacchanda.mp3": {
+  "nid": 1795830964468,
+  "term": "kāmacchanda",
+  "reading": "kāmacchánda",
+  "ipa": "kaːmʌccʰˈʌndʌ",
+  "recipe": 1,
+  "seconds": 1.05,
+  "sha256": "8b55e6376b30190afa8e04f033edb8d4b8feaf9a58f3eb6d4c80fcfcffc25072",
+  "heard": false
+ },
+ "vipassana-pali-byapada.mp3": {
+  "nid": 1795830964470,
+  "term": "byāpāda",
+  "reading": "byāpā́da",
+  "ipa": "bjjaːpˈaːdʌ",
+  "recipe": 1,
+  "seconds": 0.87,
+  "sha256": "16012bab06fd4d55856961f9055c2710b14600f1df4b365412c020a8fd175477",
+  "heard": false
+ },
+ "vipassana-pali-thina-middha.mp3": {
+  "nid": 1795830964472,
+  "term": "thīna-middha",
+  "reading": "thī́na-míddha",
+  "ipa": "tʰˈiːnʌ mˈɪddʰʌ",
+  "recipe": 1,
+  "seconds": 0.97,
+  "sha256": "bd8a3dc8f18fd1d57340e4ceade7431c42d436cfd2f391593184a766279fe305",
+  "heard": false
+ },
+ "vipassana-pali-thina.mp3": {
+  "nid": 1795830964751,
+  "term": "thīna",
+  "reading": "thī́na",
+  "ipa": "tʰˈiːnʌ",
+  "recipe": 1,
+  "seconds": 0.67,
+  "sha256": "1c73430eb693e1f7bdbc4136e2e7b424fe24b418ebc2092303c250ad45abbb17",
+  "heard": false
+ },
+ "vipassana-pali-uddhacca-kukkucca.mp3": {
+  "nid": 1795830964474,
+  "term": "uddhacca-kukkucca",
+  "reading": "uddhácca-kukkúcca",
+  "ipa": "ʊddʰˈʌccʌ kʊkkˈʊccʌ",
+  "recipe": 1,
+  "seconds": 1.44,
+  "sha256": "dcab8718955605141f427ba4ef009c955f41bd4c1639d5df4fcecf66a08bd3ce",
+  "heard": false
+ },
+ "vipassana-pali-samyojana.mp3": {
+  "nid": 1795830964476,
+  "term": "saṃyojana",
+  "reading": "saṃyójana",
+  "ipa": "sʌŋjˈoːɟɟʌnʌ",
+  "recipe": 1,
+  "seconds": 1.14,
+  "sha256": "c50e13f6574bdc3e4456b6892e29815eb1b126f9e50969862765ecdfa367cab9",
+  "heard": false
+ },
+ "vipassana-pali-sakkaya-ditthi.mp3": {
+  "nid": 1795830964478,
+  "term": "sakkāya-diṭṭhi",
+  "reading": "sakkā́ya-díṭṭhi",
+  "ipa": "sʌkkˈaːjʌ dˈɪʈːʰɪ",
+  "recipe": 1,
+  "seconds": 1.24,
+  "sha256": "1abb63abfa4ba5bab8dd3069034bb2a118904566248d036c93976dca715cd2ea",
+  "heard": false
+ },
+ "vipassana-pali-vicikiccha.mp3": {
+  "nid": 1795830964480,
+  "term": "vicikicchā",
+  "reading": "vicikícchā",
+  "ipa": "ʋɪccɪkˈɪccʰaː",
+  "recipe": 1,
+  "seconds": 1.17,
+  "sha256": "56839a04015563b71432f6362880bf9027cc2b9ca4862dbd6aac9b3cbd70d7aa",
+  "heard": false
+ },
+ "vipassana-pali-silabbata-paramasa.mp3": {
+  "nid": 1795830964482,
+  "term": "sīlabbata-parāmāsa",
+  "reading": "sīlábbata-parāmā́sa",
+  "ipa": "siːlˈʌbbʌtʌ pʌɾaːmˈaːsʌ",
+  "recipe": 1,
+  "seconds": 1.55,
+  "sha256": "ca62bfab4aecd5576d9fd3844bf0829a0059db2903feb53f197250f327bfa9ad",
+  "heard": false
+ },
+ "vipassana-pali-kamaraga.mp3": {
+  "nid": 1795830964484,
+  "term": "kāmarāga",
+  "reading": "kāmarā́ga",
+  "ipa": "kaːmʌɾˈaːɡʌ",
+  "recipe": 1,
+  "seconds": 0.78,
+  "sha256": "6e22e095b4e3f7b9f617166eef6b5a1141796b40c041839619f53eb52273f8c9",
+  "heard": false
+ },
+ "vipassana-pali-patigha.mp3": {
+  "nid": 1795830964486,
+  "term": "paṭigha",
+  "reading": "páṭigha",
+  "ipa": "pˈʌʈɪɡʰʌ",
+  "recipe": 1,
+  "seconds": 0.69,
+  "sha256": "9a45da09d7854ec007e49e358f2c51633fea6c3ac04822cb8175dd35e63b19b2",
+  "heard": false
+ },
+ "vipassana-pali-ruparaga.mp3": {
+  "nid": 1795830964488,
+  "term": "rūparāga",
+  "reading": "rūparā́ga",
+  "ipa": "ɾuːpʌɾˈaːɡʌ",
+  "recipe": 1,
+  "seconds": 0.97,
+  "sha256": "8ef58dc1b726b4d4e66a75c62001791afe26729e9f5eec93923c69442ae2c334",
+  "heard": false
+ },
+ "vipassana-pali-aruparaga.mp3": {
+  "nid": 1795830964490,
+  "term": "arūparāga",
+  "reading": "arūparā́ga",
+  "ipa": "ʌɾuːpʌɾˈaːɡʌ",
+  "recipe": 1,
+  "seconds": 0.87,
+  "sha256": "99d713786ce7b0f7375d4e4e984b881cf0e963f05e985121a0b9fb8b4abd2f45",
+  "heard": false
+ },
+ "vipassana-pali-mana.mp3": {
+  "nid": 1795830964492,
+  "term": "māna",
+  "reading": "mā́na",
+  "ipa": "mˈaːnʌ",
+  "recipe": 1,
+  "seconds": 0.77,
+  "sha256": "b9dc503271204437f569d789f99ea5f6afb7d255cc4f2b59e787ed31c4d2ab75",
+  "heard": false
+ },
+ "vipassana-pali-uddhacca.mp3": {
+  "nid": 1795830964494,
+  "term": "uddhacca",
+  "reading": "uddhácca",
+  "ipa": "ʊddʰˈʌccʌ",
+  "recipe": 1,
+  "seconds": 0.99,
+  "sha256": "0c8e162f8ff0fe21e922a023732c1ab19666d947af635b4bf0c1c817a113175b",
+  "heard": false
+ },
+ "vipassana-pali-pancorambhagiyani-samyojanani.mp3": {
+  "nid": 1795830964496,
+  "term": "pañcorambhāgiyāni saṃyojanāni",
+  "reading": "pañcorambhāgiyā́ni saṃyojanā́ni",
+  "ipa": "pʌncoːɾʌmbʰaːɡɪjˈaːnɪ sʌŋjoːɟɟʌnˈaːnɪ",
+  "recipe": 1,
+  "seconds": 2.4,
+  "sha256": "3573b05f732f4c0194fb6e846d7ba951f0d63d18c965769ea7d3990a8700cb71",
+  "heard": false
+ },
+ "vipassana-pali-pancuddhambhagiyani-samyojanani.mp3": {
+  "nid": 1795830964498,
+  "term": "pañcuddhambhāgiyāni saṃyojanāni",
+  "reading": "pañcuddhambhāgiyā́ni saṃyojanā́ni",
+  "ipa": "pʌncʊddʰʌmbʰaːɡɪjˈaːnɪ sʌŋjoːɟɟʌnˈaːnɪ",
+  "recipe": 1,
+  "seconds": 2.55,
+  "sha256": "93bad2d3090c45cd7bdfb851a3e7d2a52b982f9b38d07e27e44e616ead1480fb",
+  "heard": false
+ },
+ "vipassana-pali-kusala-mula.mp3": {
+  "nid": 1795830964500,
+  "term": "kusala-mūla",
+  "reading": "kúsala-mū́la",
+  "ipa": "kˈʊsʌlʌ mˈuːlʌ",
+  "recipe": 1,
+  "seconds": 0.97,
+  "sha256": "a49b3dd50640cdf50391caf1fc9c6186e65ff5ae152d4b54769479f437c2f089",
+  "heard": false
+ },
+ "vipassana-pali-alobha.mp3": {
+  "nid": 1795830964502,
+  "term": "alobha",
+  "reading": "alóbha",
+  "ipa": "ʌlˈoːbʰʌ",
+  "recipe": 1,
+  "seconds": 0.8,
+  "sha256": "ced91c3bf0cdffd493b19db9fed9b3797c6edd582785cb06c82a93489e9a7f1e",
+  "heard": false
+ },
+ "vipassana-pali-adosa.mp3": {
+  "nid": 1795830964504,
+  "term": "adosa",
+  "reading": "adósa",
+  "ipa": "ʌdˈoːsʌ",
+  "recipe": 1,
+  "seconds": 0.83,
+  "sha256": "0dfc00a4808cab9d0ed9a9d00b9628456209d4297f414d7f5d31d3899a08f143",
+  "heard": false
+ },
+ "vipassana-pali-amoha.mp3": {
+  "nid": 1795830964506,
+  "term": "amoha",
+  "reading": "amóha",
+  "ipa": "ʌmˈoːhʌ",
+  "recipe": 1,
+  "seconds": 0.8,
+  "sha256": "5c770cdef98ba1bccf8e0a8d2d58eae59aab35428b78650aa0f451872c56edd7",
+  "heard": false
+ },
+ "vipassana-pali-dasa-paramiyo.mp3": {
+  "nid": 1795830964508,
+  "term": "dasa pāramiyo",
+  "reading": "dása pārámiyo",
+  "ipa": "dˈʌsʌ paːɾˈʌmɪjoː",
+  "recipe": 1,
+  "seconds": 1.16,
+  "sha256": "f6aaa06d375cdbf9185b26705335873c37f1e3de68b7029767ee6770649c3f67",
+  "heard": false
+ },
+ "vipassana-pali-dana.mp3": {
+  "nid": 1795830964510,
+  "term": "dāna",
+  "reading": "dā́na",
+  "ipa": "dˈaːnʌ",
+  "recipe": 1,
+  "seconds": 0.61,
+  "sha256": "a3d29a2882402559b5053987fbb80bba554f815330419245bed80579d22e1386",
+  "heard": false
+ },
+ "vipassana-pali-dhammadana.mp3": {
+  "nid": 1795830964512,
+  "term": "dhammadāna",
+  "reading": "dhammadā́na",
+  "ipa": "dʰʌmmʌdˈaːnʌ",
+  "recipe": 1,
+  "seconds": 0.89,
+  "sha256": "2978965e4cf110d2bacb66fd455b3418aa8058a8f1ff403869296008a791c27c",
+  "heard": false
+ },
+ "vipassana-pali-nekkhamma.mp3": {
+  "nid": 1795830964514,
+  "term": "nekkhamma",
+  "reading": "nekkhámma",
+  "ipa": "nekkʰˈʌmmʌ",
+  "recipe": 1,
+  "seconds": 0.77,
+  "sha256": "fd2c5c71f20d92e4a8500824e093587c3b3eb89c6bc285f49438a770b46e8647",
+  "heard": false
+ },
+ "vipassana-pali-khanti.mp3": {
+  "nid": 1795830964516,
+  "term": "khanti",
+  "reading": "khánti",
+  "ipa": "kʰˈʌntɪ",
+  "recipe": 1,
+  "seconds": 0.77,
+  "sha256": "8806ea433f8cc5239a1a073a0061cbc9939604be8d9cec6dd8083bd3ac91cb88",
+  "heard": false
+ },
+ "vipassana-pali-sacca.mp3": {
+  "nid": 1795830964518,
+  "term": "sacca",
+  "reading": "sácca",
+  "ipa": "sˈʌccʌ",
+  "recipe": 1,
+  "seconds": 0.88,
+  "sha256": "dcfe3c287951f41cef183a92026d71d9ac76482c41dafd0b41b33f08e9415f16",
+  "heard": false
+ },
+ "vipassana-pali-adhitthana.mp3": {
+  "nid": 1795830964520,
+  "term": "adhiṭṭhāna",
+  "reading": "adhiṭṭhā́na",
+  "ipa": "ʌdʰɪʈːʰˈaːnʌ",
+  "recipe": 1,
+  "seconds": 1.0,
+  "sha256": "ec73c9ac3073c5791aba7b1f2060ed642f5397bc904956725df38be040b8354c",
+  "heard": false
+ },
+ "vipassana-pali-brahmavihara.mp3": {
+  "nid": 1795830964522,
+  "term": "brahmavihāra",
+  "reading": "brahmavihā́ra",
+  "ipa": "bɾʌhmʌʋɪhˈaːɾʌ",
+  "recipe": 1,
+  "seconds": 1.05,
+  "sha256": "8284e48eeccb6554ee6950aa7200b30e42d326ae04059dbdacc39f261f3d068c",
+  "heard": false
+ },
+ "vipassana-pali-metta.mp3": {
+  "nid": 1795830964524,
+  "term": "mettā",
+  "reading": "méttā",
+  "ipa": "mˈettaː",
+  "recipe": 1,
+  "seconds": 0.77,
+  "sha256": "b468583478b74db67d312c416d607d9c9c45e616025e5938905b4da48b8ec5d2",
+  "heard": false
+ },
+ "vipassana-pali-karuna.mp3": {
+  "nid": 1795830964526,
+  "term": "karuṇā",
+  "reading": "káruṇā",
+  "ipa": "kˈʌɾʊɳaː",
+  "recipe": 1,
+  "seconds": 0.69,
+  "sha256": "2645c96b78d3961e59fd382254c658eaba7fa9292c5171fa738bd33410f6e016",
+  "heard": false
+ },
+ "vipassana-pali-mudita.mp3": {
+  "nid": 1795830964528,
+  "term": "muditā",
+  "reading": "múditā",
+  "ipa": "mˈʊdɪtaː",
+  "recipe": 1,
+  "seconds": 0.83,
+  "sha256": "93ead80339bb8d5e9ab8b6473756bb90decdccf46930de7894e696ae8955594e",
+  "heard": false
+ },
+ "vipassana-pali-bodhipakkhiya-dhamma.mp3": {
+  "nid": 1795830964530,
+  "term": "bodhipakkhiyā dhammā",
+  "reading": "bodhipákkhiyā dhámmā",
+  "ipa": "boːdʰɪpˈʌkkʰɪjaː dʰˈʌmmaː",
+  "recipe": 1,
+  "seconds": 1.42,
+  "sha256": "5fb465cc477ede6fcefa5488fbca886767fc15398b9903afbc0e93939559939d",
+  "heard": false
+ },
+ "vipassana-pali-sammappadhana.mp3": {
+  "nid": 1795830964532,
+  "term": "sammappadhāna",
+  "reading": "sammappadhā́na",
+  "ipa": "sʌmmʌppʌdʰˈaːnʌ",
+  "recipe": 1,
+  "seconds": 1.29,
+  "sha256": "5eb426916b5dd450a8c0e5218c27963e844d9cb221579eece1ac86bfd76efc57",
+  "heard": false
+ },
+ "vipassana-pali-samvarappadhana.mp3": {
+  "nid": 1795830964534,
+  "term": "saṃvarappadhāna",
+  "reading": "saṃvarappadhā́na",
+  "ipa": "sʌŋʋʌɾʌppʌdʰˈaːnʌ",
+  "recipe": 1,
+  "seconds": 1.38,
+  "sha256": "7befbfda60e5a30e3e55f33443519919bd16a3f025b17ec49109c86b21967254",
+  "heard": false
+ },
+ "vipassana-pali-indriyasamvara.mp3": {
+  "nid": 1795830964536,
+  "term": "indriyasaṃvara",
+  "reading": "indriyasáṃvara",
+  "ipa": "ɪndɾɪjʌsˈʌŋʋʌɾʌ",
+  "recipe": 1,
+  "seconds": 1.24,
+  "sha256": "6236e1370f4258d8043f416dd572dc74836cfb2cca04950aa86a04af19889007",
+  "heard": false
+ },
+ "vipassana-pali-pahanappadhana.mp3": {
+  "nid": 1795830964538,
+  "term": "pahānappadhāna",
+  "reading": "pahānappadhā́na",
+  "ipa": "pʌhaːnʌppʌdʰˈaːnʌ",
+  "recipe": 1,
+  "seconds": 1.28,
+  "sha256": "594404cd33f8970fb3182e0f8892bd3336f15331fbafafef018a4d6220a27c42",
+  "heard": false
+ },
+ "vipassana-pali-bhavanappadhana.mp3": {
+  "nid": 1795830964540,
+  "term": "bhāvanāppadhāna",
+  "reading": "bhāvanāppadhā́na",
+  "ipa": "bʰaːʋʌnaːppʌdʰˈaːnʌ",
+  "recipe": 1,
+  "seconds": 1.29,
+  "sha256": "aeb21e7b7b6d927572620a2be7702edd6f71834ce2cff4ffdef8fc224bcc583d",
+  "heard": false
+ },
+ "vipassana-pali-anurakkhanappadhana.mp3": {
+  "nid": 1795830964542,
+  "term": "anurakkhaṇāppadhāna",
+  "reading": "anurakkhaṇāppadhā́na",
+  "ipa": "ʌnʊɾʌkkʰʌɳaːppʌdʰˈaːnʌ",
+  "recipe": 1,
+  "seconds": 1.55,
+  "sha256": "7dd115499ea5c2ee204faefc14e766e57a8a605d311aceb66fc5b88544197280",
+  "heard": false
+ },
+ "vipassana-pali-iddhipada.mp3": {
+  "nid": 1795830964544,
+  "term": "iddhipāda",
+  "reading": "iddhipā́da",
+  "ipa": "ɪddʰɪpˈaːdʌ",
+  "recipe": 1,
+  "seconds": 0.98,
+  "sha256": "3cbd65b01c13eb67d257e5df5b8539cb6b129f351614624f0bfd61ddf2773d4d",
+  "heard": false
+ },
+ "vipassana-pali-chanda.mp3": {
+  "nid": 1795830964546,
+  "term": "chanda",
+  "reading": "chánda",
+  "ipa": "cʰˈʌndʌ",
+  "recipe": 1,
+  "seconds": 0.74,
+  "sha256": "e8140039761fbbb4c828de667c9f358fb8897c160664c9055424d11ed2bdb4b3",
+  "heard": false
+ },
+ "vipassana-pali-vimamsa.mp3": {
+  "nid": 1795830964548,
+  "term": "vīmaṃsā",
+  "reading": "vīmáṃsā",
+  "ipa": "ʋiːmˈʌŋsaː",
+  "recipe": 1,
+  "seconds": 1.02,
+  "sha256": "1536f581d86ec0b9412167e654df850360e677bbe943650fd89b23380f41609e",
+  "heard": false
+ },
+ "vipassana-pali-pancindriya.mp3": {
+  "nid": 1795830964550,
+  "term": "pañcindriya",
+  "reading": "pañcíndriya",
+  "ipa": "pʌncˈɪndɾɪjʌ",
+  "recipe": 1,
+  "seconds": 0.99,
+  "sha256": "4693882a8c8c770a7e2894e310f1888a380061bd34783687e345f269ab592869",
+  "heard": false
+ },
+ "vipassana-pali-pancabala.mp3": {
+  "nid": 1795830964552,
+  "term": "pañcabala",
+  "reading": "pañcábala",
+  "ipa": "pʌncˈʌbʌlʌ",
+  "recipe": 1,
+  "seconds": 0.92,
+  "sha256": "1dce8836ea6dc3fe790b4af643927b3dfee6b22cfa1f6bd285b07701de4cc441",
+  "heard": false
+ },
+ "vipassana-pali-saddha.mp3": {
+  "nid": 1795830964554,
+  "term": "saddhā",
+  "reading": "sáddhā",
+  "ipa": "sˈʌddʰaː",
+  "recipe": 1,
+  "seconds": 0.93,
+  "sha256": "ec59d02ee41c0dfd9950c3d02c909dff3c5df2032812e84a14f7b08138a29782",
+  "heard": false
+ },
+ "vipassana-pali-satta-bojjhanga.mp3": {
+  "nid": 1795830964556,
+  "term": "satta bojjhaṅgā",
+  "reading": "sátta bojjháṅgā",
+  "ipa": "sˈʌttʌ boɟɟʰˈʌŋɡaː",
+  "recipe": 1,
+  "seconds": 1.39,
+  "sha256": "4d7906455b83c7a4bcdf21ff689b39ba72d4a1c92043a80c287f9a042c979035",
+  "heard": false
+ },
+ "vipassana-pali-sati.mp3": {
+  "nid": 1795830964558,
+  "term": "sati",
+  "reading": "sáti",
+  "ipa": "sˈatɪ",
+  "recipe": 1,
+  "seconds": 0.77,
+  "sha256": "2405c7cf1c39cebea1b17230b4cf111065c72f8a1ca32d634f985146e00cc0fa",
+  "heard": false
+ },
+ "vipassana-pali-dhamma-vicaya.mp3": {
+  "nid": 1795830964560,
+  "term": "dhamma-vicaya",
+  "reading": "dhámma-vícaya",
+  "ipa": "dʰˈʌmmʌ ʋˈɪccʌjjʌ",
+  "recipe": 1,
+  "seconds": 1.38,
+  "sha256": "fdf126db1197ad93bc2193c21c47f923b417eb51717f0bb759aac675b457682b",
+  "heard": false
+ },
+ "vipassana-pali-viriya.mp3": {
+  "nid": 1795830964562,
+  "term": "viriya",
+  "reading": "víriya",
+  "ipa": "ʋˈɪɾɪjʌ",
+  "recipe": 1,
+  "seconds": 0.7,
+  "sha256": "08e120ae3adc53e091a53acc3ddfd61f463ea6d8dbc3cc11d170c987222ceccf",
+  "heard": false
+ },
+ "vipassana-pali-piti.mp3": {
+  "nid": 1795830964564,
+  "term": "pīti",
+  "reading": "pī́ti",
+  "ipa": "pˈiːtɪ",
+  "recipe": 1,
+  "seconds": 0.68,
+  "sha256": "2fe22306694dceaf5710fe52781a59fb5f7ad317becfcaa9bbb9a7d1440bbfed",
+  "heard": false
+ },
+ "vipassana-pali-passaddhi.mp3": {
+  "nid": 1795830964566,
+  "term": "passaddhi",
+  "reading": "passáddhi",
+  "ipa": "pʌssˈʌddʰɪ",
+  "recipe": 1,
+  "seconds": 1.0,
+  "sha256": "5f4ca698dba0ec7d14d0358b2f8d39bdb644ebe1ff2284ef36aa917c83b132f4",
+  "heard": false
+ },
+ "vipassana-pali-upekkha.mp3": {
+  "nid": 1795830964568,
+  "term": "upekkhā",
+  "reading": "upékkhā",
+  "ipa": "ʊpˈekkʰaː",
+  "recipe": 1,
+  "seconds": 0.89,
+  "sha256": "569264e9163a9b72acddf54d37aba3ab9d9ee54b635c8a3b2929367b28648b2b",
+  "heard": false
+ },
+ "vipassana-pali-tini-punnakiriyavatthuni.mp3": {
+  "nid": 1795830964570,
+  "term": "tīṇi puññakiriyavatthūni",
+  "reading": "tī́ṇi puññakiriyavatthū́ni",
+  "ipa": "tˈiːɳɪ pʊɲːjʌkɪɾɪjʌʋʌttʰˈuːnɪ",
+  "recipe": 1,
+  "seconds": 1.87,
+  "sha256": "d0e64fab444db87110f7c2f76cae5054d55c55f3490fb0d49f69ca83495e88c0",
+  "heard": false
+ },
+ "vipassana-pali-vipassana-nana.mp3": {
+  "nid": 1795830964572,
+  "term": "vipassanā-ñāṇa",
+  "reading": "vipássanā-ñā́ṇa",
+  "ipa": "ʋɪpˈʌssʌnaː njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 1.22,
+  "sha256": "966bea34b273947cc6104135445f1294139ab529586952937383c9a0ebd5d708",
+  "heard": false
+ },
+ "vipassana-pali-gotrabhu-nana.mp3": {
+  "nid": 1795830964574,
+  "term": "gotrabhū-ñāṇa",
+  "reading": "gótrabhū-ñā́ṇa",
+  "ipa": "ɡˈotɾʌbʰuː njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 1.23,
+  "sha256": "f58f9601a6cb186179725a44b5d2b6d2672a250cae66a55e8735d819f4b7fb28",
+  "heard": false
+ },
+ "vipassana-pali-phala-nana.mp3": {
+  "nid": 1795830964576,
+  "term": "phala-ñāṇa",
+  "reading": "phála-ñā́ṇa",
+  "ipa": "phˈʌlʌ njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 0.9,
+  "sha256": "6985d2ad573d08497183e392b15c35d249544bcdf6e06283dafe540333d0fb6e",
+  "heard": false
+ },
+ "vipassana-pali-paccavekkhana-nana.mp3": {
+  "nid": 1795830964578,
+  "term": "paccavekkhaṇa-ñāṇa",
+  "reading": "paccavékkhaṇa-ñā́ṇa",
+  "ipa": "pʌccʌʋˈekkʰʌɳʌ njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 1.43,
+  "sha256": "7c6e41e39610e4d023ff3a106a407b40ce0df0c352a972bdde6790a606774200",
+  "heard": false
+ },
+ "vipassana-pali-ariya-puggala.mp3": {
+  "nid": 1795830964580,
+  "term": "ariya-puggala",
+  "reading": "áriya-púggala",
+  "ipa": "ˈʌɾɪjʌ pˈʊɡɡʌlʌ",
+  "recipe": 1,
+  "seconds": 1.06,
+  "sha256": "b82e9c95df577098b0c8c1b328e76bd37136c19ec7e213dcdb75af1ade5c9908",
+  "heard": false
+ },
+ "vipassana-pali-sotapanna.mp3": {
+  "nid": 1795830964582,
+  "term": "sotāpanna",
+  "reading": "sotāpánna",
+  "ipa": "soːtaːpˈʌnnʌ",
+  "recipe": 1,
+  "seconds": 0.93,
+  "sha256": "a3b7e44c3560ad7a3328b13500c040eb56e2c4242d37f2eb7d8b20a5f47dd2ed",
+  "heard": false
+ },
+ "vipassana-pali-sattakkhattuparama.mp3": {
+  "nid": 1795830964584,
+  "term": "sattakkhattuparama",
+  "reading": "sattakkhattupárama",
+  "ipa": "sʌttʌkkʰʌttʊpˈʌɾʌmʌ",
+  "recipe": 1,
+  "seconds": 1.61,
+  "sha256": "8e431abfd60f1bfd6e9db6429403dc8cf3ad265b0595e7aca1eb44f4c229689c",
+  "heard": false
+ },
+ "vipassana-pali-kolankola.mp3": {
+  "nid": 1795830964586,
+  "term": "kolaṅkola",
+  "reading": "kolaṅkóla",
+  "ipa": "koːlʌŋkˈoːlʌ",
+  "recipe": 1,
+  "seconds": 0.92,
+  "sha256": "bb3fcd8a1f459705f32d5dbbc0232056a392c4421f9f8d646a18c16675ed4bd8",
+  "heard": false
+ },
+ "vipassana-pali-ekabiji.mp3": {
+  "nid": 1795830964588,
+  "term": "ekabījī",
+  "reading": "ekabī́jī",
+  "ipa": "eːkʌbˈiːɟɟiː",
+  "recipe": 1,
+  "seconds": 1.0,
+  "sha256": "0826237db5b710def89b909b085308a76ee73243fa1cecebae855e3c43c68e03",
+  "heard": false
+ },
+ "vipassana-pali-sakadagami.mp3": {
+  "nid": 1795830964590,
+  "term": "sakadāgāmī",
+  "reading": "sakadāgā́mī",
+  "ipa": "sʌkʌdaːɡˈaːmiː",
+  "recipe": 1,
+  "seconds": 1.19,
+  "sha256": "5be13472c5097b58e4637bcfad49a7ef8feeeb9b2c28a164e7f37917a476ff0d",
+  "heard": false
+ },
+ "vipassana-pali-anagami.mp3": {
+  "nid": 1795830964592,
+  "term": "anāgāmī",
+  "reading": "anāgā́mī",
+  "ipa": "ʌnaːɡˈaːmiː",
+  "recipe": 1,
+  "seconds": 0.98,
+  "sha256": "61d540c41ada7d1fbd8ad069cafedc51b433f6daff2e91f0170a13d7a6d7dde4",
+  "heard": false
+ },
+ "vipassana-pali-arahant.mp3": {
+  "nid": 1795830964594,
+  "term": "arahant",
+  "reading": "árahant",
+  "ipa": "ˈʌɾʌhʌnt",
+  "recipe": 1,
+  "seconds": 0.8,
+  "sha256": "e5485338a5c6a97df02c328d3af45c971d8982f6469561ea6e527ba75bbcaecf",
+  "heard": false
+ },
+ "vipassana-pali-satta-visuddhiyo.mp3": {
+  "nid": 1795830964596,
+  "term": "satta visuddhiyo",
+  "reading": "sátta visúddhiyo",
+  "ipa": "sˈʌttʌ ʋɪsˈʊddʰɪjoː",
+  "recipe": 1,
+  "seconds": 1.45,
+  "sha256": "22495605981d772e65ffc227fa9b37be2ff81dcfe5c1258ddda2b942cd36cc37",
+  "heard": false
+ },
+ "vipassana-pali-sila-visuddhi.mp3": {
+  "nid": 1795830964598,
+  "term": "sīla-visuddhi",
+  "reading": "sī́la-visúddhi",
+  "ipa": "sˈiːlʌ ʋɪsˈʊddʰɪ",
+  "recipe": 1,
+  "seconds": 1.43,
+  "sha256": "c467a5b7c06b4085ce216ec46a3b02cb6cad2e2cd418f82354c8f0b4a1d0a880",
+  "heard": false
+ },
+ "vipassana-pali-citta-visuddhi.mp3": {
+  "nid": 1795830964600,
+  "term": "citta-visuddhi",
+  "reading": "cítta-visúddhi",
+  "ipa": "cˈɪttʌ ʋɪsˈʊddʰɪ",
+  "recipe": 1,
+  "seconds": 1.32,
+  "sha256": "b03ef0a806e9ba9a85d9ede1b9b152ea9a48caad416e445cc010a744f8b09bcf",
+  "heard": false
+ },
+ "vipassana-pali-khanika-samadhi.mp3": {
+  "nid": 1795830964602,
+  "term": "khaṇika samādhi",
+  "reading": "kháṇika samā́dhi",
+  "ipa": "kʰˈʌɳɪkʌ sʌmˈaːdʰɪ",
+  "recipe": 1,
+  "seconds": 1.3,
+  "sha256": "46448ec3a4d71364ef721413957f89bcbc855c751e8c1d4dd80d7c81c8fb0c12",
+  "heard": false
+ },
+ "vipassana-pali-upacara-samadhi.mp3": {
+  "nid": 1795830964604,
+  "term": "upacāra samādhi",
+  "reading": "upacā́ra samā́dhi",
+  "ipa": "ʊpʌccˈaːɾʌ sʌmˈaːdʰɪ",
+  "recipe": 1,
+  "seconds": 1.49,
+  "sha256": "514daf7618fc3f81f8a58cc175fdc3e87d65af48babfe0103a2dd7d05e8ce405",
+  "heard": false
+ },
+ "vipassana-pali-appana-samadhi.mp3": {
+  "nid": 1795830964606,
+  "term": "appanā samādhi",
+  "reading": "áppanā samā́dhi",
+  "ipa": "ˈʌppʌnaː sʌmˈaːdʰɪ",
+  "recipe": 1,
+  "seconds": 1.34,
+  "sha256": "a46b34374a55686abcb932b936c827d4cc0907f4d3bb6561c0a866b17e8e6199",
+  "heard": false
+ },
+ "vipassana-pali-ditthi-visuddhi.mp3": {
+  "nid": 1795830964608,
+  "term": "diṭṭhi-visuddhi",
+  "reading": "díṭṭhi-visúddhi",
+  "ipa": "dˈɪʈːʰɪ ʋɪsˈʊddʰɪ",
+  "recipe": 1,
+  "seconds": 1.41,
+  "sha256": "4a7c230593e10492a401d9363117d151a249a9b565c5592990f3caa902861329",
+  "heard": false
+ },
+ "vipassana-pali-namarupa-pariccheda-nana.mp3": {
+  "nid": 1795830964610,
+  "term": "nāmarūpa-pariccheda-ñāṇa",
+  "reading": "nāmarū́pa-paricchéda-ñā́ṇa",
+  "ipa": "naːmʌɾˈuːpʌ pʌɾɪccʰˈeːdʌ njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 1.9,
+  "sha256": "6639a36aab76df2ae8a54d04cf1d85d6964a2fa0e456fe7e21ebd50a1c494c74",
+  "heard": false
+ },
+ "vipassana-pali-kankhavitarana-visuddhi.mp3": {
+  "nid": 1795830964612,
+  "term": "kaṅkhāvitaraṇa-visuddhi",
+  "reading": "kaṅkhāvitáraṇa-visúddhi",
+  "ipa": "kʌŋkʰaːʋɪtˈʌɾʌɳʌ ʋɪsˈʊddʰɪ",
+  "recipe": 1,
+  "seconds": 1.73,
+  "sha256": "ebfe67476de318cc04939a1f012391ee9d2f1904f967dd645be2084de14866d8",
+  "heard": false
+ },
+ "vipassana-pali-paccaya-pariggaha-nana.mp3": {
+  "nid": 1795830964614,
+  "term": "paccaya-pariggaha-ñāṇa",
+  "reading": "páccaya-paríggaha-ñā́ṇa",
+  "ipa": "pˈʌccʌjjʌ pʌɾˈɪɡɡʌhʌ njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 1.49,
+  "sha256": "5c15720c4d98c6a07f1d8f142f4eca199e5d44fd0feb86d78c8b73bbd2407298",
+  "heard": false
+ },
+ "vipassana-pali-maggamagga-nanadassana-visuddhi.mp3": {
+  "nid": 1795830964616,
+  "term": "maggāmagga-ñāṇadassana-visuddhi",
+  "reading": "maggāmágga-ñāṇadássana-visúddhi",
+  "ipa": "mʌɡɡaːmˈʌɡɡʌ njaːɳʌdˈʌssʌnʌ ʋɪsˈʊddʰɪ",
+  "recipe": 1,
+  "seconds": 2.45,
+  "sha256": "99215f27f6bbcef380068abc1e6421203b979fe1d18f6c336cb641b4fa72da93",
+  "heard": false
+ },
+ "vipassana-pali-sammasana-nana.mp3": {
+  "nid": 1795830964618,
+  "term": "sammasana-ñāṇa",
+  "reading": "sammásana-ñā́ṇa",
+  "ipa": "sʌmmˈʌsʌnʌ njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 1.35,
+  "sha256": "11bbf647bfc93272ad3852740c037154b0ea20c7667c909841aa63ee0045144a",
+  "heard": false
+ },
+ "vipassana-pali-vipassanupakkilesa.mp3": {
+  "nid": 1795830964620,
+  "term": "vipassanupakkilesa",
+  "reading": "vipassanupakkilésa",
+  "ipa": "ʋɪpʌssʌnʊpʌkkɪlˈeːsʌ",
+  "recipe": 1,
+  "seconds": 1.56,
+  "sha256": "f5b03fcc0c7573b98f06e1d2448f488b165c170c422e3671b95a94bc2789b28e",
+  "heard": false
+ },
+ "vipassana-pali-patipada-nanadassana-visuddhi.mp3": {
+  "nid": 1795830964622,
+  "term": "paṭipadā-ñāṇadassana-visuddhi",
+  "reading": "paṭípadā-ñāṇadássana-visúddhi",
+  "ipa": "pʌʈʈˈɪpʌdaː njaːɳʌdˈʌssʌnʌ ʋɪsˈʊddʰɪ",
+  "recipe": 1,
+  "seconds": 2.38,
+  "sha256": "8aa23991e85b0fe88d5cfedf1258746cb36d1f7d5ccb1b4f45f82f788258f29c",
+  "heard": false
+ },
+ "vipassana-pali-udayabbaya-nana.mp3": {
+  "nid": 1795830964624,
+  "term": "udayabbaya-ñāṇa",
+  "reading": "udayábbaya-ñā́ṇa",
+  "ipa": "ʊdʌjjˈʌbbʌjjʌ njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 1.26,
+  "sha256": "e83885df36987f07da2d7f2db2a4411bbba5d8593d5bb0e1cd57faa9f4f4e6e5",
+  "heard": false
+ },
+ "vipassana-pali-bhanga-nana.mp3": {
+  "nid": 1795830964626,
+  "term": "bhaṅga-ñāṇa",
+  "reading": "bháṅga-ñā́ṇa",
+  "ipa": "bʰˈʌŋɡʌ njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 1.08,
+  "sha256": "61a1e733de503bc228059e48aa5fcd6949923d8fa3bfad4727f07b7451ea9e57",
+  "heard": false
+ },
+ "vipassana-pali-bhaya-nana.mp3": {
+  "nid": 1795830964628,
+  "term": "bhaya-ñāṇa",
+  "reading": "bháya-ñā́ṇa",
+  "ipa": "bʰˈʌjjʌ njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 0.95,
+  "sha256": "6344afe3ae95e366b860bb61eba3eedb57e2d953c3ec6ebe86e08e721f478b8b",
+  "heard": false
+ },
+ "vipassana-pali-adinava-nana.mp3": {
+  "nid": 1795830964630,
+  "term": "ādīnava-ñāṇa",
+  "reading": "ādī́nava-ñā́ṇa",
+  "ipa": "aːdˈiːnʌʋʌ njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 1.16,
+  "sha256": "c7c753bdb347433f4c3de3070cfdd43f5614226359ea9684eb670c258cba2637",
+  "heard": false
+ },
+ "vipassana-pali-nibbida-nana.mp3": {
+  "nid": 1795830964632,
+  "term": "nibbidā-ñāṇa",
+  "reading": "níbbidā-ñā́ṇa",
+  "ipa": "nˈɪbbɪdaː njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 1.13,
+  "sha256": "7c71eb215dd5aa36abeec4a40457f118d0b3e06db2fc04939ba2664047128e87",
+  "heard": false
+ },
+ "vipassana-pali-muncitukamyata-nana.mp3": {
+  "nid": 1795830964634,
+  "term": "muñcitukamyatā-ñāṇa",
+  "reading": "muñcitukámyatā-ñā́ṇa",
+  "ipa": "mʊncɪtʊkˈʌmjʌtaː njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 1.5,
+  "sha256": "0260475b9e2e1d38fb31016afc45a6ab5742182bbc3c347b99ae1ebf3e1642e3",
+  "heard": false
+ },
+ "vipassana-pali-patisankha-nana.mp3": {
+  "nid": 1795830964636,
+  "term": "paṭisaṅkhā-ñāṇa",
+  "reading": "paṭisáṅkhā-ñā́ṇa",
+  "ipa": "pʌʈɪsˈʌŋkʰaː njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 1.2,
+  "sha256": "9635b1124930214f5efd32d535326e0bba6ed826ece57a8f023b2c527ffbfdad",
+  "heard": false
+ },
+ "vipassana-pali-sankharupekkha-nana.mp3": {
+  "nid": 1795830964638,
+  "term": "saṅkhārupekkhā-ñāṇa",
+  "reading": "saṅkhārupékkhā-ñā́ṇa",
+  "ipa": "sʌŋkʰaːɾʊpˈekkʰaː njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 1.56,
+  "sha256": "debbedebf31888d1fc69bb3a790c4f9602421dd2166229c046ab3a671e525437",
+  "heard": false
+ },
+ "vipassana-pali-anuloma-nana.mp3": {
+  "nid": 1795830964640,
+  "term": "anuloma-ñāṇa",
+  "reading": "anulóma-ñā́ṇa",
+  "ipa": "ʌnʊlˈoːmʌ njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 1.16,
+  "sha256": "2e601a95d5c668ccc584ac2b7d04901c1b3f402d3d4fc1bc640c91a1054564e0",
+  "heard": false
+ },
+ "vipassana-pali-nanadassana-visuddhi.mp3": {
+  "nid": 1795830964642,
+  "term": "ñāṇadassana-visuddhi",
+  "reading": "ñāṇadássana-visúddhi",
+  "ipa": "njaːɳʌdˈʌssʌnʌ ʋɪsˈʊddʰɪ",
+  "recipe": 1,
+  "seconds": 1.65,
+  "sha256": "499661bae1b25b0b66039b7365b04ddd2101e56ce8e7bda5c7602bb51e209888",
+  "heard": false
+ },
+ "vipassana-pali-magga-nana.mp3": {
+  "nid": 1795830964644,
+  "term": "magga-ñāṇa",
+  "reading": "mágga-ñā́ṇa",
+  "ipa": "mˈʌɡɡʌ njˈaːɳʌ",
+  "recipe": 1,
+  "seconds": 1.06,
+  "sha256": "0f96dd306079fbbba30bbf1c99db6401a6b2f198b7dc83531ced551c6655acc6",
+  "heard": false
+ },
+ "vipassana-pali-sotapatti.mp3": {
+  "nid": 1795830964646,
+  "term": "sotāpatti",
+  "reading": "sotāpátti",
+  "ipa": "soːtaːpˈʌttɪ",
+  "recipe": 1,
+  "seconds": 1.12,
+  "sha256": "36e286e0ed6ed37b4a026bbd870d22c175af7f913d0bd3ec9a65a21466d08bb7",
+  "heard": false
+ },
+ "vipassana-pali-sotapattiyanga.mp3": {
+  "nid": 1795830964648,
+  "term": "sotāpattiyaṅga",
+  "reading": "sotāpattiyáṅga",
+  "ipa": "soːtaːpʌttɪjˈʌŋɡʌ",
+  "recipe": 1,
+  "seconds": 1.41,
+  "sha256": "9b387a62407881029ee696d9b5823dd0a68cd44d90fc122b1de15a2a40ef4025",
+  "heard": false
+ },
+ "vipassana-pali-sappurisa-samseva.mp3": {
+  "nid": 1795830964650,
+  "term": "sappurisa-saṃseva",
+  "reading": "sappúrisa-saṃséva",
+  "ipa": "sʌppˈʊɾɪsʌ sʌŋsˈeːʋʌ",
+  "recipe": 1,
+  "seconds": 1.56,
+  "sha256": "df5a9db0c4d0453bec03a4484dad13a3252d02f119184a2d2acf105f7400ead1",
+  "heard": false
+ },
+ "vipassana-pali-saddhammassavana.mp3": {
+  "nid": 1795830964652,
+  "term": "saddhammassavana",
+  "reading": "saddhammassávana",
+  "ipa": "sʌddʰʌmmʌssˈʌʋʌnʌ",
+  "recipe": 1,
+  "seconds": 1.45,
+  "sha256": "f6e6e97426b6189751210b075b1a13699d94708c6bf9fccb993ae12f2d0e101a",
+  "heard": false
+ },
+ "vipassana-pali-dhammanudhammappatipatti.mp3": {
+  "nid": 1795830964654,
+  "term": "dhammānudhammappaṭipatti",
+  "reading": "dhammānudhammappaṭipátti",
+  "ipa": "dʰʌmmaːnʊdʰʌmmʌppʌʈɪpˈʌttɪ",
+  "recipe": 1,
+  "seconds": 1.96,
+  "sha256": "c23fae5d4a4b85f5e847a52af43ef19426dc48cd9adda20f538fcec5efccc61e",
+  "heard": false
+ },
+ "vipassana-pali-cattari-sotapannassa-angani.mp3": {
+  "nid": 1795830964656,
+  "term": "cattāri sotāpannassa aṅgāni",
+  "reading": "cattā́ri sotāpannássa aṅgā́ni",
+  "ipa": "cʌttˈaːɾɪ soːtaːpʌnnˈʌssʌ ʌŋɡˈaːnɪ",
+  "recipe": 1,
+  "seconds": 2.46,
+  "sha256": "9178c323a7c3841897974e731e8d81a76d0b420ae42d5883f997364a45b04b77",
+  "heard": false
+ },
+ "vipassana-pali-dhamma-cakkhu.mp3": {
+  "nid": 1795830964658,
+  "term": "dhamma-cakkhu",
+  "reading": "dhámma-cákkhu",
+  "ipa": "dʰˈʌmmʌ cˈʌkkʰʊ",
+  "recipe": 1,
+  "seconds": 1.09,
+  "sha256": "ce52827351d3fdee3defe330c5b41519e7a8dbb9529f293833635725961ba41f",
+  "heard": false
+ },
+ "vipassana-pali-vimokkha-mukha.mp3": {
+  "nid": 1795830964660,
+  "term": "vimokkha-mukha",
+  "reading": "vimókkha-múkha",
+  "ipa": "ʋɪmˈokkʰʌ mˈʊkʰʌ",
+  "recipe": 1,
+  "seconds": 1.16,
+  "sha256": "c717b0e8b5e8e95a0c54ad65e3b2e6c3416ebf061b7013c646a872ad4568deae",
+  "heard": false
+ },
+ "vipassana-pali-sunnata.mp3": {
+  "nid": 1795830964662,
+  "term": "suññatā",
+  "reading": "súññatā",
+  "ipa": "sˈʊɲːjʌtaː",
+  "recipe": 1,
+  "seconds": 1.02,
+  "sha256": "c131b15b8ef31ea621df9727154c9c132c13e01b9d33825596edc5985f253a87",
+  "heard": false
+ },
+ "vipassana-pali-animitta.mp3": {
+  "nid": 1795830964664,
+  "term": "animitta",
+  "reading": "animítta",
+  "ipa": "ʌnɪmˈɪttʌ",
+  "recipe": 1,
+  "seconds": 0.91,
+  "sha256": "8fabca61cfb663d81ac1b2cf769acb2989c7ba865891193c0d3ea6230a9757ea",
+  "heard": false
+ },
+ "vipassana-pali-appanihita.mp3": {
+  "nid": 1795830964666,
+  "term": "appaṇihita",
+  "reading": "appaṇíhita",
+  "ipa": "ʌppʌɳˈɪhɪtʌ",
+  "recipe": 1,
+  "seconds": 1.05,
+  "sha256": "5474c9756058a59a0830856a407485c84c1621c869e5275223069ae89658c72d",
+  "heard": false
+ },
+ "vipassana-pali-lokuttara.mp3": {
+  "nid": 1795830964668,
+  "term": "lokuttara",
+  "reading": "lokúttara",
+  "ipa": "loːkˈʊttʌɾʌ",
+  "recipe": 1,
+  "seconds": 1.03,
+  "sha256": "f53b99601a55f7a5902eb20ff3aa64f6c562a0937fdaa6cbfb847ccffb7aafe6",
+  "heard": false
+ },
+ "vipassana-pali-cattari-purisayugani.mp3": {
+  "nid": 1795830964670,
+  "term": "cattāri purisayugāni",
+  "reading": "cattā́ri purisayugā́ni",
+  "ipa": "cʌttˈaːɾɪ pʊɾɪsʌjjʊɡˈaːnɪ",
+  "recipe": 1,
+  "seconds": 1.72,
+  "sha256": "3d305f43cb3f87d61703a1fb9292b1270f3d86e887c93435a37eabe5f98b1ef2",
+  "heard": false
+ },
+ "vipassana-pali-attha-purisapuggala.mp3": {
+  "nid": 1795830964672,
+  "term": "aṭṭha purisapuggalā",
+  "reading": "áṭṭha purisapúggalā",
+  "ipa": "ˈʌʈːʰʌ pʊɾɪsʌpˈʊɡɡʌlaː",
+  "recipe": 1,
+  "seconds": 1.41,
+  "sha256": "27a02d6453f4cdf11cd52479d878e48e1161a9f6d6857ecab429e1256d580d84",
+  "heard": false
+ },
+ "vipassana-pali-tisarana.mp3": {
+  "nid": 1795830964674,
+  "term": "tisaraṇa",
+  "reading": "tisáraṇa",
+  "ipa": "tɪsˈʌɾʌɳʌ",
+  "recipe": 1,
+  "seconds": 0.7,
+  "sha256": "0a533e3844802e22ea89e4a289709e25c3430db4739cdcdfeb526f1e327b0b4e",
+  "heard": false
+ },
+ "vipassana-pali-namo-tassa-bhagavato-arahato-samma-sambuddhassa.mp3": {
+  "nid": 1795830964676,
+  "term": "Namo tassa bhagavato arahato sammā-sambuddhassa",
+  "reading": "Námo tássa bhagávato aráhato sámmā-sambuddhássa",
+  "ipa": "nˈʌmoːoːoː tˈʌssʌ bʰʌɡˈʌʋʌtoːoːoː ʌɾˈʌhʌtoːoːoː sˈʌmmaː sʌmbʊddʰˈʌssʌ",
+  "recipe": 1,
+  "seconds": 3.54,
+  "sha256": "1ed2d270c9b3024d85ca0ec0bdbfeb3c5c5cc0857d10db490811604e68fda9a0",
+  "heard": false
+ },
+ "vipassana-pali-sadhu.mp3": {
+  "nid": 1795830964678,
+  "term": "sādhu",
+  "reading": "sā́dhu",
+  "ipa": "sˈaːdʰʊ",
+  "recipe": 1,
+  "seconds": 0.85,
+  "sha256": "d6e9aebca97edadb174708d541d2f0c255f4a23a2a3eda60d240f8a879962dcc",
+  "heard": false
+ },
+ "vipassana-pali-bhavatu-sabba-mangalam.mp3": {
+  "nid": 1795830964680,
+  "term": "Bhavatu sabba maṅgalaṃ",
+  "reading": "Bhávatu sábba máṅgalaṃ",
+  "ipa": "bʰˈʌʋʌtʊ sˈʌbbʌ mˈʌŋɡʌlən",
+  "recipe": 1,
+  "seconds": 1.63,
+  "sha256": "ad55588b238534c3862537318fc14554341dc3fd5cc019fd6a0036797a2ed3cf",
+  "heard": false
+ },
+ "vipassana-pali-sabbe-satta-bhavantu-sukhitatta.mp3": {
+  "nid": 1795830964682,
+  "term": "Sabbe sattā bhavantu sukhitattā",
+  "reading": "Sábbe sáttā bhavántu sukhitáttā",
+  "ipa": "sˈʌbbeː sˈʌttaː bʰʌʋˈʌntʊ sʊkʰɪtˈʌttaː",
+  "recipe": 1,
+  "seconds": 2.59,
+  "sha256": "3bdaf2ba2a4eee056defd3ab181a73b011c31339ea21e410ea67ea564439e809",
+  "heard": false
+ },
+ "vipassana-pali-anicca-vata-sankhara.mp3": {
+  "nid": 1795830964684,
+  "term": "Aniccā vata saṅkhārā",
+  "reading": "Aníccā váta saṅkhā́rā",
+  "ipa": "ʌnˈɪccaː ʋˈʌtʌ sʌŋkʰˈaːɾaː",
+  "recipe": 1,
+  "seconds": 1.83,
+  "sha256": "c468967e4f76d494869971679d331cec2c872ba6d3fba2c86ce8538110d6da8b",
+  "heard": false
+ },
+ "vipassana-pali-ariyo-tunhibhavo.mp3": {
+  "nid": 1795830964686,
+  "term": "ariyo tuṇhībhāvo",
+  "reading": "áriyo tuṇhībhā́vo",
+  "ipa": "ˈʌɾɪjoːoːoː tʊɳhiːbʰˈaːʋoː",
+  "recipe": 1,
+  "seconds": 1.5,
+  "sha256": "0eb28a774926fee2cfae88da0b17f8ba96c7eb6a98a7d8b2f6b6ca228142098f",
+  "heard": false
+ },
+ "vipassana-pali-acariya.mp3": {
+  "nid": 1795830964688,
+  "term": "ācariya",
+  "reading": "ācáriya",
+  "ipa": "aːccˈʌɾɪjʌ",
+  "recipe": 1,
+  "seconds": 0.9,
+  "sha256": "9e242be9ae0709f5c82e956be55e1a14f6729882de139a5a4d6cf32ee6947c4a",
+  "heard": false
+ },
+ "vipassana-pali-dhamma-sevaka.mp3": {
+  "nid": 1795830964690,
+  "term": "dhamma-sevaka",
+  "reading": "dhámma-sévaka",
+  "ipa": "dʰˈʌmmʌ sˈeːʋʌkʌ",
+  "recipe": 1,
+  "seconds": 1.15,
+  "sha256": "282db5298e1a34899f1edacbbdc731ee6aecc5ae34c2a391e4fdf51f778cafce",
+  "heard": false
+ },
+ "vipassana-pali-kalyanamitta.mp3": {
+  "nid": 1795830964692,
+  "term": "kalyāṇamitta",
+  "reading": "kalyāṇamítta",
+  "ipa": "kʌljaːɳʌmˈɪttʌ",
+  "recipe": 1,
+  "seconds": 1.04,
+  "sha256": "bcd557864fd5ed2cb1f0c4c0c7db293da2e24767e5df43c145c67c47b38053b6",
+  "heard": false
+ },
+ "vipassana-pali-theravada.mp3": {
+  "nid": 1795830964694,
+  "term": "Theravāda",
+  "reading": "Theravā́da",
+  "ipa": "tʰeːɾʌʋˈaːdʌ",
+  "recipe": 1,
+  "seconds": 0.8,
+  "sha256": "39c0e971ad685c2dc9158222010ea780e92bb98f701bdae698565bf90d585abd",
+  "heard": false
+ },
+ "vipassana-pali-parampara.mp3": {
+  "nid": 1795830964696,
+  "term": "paramparā",
+  "reading": "parámparā",
+  "ipa": "pʌɾˈʌmpʌɾaː",
+  "recipe": 1,
+  "seconds": 0.83,
+  "sha256": "81208131f0711b739b182d3f2865ad57da4bfb81940ea6b501b540e190ec97dd",
+  "heard": false
+ },
+ "vipassana-pali-tipitaka.mp3": {
+  "nid": 1795830964698,
+  "term": "Tipiṭaka",
+  "reading": "Tipíṭaka",
+  "ipa": "tɪpˈɪʈʌkʌ",
+  "recipe": 1,
+  "seconds": 0.86,
+  "sha256": "7e880eeb21c40e7a0027df48521e2396f76344d283696bc603f96eb48781e078",
+  "heard": false
+ },
+ "vipassana-pali-vinaya-pitaka.mp3": {
+  "nid": 1795830964700,
+  "term": "Vinaya-piṭaka",
+  "reading": "Vínaya-píṭaka",
+  "ipa": "ʋˈɪnʌjjʌ pˈɪʈʌkʌ",
+  "recipe": 1,
+  "seconds": 1.22,
+  "sha256": "38e39aa6485138a31962d79e6b7d902ead9c241e755779b2ed90f9d4caaecd69",
+  "heard": false
+ },
+ "vipassana-pali-sutta-pitaka.mp3": {
+  "nid": 1795830964702,
+  "term": "Sutta-piṭaka",
+  "reading": "Sútta-píṭaka",
+  "ipa": "sˈʊttʌ pˈɪʈʌkʌ",
+  "recipe": 1,
+  "seconds": 1.16,
+  "sha256": "861dad738acc0240bf994940ff32c07464e1b6b1bf9764be70e13196580ba4c3",
+  "heard": false
+ },
+ "vipassana-pali-digha-nikaya.mp3": {
+  "nid": 1795830964704,
+  "term": "Dīgha-nikāya",
+  "reading": "Dī́gha-nikā́ya",
+  "ipa": "dˈiːɡʰʌ nɪkˈaːjʌ",
+  "recipe": 1,
+  "seconds": 1.11,
+  "sha256": "7383af440e875c68321b66e4e32ddec936474405cf52740c5722d76f2558cc9b",
+  "heard": false
+ },
+ "vipassana-pali-mahasatipatthana-sutta.mp3": {
+  "nid": 1795830964706,
+  "term": "Mahāsatipaṭṭhāna Sutta",
+  "reading": "Mahāsatipaṭṭhā́na Sútta",
+  "ipa": "mʌhaːsʌtɪpʌʈːʰˈaːnʌ sˈʊttʌ",
+  "recipe": 1,
+  "seconds": 1.72,
+  "sha256": "6ec43ed8ef8e44a326f6753b19525dd187211b7f90f73fbdc300758b2ced7022",
+  "heard": false
+ },
+ "vipassana-pali-majjhima-nikaya.mp3": {
+  "nid": 1795830964708,
+  "term": "Majjhima-nikāya",
+  "reading": "Májjhima-nikā́ya",
+  "ipa": "mˈʌɟɟʰɪmʌ nɪkˈaːjʌ",
+  "recipe": 1,
+  "seconds": 1.09,
+  "sha256": "3cc1dc790c5a6ac338f3212c18ea8f8ee8f0242fb52d8e211717f296c36a6dcd",
+  "heard": false
+ },
+ "vipassana-pali-samyutta-nikaya.mp3": {
+  "nid": 1795830964710,
+  "term": "Saṃyutta-nikāya",
+  "reading": "Saṃyútta-nikā́ya",
+  "ipa": "sʌŋjˈʊttʌ nɪkˈaːjʌ",
+  "recipe": 1,
+  "seconds": 1.3,
+  "sha256": "191a2ca2d6ba97400a40119463a85c032b193687dcefa5c7c45c509be33a47bc",
+  "heard": false
+ },
+ "vipassana-pali-dhammacakkappavattana-sutta.mp3": {
+  "nid": 1795830964712,
+  "term": "Dhammacakkappavattana Sutta",
+  "reading": "Dhammacakkappaváttana Sútta",
+  "ipa": "dʰʌmmʌccʌkkʌppʌʋˈʌttʌnʌ sˈʊttʌ",
+  "recipe": 1,
+  "seconds": 2.04,
+  "sha256": "6091189491f19f1ac876bb68b0972b127081a4314bc691547ded79501b3c7355",
+  "heard": false
+ },
+ "vipassana-pali-anguttara-nikaya.mp3": {
+  "nid": 1795830964714,
+  "term": "Aṅguttara-nikāya",
+  "reading": "Aṅgúttara-nikā́ya",
+  "ipa": "ʌŋɡˈʊttʌɾʌ nɪkˈaːjʌ",
+  "recipe": 1,
+  "seconds": 1.36,
+  "sha256": "a1bcfa23fa6666b872822614c85a86831623839aafcfef3031b6e91aa99fa1d7",
+  "heard": false
+ },
+ "vipassana-pali-kalama-sutta.mp3": {
+  "nid": 1795830964716,
+  "term": "Kālāma Sutta",
+  "reading": "Kālā́ma Sútta",
+  "ipa": "kaːlˈaːmʌ sˈʊttʌ",
+  "recipe": 1,
+  "seconds": 1.05,
+  "sha256": "1fa0f43ae357095269cc50b2eefaf3b30b9247ae28d66fc12393b53ff4ecb812",
+  "heard": false
+ },
+ "vipassana-pali-khuddaka-nikaya.mp3": {
+  "nid": 1795830964718,
+  "term": "Khuddaka-nikāya",
+  "reading": "Khúddaka-nikā́ya",
+  "ipa": "kʰˈʊddʌkʌ nɪkˈaːjʌ",
+  "recipe": 1,
+  "seconds": 1.16,
+  "sha256": "8d22cd7457c6344a84cdc5815e083a4ad1f43d0dd15408daff098b8b921eca48",
+  "heard": false
+ },
+ "vipassana-pali-dhammapada.mp3": {
+  "nid": 1795830964720,
+  "term": "Dhammapada",
+  "reading": "Dhammapáda",
+  "ipa": "dʰʌmmʌpˈʌdʌ",
+  "recipe": 1,
+  "seconds": 0.86,
+  "sha256": "858841c5b5159dab7697de58c73355b349dca69dcc616bbd00848d33953f5e71",
+  "heard": false
+ },
+ "vipassana-pali-sutta-nipata.mp3": {
+  "nid": 1795830964722,
+  "term": "Sutta-nipāta",
+  "reading": "Sútta-nipā́ta",
+  "ipa": "sˈʊttʌ nɪpˈaːtʌ",
+  "recipe": 1,
+  "seconds": 1.24,
+  "sha256": "b39b3f0d7d3843210ef6baaf77b438fce87a863eaa10254fe79ce7cabc955e8a",
+  "heard": false
+ },
+ "vipassana-pali-jataka.mp3": {
+  "nid": 1795830964724,
+  "term": "Jātaka",
+  "reading": "Jā́taka",
+  "ipa": "ɟˈaːtʌkʌ",
+  "recipe": 1,
+  "seconds": 0.8,
+  "sha256": "d733debd637febd74604525cea172e291152e091b6de22a39509163669fc4c03",
+  "heard": false
+ },
+ "vipassana-pali-abhidhamma-pitaka.mp3": {
+  "nid": 1795830964726,
+  "term": "Abhidhamma-piṭaka",
+  "reading": "Abhidhámma-píṭaka",
+  "ipa": "ʌbʰɪdʰˈʌmmʌ pˈɪʈʌkʌ",
+  "recipe": 1,
+  "seconds": 1.34,
+  "sha256": "2af98127829dbc4263bd3ff2e28ebf052b61c37c85227fae508d528827a8016a",
+  "heard": false
+ },
+ "vipassana-pali-atthakatha.mp3": {
+  "nid": 1795830964728,
+  "term": "aṭṭhakathā",
+  "reading": "aṭṭhakáthā",
+  "ipa": "ʌʈːʰʌkˈʌtʰaː",
+  "recipe": 1,
+  "seconds": 0.99,
+  "sha256": "0d2c13d213db2d56a5a79b4574577326010c6cf43bc1fe72442f0e2689943c6d",
+  "heard": false
+ },
+ "vipassana-pali-visuddhimagga.mp3": {
+  "nid": 1795830964730,
+  "term": "Visuddhimagga",
+  "reading": "Visuddhimágga",
+  "ipa": "ʋɪsʊddʰɪmˈʌɡɡʌ",
+  "recipe": 1,
+  "seconds": 1.09,
+  "sha256": "498c28a5f270e613e54f16faf4f572e176cbb9c99fca31c0314037739a12d6a4",
+  "heard": false
+ },
+ "vipassana-pali-sutta.mp3": {
+  "nid": 1795830964732,
+  "term": "sutta",
+  "reading": "sútta",
+  "ipa": "sˈʊttʌ",
+  "recipe": 1,
+  "seconds": 0.78,
+  "sha256": "1303e7b4a5427dca0cdf0e9a38c9106de485f251c9fb425a7d241dc94148092a",
+  "heard": false
+ },
+ "vipassana-pali-pali.mp3": {
+  "nid": 1795830964734,
+  "term": "Pāḷi",
+  "reading": "Pā́ḷi",
+  "ipa": "pˈaːɭɪ",
+  "recipe": 1,
+  "seconds": 0.68,
+  "sha256": "4b49b53b8583b0e17f78ab4100ef6f4a48a83fbd781863bc6738bcfb55c4eccc",
+  "heard": false
+ }
+}

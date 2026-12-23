@@ -22,6 +22,9 @@ env/
 .mypy_cache/
 .ruff_cache/
 
+# The voice model for scripts/generate_audio.py
+/models/
+
 # Editors and OS
 .vscode/
 .idea/
